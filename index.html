@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2368df">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MoSA FAST">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<meta name="description" content="Study Modern Standard Arabic through practical conversations and lesson-specific vocabulary.">
+<title>MoSA FAST</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script>
+<script defer src="course.js"></script>
+<script defer src="app.js"></script>
+<script defer src="pwa.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#lessons" data-view="lessons" aria-label="MoSA FAST home"><span class="brand-icon" lang="ar">م</span><span class="brand-text">MoSA <strong>FAST</strong><small>Modern Standard Arabic</small></span></a>
+    <nav class="top-tabs" aria-label="Main navigation">
+      <button data-view="lessons" class="top-tab"><span class="nav-symbol">▤</span> Lessons</button>
+      <button data-view="vocabulary" class="top-tab"><span class="nav-symbol">▧</span> Vocabulary</button>
+    </nav>
+    <div class="header-progress"><span id="overall-progress-text"></span><span class="progress-track"><span id="overall-progress-bar"></span></span></div>
+  </div>
+</header>
+<main class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Course outline"></aside>
+  <section class="main-area" id="main-area" aria-live="off"></section>
+</main>
+<nav class="mobile-nav" aria-label="Main navigation">
+  <button data-view="lessons"><span class="nav-symbol">▤</span>Lessons</button>
+  <button data-view="vocabulary"><span class="nav-symbol">▧</span>Vocabulary</button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
