@@ -1,7 +1,7 @@
 "use strict";
 const PREFIX = "mosa-fast-pwa-";
-const CACHE = PREFIX + "v1-case-endings";
-const SHELL = ["./","./index.html","./styles.css","./app.js","./core.js","./course.js","./pwa.js","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
+const CACHE = PREFIX + "elevenlabs-ready-v1";
+const SHELL = ["./","./index.html","./styles.css","./app.js","./audio-map.js","./core.js","./course.js","./pwa.js","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 const scoped = url => url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(()=>self.skipWaiting()));

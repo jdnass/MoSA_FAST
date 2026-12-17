@@ -1,0 +1,23 @@
+"use strict";
+global.window=global;
+require("../core.js");
+require("../course.js");
+const scopes = new Set(["conversations","all","verify"]);
+const scope = process.argv[2] || "conversations";
+if (!scopes.has(scope)) throw new Error("Unknown generation scope");
+const targets = [];
+for(const l of MOSA_LESSONS) {
+  for(const s of l.sections) {
+    for(const m of s.lines) {
+      if(!["james","other"].includes(m.speaker)) throw new Error("Unknown speaker");
+      const voice = m.speaker === "james" ? "me" : l.id === "customs" ? "male" : l.id === "exchange" ? "female" : null;
+      if(!voice) throw new Error("Assign a voice to this conversation partner");
+      targets.push({role:voice,text:m.ar});
+    }
+  }
+  if(scope==="all"){
+    for(const w of [...l.core,...l.supplemental]) targets.push({role:"vocab",text:w.ar});
+  }
+}
+const unique=[...new Map(targets.map(t=>[JSON.stringify([t.role,t.text]),t])).values()];
+process.stdout.write(JSON.stringify({scope,entries:targets.length,targets:unique}));

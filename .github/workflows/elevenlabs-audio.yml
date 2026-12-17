@@ -1,0 +1,60 @@
+name: Generate MoSA FAST ElevenLabs audio
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'What should be generated?'
+        type: choice
+        required: true
+        default: conversations
+        options:
+          - conversations
+          - all
+          - verify
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mosa-fast-elevenlabs
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check generation tools
+        run: |
+          command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python3 -m py_compile scripts/generate-elevenlabs.py
+          node --check scripts/export-audio-targets.cjs
+      - name: Verify voices and generate selected Arabic recordings
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_ME_VOICE_ID: ${{ secrets.ELEVENLABS_ME_VOICE_ID }}
+          ELEVENLABS_SALMA_VOICE_ID: ${{ secrets.ELEVENLABS_SALMA_VOICE_ID }}
+          AUDIO_SCOPE: ${{ inputs.scope }}
+        run: python3 scripts/generate-elevenlabs.py
+      - name: Save validated recordings and checkpoints
+        if: ${{ always() && inputs.scope != 'verify' }}
+        run: |
+          if [ ! -f audio/elevenlabs/manifest.json ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/elevenlabs/*.mp3 audio/elevenlabs/manifest.json audio-map.js 2>/dev/null || git add audio/elevenlabs/manifest.json audio-map.js
+          if git diff --cached --quiet; then exit 0; fi
+          python3 - <<'PY'
+          import hashlib, pathlib, re
+          p=pathlib.Path('sw.js')
+          token=hashlib.sha256(pathlib.Path('audio-map.js').read_bytes()).hexdigest()[:12]
+          p.write_text(re.sub(r'const CACHE = PREFIX \+ "[^"]+";',f'const CACHE = PREFIX + "elevenlabs-{token}";',p.read_text()))
+          PY
+          git add sw.js
+          git commit -m "Publish validated MoSA FAST ElevenLabs recordings"
+          git push origin HEAD:main

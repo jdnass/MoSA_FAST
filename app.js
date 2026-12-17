@@ -41,16 +41,16 @@ function renderShell(){
 function header(l,isVocab){
   return '<div class="mobile-selector"><div class="selector-row"><label for="lesson-select">Lesson</label><select id="lesson-select" data-select="lesson">'+lessons.map((x,i)=>'<option value="'+i+'" '+(i===state.lesson?'selected':'')+'>'+(i+1)+'. '+esc(x.title)+'</option>').join("")+'</select></div>'+
   (!isVocab?'<div class="selector-row"><label for="section-select">Part</label><select id="section-select" data-select="section">'+l.sections.map((s,i)=>'<option value="'+i+'" '+(i===sectionIndex()?'selected':'')+'>'+(i+1)+'. '+esc(s.title)+(state.completed[completionKey(l,i)]?' ✓':'')+'</option>').join("")+'</select></div>':"")+
-  '</div><div class="page-head"><div class="head-row"><div><div class="eyebrow">Lesson '+(state.lesson+1)+(isVocab?' · Vocabulary':' · Conversation')+'</div><h1>'+esc(l.title)+'</h1><p class="head-subtitle">'+(isVocab?l.core.length+' core entries · '+l.supplemental.length+' supplementary entries':l.sections.length+' sublessons · '+esc(l.other+' — '+l.role)+' and James')+'</p></div><div class="head-ar" lang="ar" dir="rtl">'+showAr(l.arabic)+'</div></div>'+
+  '</div><div class="page-head"><div class="head-row"><div><div class="eyebrow">Lesson '+(state.lesson+1)+(isVocab?' · Vocabulary':' · Conversation')+'</div><h1>'+esc(l.title)+'</h1><p class="head-subtitle">'+(isVocab?l.core.length+' core entries · '+l.supplemental.length+' supplementary entries':l.sections.length+' sublessons · '+esc(l.role)+' and Me')+'</p></div><div class="head-ar" lang="ar" dir="rtl">'+showAr(l.arabic)+'</div></div>'+
   (!isVocab?'<div class="lesson-progress"><span class="progress-track"><span style="width:'+100*lessonDone(l)/l.sections.length+'%"></span></span><span>'+lessonDone(l)+' of '+l.sections.length+' complete</span></div>':"")+'</div>';
 }
 function toggleButton(name,label,on){return '<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'"><span class="checkmark">'+(on?'✓':'○')+'</span>'+label+'</button>'}
-function audioButton(ar){return '<button class="audio-btn" data-speak="'+esc(ar)+'" aria-label="Listen to Arabic" title="Listen using your device’s Arabic voice"><span class="audio-icon">▶</span> Listen</button>'}
+function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play the ElevenLabs recording"><span class="audio-icon">▶</span> Listen</button>'}
 function renderLesson(){
   const l=lesson(), i=sectionIndex(), s=l.sections[i];
   main.innerHTML=header(l,false)+'<div class="section-panel"><div class="section-top"><div><div class="section-number">Sublesson '+(i+1)+' of '+l.sections.length+'</div><h2>'+esc(s.title)+'</h2></div><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></div>'+
-  '<div class="chat-meta"><span><span class="legend-dot"></span>'+esc(l.other+' · '+l.role)+'</span><span><span class="legend-dot blue"></span>James · You</span></div><div class="chat">'+s.lines.map((m,index)=>{
-    const mine=m.speaker==="james";return '<article class="message '+(mine?'mine':'')+'"><span class="message-label">'+(mine?'James':esc(l.other))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar)+'</div></article>';
+  '<div class="chat-meta"><span><span class="legend-dot"></span>'+esc(l.role)+'</span><span><span class="legend-dot blue"></span>Me</span></div><div class="chat">'+s.lines.map((m,index)=>{
+    const mine=m.speaker==="james";return '<article class="message '+(mine?'mine':'')+'"><span class="message-label">'+(mine?'Me':esc(l.role))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,mine?"me":l.id==="customs"?"male":"female")+'</div></article>';
   }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div></div>';
   renderLessonFooter();
 }
@@ -78,15 +78,21 @@ function renderVocabBody(){
  host.innerHTML='<div class="flash-wrap"><div class="flash-top"><span>Card '+(flashIndex+1)+' of '+words.length+'</span><span class="pill '+(supp?'supp':'')+'">'+(supp?'Supplementary':'Core vocabulary')+'</span></div><button class="flash" data-action="flip" aria-label="Flip vocabulary card">'+(useAr?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'<div class="word-en">'+esc(w.en)+'</div>')+(flipped?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'<span class="flash-hint">'+(flipped?'Tap to see front':'Tap to reveal')+'</span></button><div class="flash-controls"><button class="btn" data-action="card-prev" '+(!flashIndex?'disabled':'')+'>Previous</button>'+audioButton(w.ar)+'<button class="btn primary" data-action="card-next" '+(flashIndex===words.length-1?'disabled':'')+'>Next</button></div><div class="flash-rating"><span>How well do you know this word?</span>'+ratings(w)+'</div></div>';
 }
 function render(){renderShell();if(state.view==="vocabulary")renderVocab();else renderLesson()}
-let talking=null;
-function stopAudio(){if("speechSynthesis" in window)window.speechSynthesis.cancel();if(talking)talking.classList.remove("active");talking=null}
-function speak(ar,button){
- if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){notify("Audio is not available in this browser.");return}
- if(talking===button){stopAudio();return}stopAudio();
- const voices=window.speechSynthesis.getVoices(), voice=voices.find(v=>v.lang.toLowerCase().startsWith("ar"));
- if(voices.length&&!voice){notify("No Arabic text-to-speech voice is installed on this device.");return}
- const u=new SpeechSynthesisUtterance(ar);u.lang="ar";u.rate=.78;if(voice)u.voice=voice;
- talking=button;button.classList.add("active");u.onend=()=>{if(talking===button){button.classList.remove("active");talking=null}};u.onerror=()=>{if(talking===button){button.classList.remove("active");talking=null;notify("Arabic audio is unavailable on this device.")}};window.speechSynthesis.speak(u)
+let talking=null,player=null;
+function stopAudio(){
+ if(player){const old=player;player=null;old.onended=null;old.onerror=null;old.pause();old.removeAttribute("src");old.load()}
+ if(talking)talking.classList.remove("active");talking=null;
+}
+function speak(ar,voice,button){
+ if(talking===button){stopAudio();return}
+ stopAudio();
+ const path=window.MOSA_FAST_AUDIO?.[voice]?.[ar];
+ if(!path){notify("This ElevenLabs recording has not been generated yet.");return}
+ const audio=new Audio(path);
+ player=audio;talking=button;button.classList.add("active");
+ audio.onended=()=>{if(player===audio)stopAudio()};
+ audio.onerror=()=>{if(player===audio){stopAudio();notify("Could not load this recording. Check your connection.")}};
+ audio.play().catch(()=>{if(player===audio){stopAudio();notify("Could not play this recording.")}});
 }
 document.addEventListener("click",ev=>{
  const b=ev.target.closest("button, a[data-view]");if(!b||b.disabled)return;const d=b.dataset;
@@ -96,7 +102,7 @@ document.addEventListener("click",ev=>{
  if(d.toggle){const k=d.toggle;if(!Object.prototype.hasOwnProperty.call(defaults,k))return; if(["vocabArabic","vocabEnglish","vocabTranslit"].includes(k)&&state[k]&&["vocabArabic","vocabEnglish","vocabTranslit"].filter(x=>state[x]).length===1){notify("Keep at least one vocabulary field visible.");return}state[k]=!state[k];persist();if(state.view==="vocabulary")renderVocab();else renderLesson();return}
  if(d.collection){state.collection=d.collection;flashIndex=0;flipped=false;persist();renderVocab();return}
  if(d.mode){state.vocabMode=d.mode;flashIndex=0;flipped=false;persist();renderVocab();return}
- if(d.speak){speak(d.speak,b);return}
+ if(d.speak){speak(d.speak,d.voice||"vocab",b);return}
  if(d.rating){state.ratings[d.word]=state.ratings[d.word]===d.rating?undefined:d.rating;persist();renderVocabBody();return}
  switch(d.action){
  case "previous":prevNext(-1);break;case "next":prevNext(1);break;case "complete":toggleComplete();break;case "to-vocab":selectView("vocabulary");break;
