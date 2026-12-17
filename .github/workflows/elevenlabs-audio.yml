@@ -53,8 +53,12 @@ jobs:
           import hashlib, pathlib, re
           p=pathlib.Path('sw.js')
           token=hashlib.sha256(pathlib.Path('audio-map.js').read_bytes()).hexdigest()[:12]
-          p.write_text(re.sub(r'const CACHE = PREFIX \+ "[^"]+";',f'const CACHE = PREFIX + "elevenlabs-{token}";',p.read_text()))
+          sw=re.sub(r'const CACHE = PREFIX \+ "[^"]+";',f'const CACHE = PREFIX + "elevenlabs-{token}";',p.read_text())
+          sw=re.sub(r'audio-map\.js\?v=[^"]+',f'audio-map.js?v=audio-{token}',sw)
+          p.write_text(sw)
+          p=pathlib.Path('index.html')
+          p.write_text(re.sub(r'audio-map\.js\?v=[^"]+',f'audio-map.js?v=audio-{token}',p.read_text()))
           PY
-          git add sw.js
+          git add sw.js index.html
           git commit -m "Publish validated MoSA FAST ElevenLabs recordings"
           git push origin HEAD:main
