@@ -23,22 +23,19 @@
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#lessons" data-view="lessons" aria-label="MoSA FAST home"><span class="brand-icon" lang="ar">م</span><span class="brand-text">MoSA <strong>FAST</strong><small>Modern Standard Arabic</small></span></a>
+    <a class="brand" href="#lessons" data-view="lessons" aria-label="MoSA FAST home"><span class="brand-icon" lang="ar">م</span><span>MoSA <strong>FAST</strong></span></a>
     <nav class="top-tabs" aria-label="Main navigation">
-      <button data-view="lessons" class="top-tab"><span class="nav-symbol">▤</span> Lessons</button>
-      <button data-view="vocabulary" class="top-tab"><span class="nav-symbol">▧</span> Vocabulary</button>
+      <button data-view="lessons" class="top-tab">Lessons</button>
+      <button data-view="vocabulary" class="top-tab">Vocabulary</button>
     </nav>
-    <div class="header-progress"><span id="overall-progress-text"></span><span class="progress-track"><span id="overall-progress-bar"></span></span></div>
   </div>
 </header>
-<main class="layout">
-  <aside class="sidebar" id="sidebar" aria-label="Course outline"></aside>
-  <section class="main-area" id="main-area" aria-live="off"></section>
-</main>
+<main class="layout"><section class="main-area" id="main-area"></section></main>
 <nav class="mobile-nav" aria-label="Main navigation">
-  <button data-view="lessons"><span class="nav-symbol">▤</span>Lessons</button>
-  <button data-view="vocabulary"><span class="nav-symbol">▧</span>Vocabulary</button>
+  <button data-view="lessons"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 2v-6a8 8 0 0 1 8-12h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/></svg>Lessons</button>
+  <button data-view="vocabulary"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></svg>Vocabulary</button>
 </nav>
+<dialog id="study-dialog" aria-label="Study options"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -7,10 +7,10 @@ on:
         description: 'What should be generated?'
         type: choice
         required: true
-        default: conversations
+        default: all
         options:
-          - conversations
           - all
+          - conversations
           - verify
 
 permissions:

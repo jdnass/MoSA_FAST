@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -35,7 +36,15 @@ def request(path, data=None):
             return response.read(), response.headers
     except urllib.error.HTTPError as e:
         # Do not emit response bodies, URLs containing private voice IDs, or request headers.
-        raise RuntimeError(f"ElevenLabs request failed (HTTP {e.code}). Check API permissions, voice access and available credits.") from None
+        code = ""
+        try:
+            detail = json.loads(e.read(65536)).get("detail", {})
+            candidate = detail.get("status") if isinstance(detail, dict) else ""
+            if isinstance(candidate, str) and re.fullmatch(r"[a-zA-Z0-9_]{1,64}", candidate):
+                code = f"; {candidate}"
+        except Exception:
+            pass
+        raise RuntimeError(f"ElevenLabs request failed (HTTP {e.code}{code}). Check API permissions, voice access and available credits.") from None
     except urllib.error.URLError:
         raise RuntimeError("Could not reach ElevenLabs. Retry after checking connectivity.") from None
 

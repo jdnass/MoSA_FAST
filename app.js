@@ -1,12 +1,19 @@
 "use strict";
 const lessons=window.MOSA_LESSONS;
-const main=document.getElementById("main-area"), sidebar=document.getElementById("sidebar");
+const main=document.getElementById("main-area");
+const dialog=document.getElementById("study-dialog");
 const KEY="mosa-fast-study-v1";
-const defaults={view:"lessons",lesson:0,sections:{customs:0,exchange:0},dialogueEnglish:true,harakat:true,collection:"core",vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{}};
+const defaults={view:"lessons",lesson:0,sections:{customs:0,exchange:0},dialogueEnglish:true,harakat:true,collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{}};
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let state={...defaults,...saved,sections:{...defaults.sections,...saved.sections},completed:{...saved.completed},ratings:{...saved.ratings}};
-if(!lessons[state.lesson])state.lesson=0;if(!["lessons","vocabulary"].includes(state.view))state.view="lessons";
-let search="",flashIndex=0,flipped=false,toastTimer;
+if(!saved.collections && saved.collection)state.collections=saved.collection==="all"?["standard","extended"]:saved.collection==="supplemental"?["extended"]:["standard"];
+state.collections=Array.isArray(state.collections)?state.collections.filter(c=>["standard","extended"].includes(c)):["standard"];
+state.lessonFilters=Array.isArray(state.lessonFilters)?state.lessonFilters.filter(id=>lessons.some(l=>l.id===id)):[];
+state.strengthFilters=Array.isArray(state.strengthFilters)?state.strengthFilters.filter(s=>["Strong","Medium","Weak","Unrated"].includes(s)):[];
+if(!lessons[state.lesson])state.lesson=0;
+if(!["lessons","vocabulary"].includes(state.view))state.view="lessons";
+if(!["list","flashcards"].includes(state.vocabMode))state.vocabMode="list";
+let openThread=false,flashIndex=0,flipped=false,search="",sheetType="",toastTimer;
 const esc=x=>String(x??"").replace(/[&<>"']/g,z=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[z]));
 const bare=x=>String(x).replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]/g,"");
 const norm=x=>bare(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[أإآ]/g,"ا").replace(/ـ/g,"");
@@ -16,103 +23,159 @@ const lesson=()=>lessons[state.lesson];
 const sectionIndex=()=>Math.min(lesson().sections.length-1,Math.max(0,+state.sections[lesson().id]||0));
 const completionKey=(l,i)=>l.id+":"+i;
 const lessonDone=l=>l.sections.filter((s,i)=>state.completed[completionKey(l,i)]).length;
-const totalDone=()=>lessons.reduce((n,l)=>n+lessonDone(l),0);
-const totalSections=lessons.reduce((n,l)=>n+l.sections.length,0);
-const textCount=w=>w.core.length+w.supplemental.length;
+const label=l=>l.id==="customs"?"Customs":l.id==="exchange"?"Currency exchange":l.title;
+const partner=l=>l.id==="exchange"?"Exchange clerk":l.role;
+const voiceFor=(l,m)=>m.speaker==="james"?"me":l.id==="customs"?"male":"female";
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
-function selectLesson(i){if(!lessons[i])return;state.lesson=i;search="";flashIndex=0;flipped=false;stopAudio();persist();render();scrollTop()}
-function selectSection(i){const l=lesson();if(!l.sections[i])return;state.sections[l.id]=i;state.view="lessons";stopAudio();persist();render();scrollTop()}
-function selectView(v){if(!["lessons","vocabulary"].includes(v))return;state.view=v;search="";flashIndex=0;flipped=false;stopAudio();persist();render();scrollTop()}
-function toggleComplete(){const key=completionKey(lesson(),sectionIndex());state.completed[key]=!state.completed[key];persist();renderShell();const bar=document.querySelector(".lesson-progress .progress-track>span"),label=document.querySelector(".lesson-progress>span:last-child");if(bar)bar.style.width=100*lessonDone(lesson())/lesson().sections.length+"%";if(label)label.textContent=lessonDone(lesson())+" of "+lesson().sections.length+" complete";renderLessonFooter()}
-function prevNext(delta){const l=lesson(),i=sectionIndex()+delta;if(i>=0&&i<l.sections.length)selectSection(i);else if(lessons[state.lesson+delta]){const next=state.lesson+delta;state.lesson=next;selectSection(delta===1?0:lessons[next].sections.length-1)}}
+function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;flashIndex=0;flipped=false;persist();render();scrollTop()}
+function selectLesson(i){if(!lessons[i])return;stopAudio();state.lesson=i;state.view="lessons";openThread=true;persist();render();scrollTop()}
+function selectSection(i){const l=lesson();if(!l.sections[i])return;stopAudio();state.sections[l.id]=i;persist();render();scrollTop()}
+function prevNext(delta){const l=lesson(),i=sectionIndex()+delta;if(i>=0&&i<l.sections.length)selectSection(i);else if(lessons[state.lesson+delta]){state.lesson+=delta;selectSection(delta===1?0:lesson().sections.length-1)}}
+function toggleComplete(){const key=completionKey(lesson(),sectionIndex());state.completed[key]=!state.completed[key];persist();renderLessonFooter()}
+const icon=(name)=>{
+ const paths={
+  filter:'<path d="M3 4h18l-7 8v7l-4 2v-9z"/>',
+  audio:'<path d="M3 14v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="7" rx="1.5"/><rect x="17" y="12" width="4" height="7" rx="1.5"/>',
+  list:'<path d="M8 5h13M8 12h13M8 19h13"/><path d="M3 5h.01M3 12h.01M3 19h.01" stroke-width="3"/>',
+  card:'<rect x="7" y="6" width="14" height="15" rx="2"/><path d="M17 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2"/>',
+  gear:'<path d="M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8z"/><path d="M10 2h4l.7 2.2 2 .9 2.1-1 2.8 2.8-1 2.1.9 2L23 12v2l-2.3.7-.9 2 1 2.1-2.8 2.8-2.1-1-2 .9L14 23h-4l-.7-2.2-2-.9-2.1 1-2.8-2.8 1-2.1-.9-2L1 14v-4l2.3-.7.9-2-1-2.1L6 2.4l2.1 1 2-.9z" transform="translate(1 1) scale(.9)"/>',
+  passport:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="11" r="4"/><path d="M8 11h8M12 7c-1.5 2.8-1.5 5.2 0 8M12 7c1.5 2.8 1.5 5.2 0 8M9 18h6"/>',
+  money:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01" stroke-width="3"/>',
+  right:'<path d="m9 6 6 6-6 6"/>',left:'<path d="m15 6-6 6 6 6"/>',
+  messages:'<path d="M21 11.5a8 8 0 0 1-8 8H7l-4 2v-6a8 8 0 0 1 8-12h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/>',
+  book:'<path d="M12 5v16M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
+  volume:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/>',
+  close:'<path d="m6 6 12 12M18 6 6 18"/>'
+ };
+ return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[name]||"")+'</svg>';
+};
 function renderShell(){
-  document.querySelectorAll("[data-view]").forEach(el=>{if(el.classList.contains("brand"))return;const active=el.dataset.view===state.view;el.classList.toggle("active",active);el.setAttribute("aria-current",active?"page":"false")});
-  document.getElementById("overall-progress-text").textContent=totalDone()+" of "+totalSections+" sublessons";
-  document.getElementById("overall-progress-bar").style.width=100*totalDone()/totalSections+"%";
-  sidebar.innerHTML='<div class="sidebar-head"><h2>Course outline</h2><span>'+lessons.length+' lessons</span></div>'+lessons.map((l,i)=>{
-    const chosen=i===state.lesson, done=lessonDone(l);
-    return '<div class="lesson-nav '+(chosen?'selected':'')+'"><button class="lesson-button" data-lesson="'+i+'" '+(chosen?'aria-current="true"':'')+'><span class="lesson-num">'+(i+1)+'</span><span class="lesson-name">'+esc(l.title)+'<small>'+(state.view==="lessons"?done+' / '+l.sections.length+' completed':textCount(l)+' vocabulary entries')+'</small></span></button>'+
-      (chosen&&state.view==="lessons"?'<ul class="sublist">'+l.sections.map((s,j)=>'<li><button data-section="'+j+'" class="sub-button '+(sectionIndex()===j?'active':'')+'" '+(sectionIndex()===j?'aria-current="step"':'')+'><span class="sub-dot '+(state.completed[completionKey(l,j)]?'done':'')+'">'+(state.completed[completionKey(l,j)]?'✓':j+1)+'</span><span>'+esc(s.title)+'</span></button></li>').join("")+'</ul>':"")+
-      (chosen&&state.view==="vocabulary"?'<div class="side-vocab"><span><strong>'+l.core.length+'</strong> Core vocabulary</span><span><strong>'+l.supplemental.length+'</strong> Supplementary vocabulary</span></div>':"")+
-      '</div>';
-  }).join("");
+ document.querySelectorAll("[data-view]").forEach(el=>{if(el.classList.contains("brand"))return;const active=el.dataset.view===state.view;el.classList.toggle("active",active);el.setAttribute("aria-current",active?"page":"false")});
 }
-function header(l,isVocab){
-  return '<div class="mobile-selector"><div class="selector-row"><label for="lesson-select">Lesson</label><select id="lesson-select" data-select="lesson">'+lessons.map((x,i)=>'<option value="'+i+'" '+(i===state.lesson?'selected':'')+'>'+(i+1)+'. '+esc(x.title)+'</option>').join("")+'</select></div>'+
-  (!isVocab?'<div class="selector-row"><label for="section-select">Part</label><select id="section-select" data-select="section">'+l.sections.map((s,i)=>'<option value="'+i+'" '+(i===sectionIndex()?'selected':'')+'>'+(i+1)+'. '+esc(s.title)+(state.completed[completionKey(l,i)]?' ✓':'')+'</option>').join("")+'</select></div>':"")+
-  '</div><div class="page-head"><div class="head-row"><div><div class="eyebrow">Lesson '+(state.lesson+1)+(isVocab?' · Vocabulary':' · Conversation')+'</div><h1>'+esc(l.title)+'</h1><p class="head-subtitle">'+(isVocab?l.core.length+' core entries · '+l.supplemental.length+' supplementary entries':l.sections.length+' sublessons · '+esc(l.role)+' and Me')+'</p></div><div class="head-ar" lang="ar" dir="rtl">'+showAr(l.arabic)+'</div></div>'+
-  (!isVocab?'<div class="lesson-progress"><span class="progress-track"><span style="width:'+100*lessonDone(l)/l.sections.length+'%"></span></span><span>'+lessonDone(l)+' of '+l.sections.length+' complete</span></div>':"")+'</div>';
+const toggleButton=(name,label,on)=>'<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'">'+esc(label)+'</button>';
+function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play ElevenLabs audio">'+icon("volume")+'</button>'}
+function renderInbox(){
+ main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+(l.id==="exchange"?"exchange":"")+'">'+icon(l.id==="exchange"?"money":"passport")+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
 }
-function toggleButton(name,label,on){return '<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'"><span class="checkmark">'+(on?'✓':'○')+'</span>'+label+'</button>'}
-function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play the ElevenLabs recording"><span class="audio-icon">▶</span> Listen</button>'}
 function renderLesson(){
-  const l=lesson(), i=sectionIndex(), s=l.sections[i];
-  main.innerHTML=header(l,false)+'<div class="section-panel"><div class="section-top"><div><div class="section-number">Sublesson '+(i+1)+' of '+l.sections.length+'</div><h2>'+esc(s.title)+'</h2></div><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></div>'+
-  '<div class="chat-meta"><span><span class="legend-dot"></span>'+esc(l.role)+'</span><span><span class="legend-dot blue"></span>Me</span></div><div class="chat">'+s.lines.map((m,index)=>{
-    const mine=m.speaker==="james";return '<article class="message '+(mine?'mine':'')+'"><span class="message-label">'+(mine?'Me':esc(l.role))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,mine?"me":l.id==="customs"?"male":"female")+'</div></article>';
-  }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div></div>';
-  renderLessonFooter();
+ if(!openThread){renderInbox();return}
+ const l=lesson(),i=sectionIndex(),s=l.sections[i];
+ main.innerHTML='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></header><div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div><div class="chat">'+s.lines.map(m=>{
+   const mine=m.speaker==="james";
+   return '<article class="message '+(mine?'mine':'')+'"><span class="message-label">'+(mine?'Me':esc(partner(l)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
+ }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div>';
+ renderLessonFooter();
 }
-function renderLessonFooter(){const f=document.getElementById("lesson-footer");if(!f)return;const l=lesson(),i=sectionIndex();const done=!!state.completed[completionKey(l,i)], isFirst=state.lesson===0&&i===0,isLast=state.lesson===lessons.length-1&&i===l.sections.length-1;
-  f.innerHTML='<button class="btn" data-action="previous" '+(isFirst?'disabled':'')+'>Previous</button><span class="footer-index">'+(i+1)+' / '+l.sections.length+'</span><div class="footer-right"><button class="btn '+(done?'complete':'')+'" data-action="complete" aria-pressed="'+done+'">'+(done?'✓ Completed':'Mark complete')+'</button><button class="btn primary" data-action="'+(isLast?'to-vocab':'next')+'">'+(isLast?'Vocabulary':i===l.sections.length-1?'Next lesson':'Next')+'</button></div>';
+function renderLessonFooter(){const f=document.getElementById("lesson-footer");if(!f)return;const l=lesson(),i=sectionIndex(),done=!!state.completed[completionKey(l,i)],first=state.lesson===0&&i===0,last=state.lesson===lessons.length-1&&i===l.sections.length-1;
+ f.innerHTML='<button class="btn" data-action="previous" '+(first?'disabled':'')+'>Previous</button><span class="footer-index">'+(i+1)+' / '+l.sections.length+'</span><div class="footer-right"><button class="btn '+(done?'complete':'')+'" data-action="complete" aria-pressed="'+done+'">'+(done?'✓ Completed':'Mark complete')+'</button><button class="btn primary" data-action="'+(last?'to-vocab':'next')+'">'+(last?'Vocabulary':'Next')+'</button></div>';
 }
 function deckWords(){
-  const l=lesson();let words=state.collection==="all"?[...l.core,...l.supplemental]:state.collection==="supplemental"?l.supplemental:l.core;
-  if(search.trim()){const q=norm(search.trim());words=words.filter(w=>norm(w.ar+" "+w.en+" "+w.tr).includes(q))}
-  return words;
+ const collections=state.collections.length?state.collections:["standard","extended"],seen=new Set(),words=[];
+ for(const l of lessons){
+  if(state.lessonFilters.length&&!state.lessonFilters.includes(l.id))continue;
+  const candidates=[...(collections.includes("standard")?l.core:[]),...(collections.includes("extended")?l.supplemental:[])];
+  for(const w of candidates){
+   const key=w.kind+"|"+norm(w.ar)+"|"+norm(w.en);
+   if(seen.has(key))continue;seen.add(key);words.push(w);
+  }
+ }
+ return words.filter(w=>(!state.strengthFilters.length||state.strengthFilters.includes(state.ratings[w.id]||"Unrated"))&&(!search.trim()||norm(w.ar+" "+w.en+" "+w.tr).includes(norm(search.trim()))));
 }
 function ratings(w){return '<div class="rating" aria-label="Confidence for '+esc(w.en)+'">'+["Strong","Medium","Weak"].map(r=>'<button class="'+r.toLowerCase()+' '+(state.ratings[w.id]===r?'selected':'')+'" data-rating="'+r+'" data-word="'+esc(w.id)+'" aria-pressed="'+(state.ratings[w.id]===r)+'">'+r+'</button>').join("")+'</div>'}
+function toolbarButton(action,ico,title,extra=""){return '<button class="toolbar-button" data-action="'+action+'" aria-label="'+esc(title)+'" title="'+esc(title)+'">'+icon(ico)+extra+'</button>'}
 function renderVocab(){
- const l=lesson();const count={core:l.core.length,supplemental:l.supplemental.length,all:textCount(l)};
- main.innerHTML=header(l,true)+'<div class="section-panel"><div class="vocab-toolbar"><div class="controls-row"><div class="segmented" aria-label="Vocabulary collection">'+[["core","Core"],["supplemental","Supplementary"],["all","All"]].map(([v,t])=>'<button class="seg '+(state.collection===v?'active':'')+'" data-collection="'+v+'" aria-pressed="'+(state.collection===v)+'">'+t+' <span class="count">'+count[v]+'</span></button>').join("")+'</div><div class="segmented" aria-label="Study mode">'+[["list","List"],["flashcards","Flashcards"]].map(([v,t])=>'<button data-mode="'+v+'" class="seg '+(state.vocabMode===v?'active':'')+'" aria-pressed="'+(state.vocabMode===v)+'">'+t+'</button>').join("")+'</div></div><div class="controls-row"><div class="search-box"><label class="visually-hidden" for="word-search">Search vocabulary</label><input id="word-search" type="search" placeholder="Search Arabic or English" value="'+esc(search)+'" autocomplete="off"></div><div class="field-toggle">'+(state.vocabMode==="list"?toggleButton("vocabArabic","Arabic",state.vocabArabic)+toggleButton("vocabEnglish","English",state.vocabEnglish)+toggleButton("vocabTranslit","Transliteration",state.vocabTranslit):'<button class="setting active" data-action="flip-front">'+(state.front==="ar"?"Arabic first":"English first")+'</button>')+toggleButton("harakat","Harakat",state.harakat)+'</div></div></div><div class="vocab-body" id="vocab-body"></div></div>';
+ const count=state.collections.length+state.lessonFilters.length+state.strengthFilters.length;
+ main.innerHTML='<header class="page-header vocab-heading"><h1>Vocabulary</h1><div class="toolbar" aria-label="Vocabulary controls">'+toolbarButton("filter","filter","Filter vocabulary",count?'<span class="filter-badge">'+count+'</span>':'')+toolbarButton("audio-sheet","audio","Vocabulary audio")+toolbarButton("mode",state.vocabMode==="list"?"card":"list",state.vocabMode==="list"?"Switch to card view":"Switch to list view")+toolbarButton("settings","gear","Vocabulary settings")+'</div></header><div id="vocab-body"></div>';
  renderVocabBody();
 }
-function wordCard(w,index){const supp=w.kind==="supplemental";return '<article class="word-card '+(supp?"supp":"")+'"><div>'+(state.vocabArabic?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'')+(state.vocabEnglish?'<div class="word-en">'+esc(w.en)+'</div>':'')+(state.vocabTranslit?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'</div><div class="word-meta"><span class="word-source">'+esc(w.source)+'</span>'+audioButton(w.ar)+'</div>'+ratings(w)+'</article>'}
 function renderVocabBody(){
  const host=document.getElementById("vocab-body");if(!host)return;const words=deckWords();
- if(!words.length){host.innerHTML='<div class="empty"><strong>No matching words</strong>Try another search or choose a different collection.</div>';return}
- const rated=words.filter(w=>state.ratings[w.id]).length;
- if(state.vocabMode==="list"){host.innerHTML='<div class="vocab-summary">'+words.length+' '+(words.length===1?'entry':'entries')+' · '+rated+' rated</div><div class="word-grid">'+words.map(wordCard).join("")+'</div>';return}
- flashIndex=Math.max(0,Math.min(words.length-1,flashIndex));const w=words[flashIndex];const arFront=state.front==="ar", useAr=flipped?!arFront:arFront;const supp=w.kind==="supplemental";
- host.innerHTML='<div class="flash-wrap"><div class="flash-top"><span>Card '+(flashIndex+1)+' of '+words.length+'</span><span class="pill '+(supp?'supp':'')+'">'+(supp?'Supplementary':'Core vocabulary')+'</span></div><button class="flash" data-action="flip" aria-label="Flip vocabulary card">'+(useAr?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'<div class="word-en">'+esc(w.en)+'</div>')+(flipped?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'<span class="flash-hint">'+(flipped?'Tap to see front':'Tap to reveal')+'</span></button><div class="flash-controls"><button class="btn" data-action="card-prev" '+(!flashIndex?'disabled':'')+'>Previous</button>'+audioButton(w.ar)+'<button class="btn primary" data-action="card-next" '+(flashIndex===words.length-1?'disabled':'')+'>Next</button></div><div class="flash-rating"><span>How well do you know this word?</span>'+ratings(w)+'</div></div>';
+ if(!words.length){host.innerHTML='<div class="empty">No matching words.<button class="btn" data-action="filter">Change filters</button></div>';return}
+ if(state.vocabMode==="list"){
+  host.innerHTML='<section class="vocab-list" aria-label="Vocabulary list">'+words.map(w=>'<button class="vocab-list-row" data-speak="'+esc(w.ar)+'" data-voice="vocab" aria-label="Listen to '+esc(w.en)+'"><span class="list-en">'+(state.vocabEnglish?esc(w.en):'')+'</span><span class="list-ar" lang="ar" dir="rtl">'+(state.vocabArabic?showAr(w.ar):'')+'</span><span class="list-tr">'+(state.vocabTranslit?esc(w.tr):'')+'</span></button>').join("")+'</section>';
+  return;
+ }
+ flashIndex=Math.max(0,Math.min(words.length-1,flashIndex));const w=words[flashIndex],arFront=state.front==="ar",useAr=flipped?!arFront:arFront;
+ host.innerHTML='<div class="flash-wrap"><div class="flash-top"><span>Card '+(flashIndex+1)+' of '+words.length+'</span><span class="collection-label">'+(w.kind==="supplemental"?"Extended":"Standard")+'</span></div><button class="flash" data-action="flip" aria-label="Flip vocabulary card">'+(useAr?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'<div class="word-en">'+esc(w.en)+'</div>')+(flipped&&state.vocabTranslit?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'<span class="flash-hint">'+(flipped?'Tap to see front':'Tap to reveal')+'</span></button><div class="flash-controls"><button class="btn" data-action="card-prev" '+(!flashIndex?'disabled':'')+'>Previous</button>'+audioButton(w.ar)+'<button class="btn primary" data-action="card-next" '+(flashIndex===words.length-1?'disabled':'')+'>Next</button></div><div class="flash-rating"><span>How well do you know this word?</span>'+ratings(w)+'</div></div>';
 }
+const chip=(group,value,title,selected)=>'<button class="chip '+(selected?'active':'')+'" data-filter="'+esc(group)+'" data-value="'+esc(value)+'" aria-pressed="'+selected+'">'+esc(title)+'</button>';
+function renderSheet(){
+ const header=title=>'<header class="sheet-head"><h2>'+title+'</h2><button class="toolbar-button" data-action="close-sheet" aria-label="Close">'+icon("close")+'</button></header>';
+ if(sheetType==="filter"){
+   dialog.innerHTML=header("Filter vocabulary")+'<div class="sheet-content"><label class="search-label" for="word-search">Search</label><input id="word-search" type="search" placeholder="Search English or Arabic" value="'+esc(search)+'"><h3>Collections</h3><div class="chips">'+[["standard","Standard"],["extended","Extended"]].map(([v,t])=>chip("collections",v,t,state.collections.includes(v))).join("")+'</div><h3>Lessons</h3><div class="chips">'+lessons.map(l=>chip("lessonFilters",l.id,label(l),state.lessonFilters.includes(l.id))).join("")+'</div><h3>Word strength</h3><div class="chips">'+["Strong","Medium","Weak","Unrated"].map(r=>chip("strengthFilters",r,r,state.strengthFilters.includes(r))).join("")+'</div></div><footer class="sheet-footer"><button class="btn" data-action="clear-filters">Clear all</button><button class="btn primary" data-action="close-sheet">Done · <span id="filtered-count">'+deckWords().length+'</span> words</button></footer>';
+ }else if(sheetType==="settings"){
+   dialog.innerHTML=header("Study options")+'<div class="sheet-content"><h3>Show in list</h3><div class="chips">'+toggleButton("vocabEnglish","English",state.vocabEnglish)+toggleButton("vocabArabic","Arabic",state.vocabArabic)+toggleButton("vocabTranslit","Transliteration",state.vocabTranslit)+'</div><h3>Arabic</h3><div class="chips">'+toggleButton("harakat","Harakat",state.harakat)+'</div><h3>Flashcard front</h3><div class="chips">'+chip("front","ar","Arabic",state.front==="ar")+chip("front","en","English",state.front==="en")+'</div></div><footer class="sheet-footer"><button class="btn primary" data-action="close-sheet">Done</button></footer>';
+ }else if(sheetType==="audio"){
+   const words=deckWords(),available=words.filter(w=>recordingPath(w.ar,"vocab")).length;
+   dialog.innerHTML=header("Vocabulary audio")+'<div class="sheet-content"><p class="muted">'+available+' of '+words.length+' selected words have recordings.</p><p id="audio-status">'+(queue.length?'Playing vocabulary…':'Play the filtered words in order, twice per word.')+'</p></div><footer class="sheet-footer"><button class="btn" data-action="stop-queue">Stop</button><button class="btn primary" data-action="start-queue" '+(!available?'disabled':'')+'>Play</button></footer>';
+ }
+}
+function openSheet(type){sheetType=type;renderSheet();if(!dialog.open)dialog.showModal()}
+function closeSheet(){if(dialog.open)dialog.close();sheetType=""}
+function updateFilterCount(){const target=document.getElementById("filtered-count");if(target)target.textContent=deckWords().length}
 function render(){renderShell();if(state.view==="vocabulary")renderVocab();else renderLesson()}
-let talking=null,player=null;
+let talking=null,player=null,queue=[],queueIndex=0,queueTimer=null;
+function recordingPath(ar,voice){return window.MOSA_FAST_AUDIO?.[voice]?.[ar]||null}
 function stopAudio(){
+ clearTimeout(queueTimer);queueTimer=null;queue=[];queueIndex=0;
  if(player){const old=player;player=null;old.onended=null;old.onerror=null;old.pause();old.removeAttribute("src");old.load()}
  if(talking)talking.classList.remove("active");talking=null;
+ const status=document.getElementById("audio-status");if(status)status.textContent="Playback stopped.";
 }
 function speak(ar,voice,button){
- if(talking===button){stopAudio();return}
- stopAudio();
- const path=window.MOSA_FAST_AUDIO?.[voice]?.[ar];
+ if(talking===button){stopAudio();return}stopAudio();
+ const path=recordingPath(ar,voice);
  if(!path){notify("This ElevenLabs recording has not been generated yet.");return}
- const audio=new Audio(path);
- player=audio;talking=button;button.classList.add("active");
+ const audio=new Audio(path);player=audio;talking=button;button.classList.add("active");
  audio.onended=()=>{if(player===audio)stopAudio()};
  audio.onerror=()=>{if(player===audio){stopAudio();notify("Could not load this recording. Check your connection.")}};
  audio.play().catch(()=>{if(player===audio){stopAudio();notify("Could not play this recording.")}});
 }
+function startQueue(){
+ stopAudio();queue=deckWords().filter(w=>recordingPath(w.ar,"vocab")).flatMap(w=>[w,w]);
+ if(!queue.length){notify("No recordings available for the selected words.");return}
+ const audio=new Audio();player=audio;
+ const step=()=>{if(player!==audio)return;if(queueIndex>=queue.length){stopAudio();const s=document.getElementById("audio-status");if(s)s.textContent="Playback complete.";return}
+   const w=queue[queueIndex],status=document.getElementById("audio-status");if(status)status.textContent="Playing "+(Math.floor(queueIndex/2)+1)+" / "+(queue.length/2)+" · "+w.en;
+   audio.src=recordingPath(w.ar,"vocab");audio.play().catch(()=>{if(player===audio){stopAudio();notify("Could not play vocabulary audio.")}});
+ };
+ audio.onended=()=>{if(player===audio){queueIndex++;queueTimer=setTimeout(step,650)}};
+ audio.onerror=()=>{if(player===audio){stopAudio();notify("A recording could not be loaded.")}};
+ step();
+}
 document.addEventListener("click",ev=>{
- const b=ev.target.closest("button, a[data-view]");if(!b||b.disabled)return;const d=b.dataset;
+ const b=ev.target.closest("button,a[data-view]");if(!b||b.disabled)return;const d=b.dataset;
  if(d.view){ev.preventDefault();selectView(d.view);return}
  if(d.lesson!==undefined){selectLesson(Number(d.lesson));return}
- if(d.section!==undefined){selectSection(Number(d.section));return}
- if(d.toggle){const k=d.toggle;if(!Object.prototype.hasOwnProperty.call(defaults,k))return; if(["vocabArabic","vocabEnglish","vocabTranslit"].includes(k)&&state[k]&&["vocabArabic","vocabEnglish","vocabTranslit"].filter(x=>state[x]).length===1){notify("Keep at least one vocabulary field visible.");return}state[k]=!state[k];persist();if(state.view==="vocabulary")renderVocab();else renderLesson();return}
- if(d.collection){state.collection=d.collection;flashIndex=0;flipped=false;persist();renderVocab();return}
- if(d.mode){state.vocabMode=d.mode;flashIndex=0;flipped=false;persist();renderVocab();return}
+ if(d.toggle){const k=d.toggle;if(!Object.prototype.hasOwnProperty.call(defaults,k))return;
+  if(["vocabArabic","vocabEnglish","vocabTranslit"].includes(k)&&state[k]&&["vocabArabic","vocabEnglish","vocabTranslit"].filter(x=>state[x]).length===1){notify("Keep at least one vocabulary field visible.");return}
+  state[k]=!state[k];persist();render();if(sheetType)renderSheet();return
+ }
+ if(d.filter){
+  if(d.filter==="front")state.front=d.value;
+  else if(["collections","lessonFilters","strengthFilters"].includes(d.filter)){const values=state[d.filter];state[d.filter]=values.includes(d.value)?values.filter(v=>v!==d.value):[...values,d.value]}
+  else return;
+  flashIndex=0;flipped=false;persist();renderVocab();renderSheet();return
+ }
  if(d.speak){speak(d.speak,d.voice||"vocab",b);return}
  if(d.rating){state.ratings[d.word]=state.ratings[d.word]===d.rating?undefined:d.rating;persist();renderVocabBody();return}
  switch(d.action){
+ case "back":stopAudio();openThread=false;renderInbox();scrollTop();break;
  case "previous":prevNext(-1);break;case "next":prevNext(1);break;case "complete":toggleComplete();break;case "to-vocab":selectView("vocabulary");break;
+ case "filter":openSheet("filter");break;case "settings":openSheet("settings");break;case "audio-sheet":openSheet("audio");break;
+ case "close-sheet":closeSheet();break;
+ case "clear-filters":state.collections=[];state.lessonFilters=[];state.strengthFilters=[];search="";flashIndex=0;flipped=false;persist();renderVocab();renderSheet();break;
+ case "mode":stopAudio();state.vocabMode=state.vocabMode==="list"?"flashcards":"list";flashIndex=0;flipped=false;persist();renderVocab();break;
  case "flip":flipped=!flipped;renderVocabBody();break;
  case "card-prev":flashIndex--;flipped=false;stopAudio();renderVocabBody();break;
  case "card-next":flashIndex++;flipped=false;stopAudio();renderVocabBody();break;
- case "flip-front":state.front=state.front==="ar"?"en":"ar";flipped=false;persist();renderVocab();break;
+ case "start-queue":startQueue();break;case "stop-queue":stopAudio();break;
  }
 });
-document.addEventListener("change",ev=>{const s=ev.target.dataset.select;if(s==="lesson")selectLesson(Number(ev.target.value));if(s==="section")selectSection(Number(ev.target.value))});
-document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=ev.target.value;flashIndex=0;flipped=false;renderVocabBody()}});
+dialog.addEventListener("close",()=>{sheetType=""});
+dialog.addEventListener("click",ev=>{if(ev.target===dialog){const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)closeSheet()}});
+document.addEventListener("change",ev=>{if(ev.target.dataset.select==="section")selectSection(Number(ev.target.value))});
+document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=ev.target.value;flashIndex=0;flipped=false;renderVocabBody();updateFilterCount()}});
 if(location.hash==="#vocabulary")state.view="vocabulary";
 render();
