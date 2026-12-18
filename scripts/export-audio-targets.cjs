@@ -10,7 +10,7 @@ for(const l of MOSA_LESSONS) {
   for(const s of l.sections) {
     for(const m of s.lines) {
       if(!["james","other"].includes(m.speaker)) throw new Error("Unknown speaker");
-      const voice = m.speaker === "james" ? "me" : l.id === "customs" ? "male" : l.id === "exchange" ? "female" : null;
+      const voice = m.speaker === "james" ? "me" : l.partnerVoice;
       if(!voice) throw new Error("Assign a voice to this conversation partner");
       targets.push({role:voice,text:m.ar});
     }
