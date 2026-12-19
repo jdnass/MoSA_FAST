@@ -27,7 +27,7 @@ const completionKey=(l,i)=>l.id+":"+i;
 const lessonDone=l=>l.sections.filter((s,i)=>state.completed[completionKey(l,i)]).length;
 const label=l=>l.id==="customs"?"Customs":l.id==="exchange"?"Currency exchange":l.title;
 const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
-const voiceFor=(l,m)=>m.speaker==="james"?"me":l.partnerVoice;
+const voiceFor=(l,m)=>m.speaker==="narrator"?"vocab":m.speaker==="james"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
 function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;flashIndex=0;flipped=false;persist();render();scrollTop()}
@@ -68,7 +68,8 @@ function lessonPlaybackControls(){
 function renderLesson(){
  if(!openThread){renderInbox();return}
  const l=lesson(),i=sectionIndex(),s=l.sections[i];
- main.innerHTML='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></header><div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat">'+s.lines.map((m,lineIndex)=>{
+ main.innerHTML='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></header><div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat'+(s.kind==="sentences"?' sentence-list':'')+'"'+(s.kind==="sentences"?' aria-label="Supplemental sentences"':'')+'>'+s.lines.map((m,lineIndex)=>{
+   if(s.kind==="sentences")return '<article class="message sentence" data-line-index="'+lineIndex+'"><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
    const mine=m.speaker==="james";
    return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l,s)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
  }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div>';
@@ -166,9 +167,9 @@ function startLessonPlayback(){
  if(state.view!=="lessons"||!openThread)return;
  stopAudio();
  const l=lesson(),scope=state.lessonPlaybackScope,items=conversationPlaylist(l,scope,sectionIndex());
- if(!items.length){notify("There are no recordings in this conversation.");return}
+ if(!items.length){notify("There are no recordings in this selection.");return}
  const missing=items.filter(item=>!item.path).length;
- if(missing){notify(missing+" conversation recording"+(missing===1?" is":"s are")+" unavailable.");return}
+ if(missing){notify(missing+" lesson recording"+(missing===1?" is":"s are")+" unavailable.");return}
  const audio=new Audio(),run={lessonId:l.id,scope,items,index:0};player=audio;lessonRun=run;
  const step=()=>{
   if(player!==audio||lessonRun!==run)return;
@@ -178,10 +179,10 @@ function startLessonPlayback(){
   const row=main.querySelector('[data-line-index="'+item.line+'"]');
   if(row){const bounds=row.getBoundingClientRect();if(bounds.bottom>window.innerHeight-72||bounds.top<180)row.scrollIntoView({behavior:"smooth",block:"center"})}
   audio.src=item.path;
-  audio.play().catch(()=>{if(player===audio){stopAudio("Playback interrupted.");notify("Could not play this conversation recording.")}});
+  audio.play().catch(()=>{if(player===audio){stopAudio("Playback interrupted.");notify("Could not play this lesson recording.")}});
  };
  audio.onended=()=>{if(player===audio&&lessonRun===run){run.index++;queueTimer=setTimeout(step,450)}};
- audio.onerror=()=>{if(player===audio){stopAudio("Playback interrupted.");notify("Could not load a conversation recording. Check your connection.")}};
+ audio.onerror=()=>{if(player===audio){stopAudio("Playback interrupted.");notify("Could not load a lesson recording. Check your connection.")}};
  step();
 }
 function startQueue(){
