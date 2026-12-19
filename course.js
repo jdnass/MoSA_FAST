@@ -179,6 +179,85 @@ window.MOSA_LESSONS=[
  ]
 },
 {
+ id:"exchange",title:"At the currency exchange",arabic:"عِنْدَ مَكْتَبِ الصِّرَافَةِ",other:"Woman",role:"Currency exchange clerk",partnerVoice:"female",
+ core:window.MOSA_CORE[1],
+ note:"The exchange rate and fees in this dialogue are fictional practice examples.",
+ sections:[
+ sub("Currency and purpose","الْمَالُ وَالْهَدَفُ",[
+ M("مَرْحَبًا. كَيْفَ يُمْكِنُنِي أَنْ أُسَاعِدَكَ؟","Hello. How can I help you?"),
+ J("أُرِيدُ أَنْ أُبَدِّلَ بَعْضَ الْمَالِ.","I would like to exchange some money."),
+ M("هَلْ مَعَكَ دُولَارَاتٌ؟","Do you have dollars with you?"),
+ J("نَعَمْ، مَعِي دُولَارَاتٌ.","Yes, I have dollars with me."),
+ M("هَلْ تُرِيدُ جُنَيْهَاتٍ مِصْرِيَّةً؟","Would you like Egyptian pounds?"),
+ J("نَعَمْ، مِنْ فَضْلِكِ.","Yes, please.")
+ ]),
+ sub("Amount and exchange rate","الْمَبْلَغُ وَالسِّعْرُ",[
+ M("كَمْ دُولَارًا تُرِيدُ أَنْ تُبَدِّلَ؟","How many dollars would you like to exchange?"),
+ J("أُرِيدُ أَنْ أُبَدِّلَ عِشْرِينَ دُولَارًا.","I would like to exchange twenty dollars."),
+ M("حَسَنًا.","All right."),
+ J("مَا سِعْرُ الدُّولَارِ الْيَوْمَ؟","What is the price of the dollar today?"),
+ M("الدُّولَارُ بِخَمْسِينَ جُنَيْهًا.","One dollar is fifty pounds."),
+ J("مُمْتَازٌ.","Excellent."),
+ M("هَلْ تُوَافِقُ عَلَى هَذَا السِّعْرِ؟","Do you agree to this rate?"),
+ J("نَعَمْ، أُوَافِقُ.","Yes, I agree.")
+ ]),
+ sub("Personal information and documents","الْمَعْلُومَاتُ الشَّخْصِيَّةُ وَالْوَثَائِقُ",[
+ M("هَلْ يُمْكِنُنِي أَنْ أَرَى جَوَازَ سَفَرِكَ؟","May I see your passport?"),
+ J("نَعَمْ، هَذَا جَوَازُ سَفَرِي.","Yes, here is my passport."),
+ M("مَا جِنْسِيَّتُكَ؟","What is your nationality?"),
+ J("أَنَا مِنْ أَمْرِيكَا.","I am from America."),
+ M("هَلْ يُمْكِنُكَ أَنْ تُوَقِّعَ هُنَا؟","Could you sign here?"),
+ J("نَعَمْ، طَبْعًا.","Yes, of course.")
+ ]),
+ sub("Payment and fees","الدَّفْعُ وَالتَّكْلِفَةُ",[
+ M("هَلْ مَعَكَ نَقْدٌ أَمْ بِطَاقَةُ ائْتِمَانٍ؟","Do you have cash or a credit card?"),
+ J("مَعِي نَقْدٌ.","I have cash."),
+ M("التَّكْلِفَةُ خَمْسُونَ جُنَيْهًا.","The fee is fifty pounds."),
+ J("كَمْ سَتُعْطِينَنِي؟","How much will you give me?"),
+ M("سَأُعْطِيكَ تِسْعَمِئَةٍ وَخَمْسِينَ جُنَيْهًا.","I will give you 950 pounds."),
+ J("حَسَنًا، لَا مُشْكِلَةَ.","Okay, no problem.")
+ ]),
+ sub("Banknotes and counting money","الْأَوْرَاقُ النَّقْدِيَّةُ وَعَدُّ الْمَالِ",[
+ M("هَلْ تُرِيدُ أَوْرَاقًا قِيمَةُ كُلِّ وَرَقَةٍ خَمْسُونَ جُنَيْهًا؟","Would you like notes worth fifty pounds each?"),
+ J("نَعَمْ، رَجَاءً.","Yes, please."),
+ M("اِنْتَظِرْ لَحْظَةً، لَوْ سَمَحْتَ.","Wait a moment, please."),
+ J("حَسَنًا.","Okay."),
+ M("هَذَا مَالُكَ. هَلْ يُمْكِنُكَ أَنْ تَعُدَّ الْمَالَ؟","Here is your money. Could you count the money?"),
+ J("نَعَمْ، الْمَبْلَغُ صَحِيحٌ.","Yes, the amount is correct.")
+ ]),
+ sub("Receipt and conclusion","الْإِيصَالُ وَالْخِتَامُ",[
+ M("هَلْ تُرِيدُ إِيصَالًا؟","Would you like a receipt?"),
+ J("نَعَمْ، رَجَاءً.","Yes, please."),
+ M("هَذَا إِيصَالُكَ. هَلْ عِنْدَكَ أَيُّ سُؤَالٍ آخَرَ؟","Here is your receipt. Do you have any other questions?"),
+ J("لَا، شُكْرًا.","No, thank you."),
+ M("نَهَارُكَ سَعِيدٌ.","Have a nice day."),
+ J("مَعَ السَّلَامَةِ.","Goodbye.")
+ ])
+ ],
+ supplemental:[
+ S("مَكْتَب صِرَافَة","maktab ṣirāfa","Currency exchange office"),
+ S("صَرَّاف","ṣarrāf","Money changer"),
+ S("عُمْلَة","ʿumla","Currency"),
+ S("عُمْلَات","ʿumlāt","Currencies"),
+ S("صَرْف الْعُمْلَات","ṣarf al-ʿumlāt","Currency exchange"),
+ S("سِعْر الصَّرْف","siʿr aṣ-ṣarf","Exchange rate"),
+ S("دِينَار","dīnār","Dinar"),
+ S("يُورُو","yūrū","Euro"),
+ S("عُمُولَة","ʿumūla","Commission"),
+ S("رَسْم","rasm","Fee"),
+ S("رُسُوم","rusūm","Fees"),
+ S("مُعَامَلَة","muʿāmala","Transaction"),
+ S("الْمَجْمُوع","al-majmūʿ","Total"),
+ S("أَدْفَعُ الْمَال","adfaʿu al-māl","I pay money"),
+ S("أَصْرِفُ الْعُمْلَة","aṣrifu al-ʿumla","I exchange currency"),
+ S("وَرَقَة نَقْدِيَّة","waraqa naqdiyya","Banknote"),
+ S("عُمْلَة مَعْدِنِيَّة","ʿumla maʿdiniyya","Coin"),
+ S("فِئَة","fiʾa","Denomination"),
+ S("إِيصَال","īṣāl","Receipt"),
+ {...S("بِطَاقَة ائْتِمَان","biṭāqat iʾtimān","Credit card"),source:"Supplementary · Introduced in Customs"}
+ ]
+},
+{
  id:"taxi-rideshare",title:"Taxi & Rideshare",arabic:"سَيَّارَاتُ الْأُجْرَةِ وَتَطْبِيقَاتُ النَّقْلِ",other:"Man",role:"Driver",partnerVoice:"male",
  note:"Fares, distances, and journey times in these dialogues are fictional practice examples.",
  sections:[
@@ -298,86 +377,165 @@ window.MOSA_LESSONS=[
  ]
 },
 {
- id:"exchange",title:"At the currency exchange",arabic:"عِنْدَ مَكْتَبِ الصِّرَافَةِ",other:"Woman",role:"Currency exchange clerk",partnerVoice:"female",
- core:window.MOSA_CORE[1],
- note:"The exchange rate and fees in this dialogue are fictional practice examples.",
+ id:"hotel",title:"At the Hotel",arabic:"فِي الْفُنْدُقِ",other:"Man",role:"Receptionist",partnerVoice:"male",
+ note:"Room details, deposit, and service times are fictional practice examples.",
  sections:[
- sub("Currency and purpose","الْمَالُ وَالْهَدَفُ",[
- M("مَرْحَبًا. كَيْفَ يُمْكِنُنِي أَنْ أُسَاعِدَكَ؟","Hello. How can I help you?"),
- J("أُرِيدُ أَنْ أُبَدِّلَ بَعْضَ الْمَالِ.","I would like to exchange some money."),
- M("هَلْ مَعَكَ دُولَارَاتٌ؟","Do you have dollars with you?"),
- J("نَعَمْ، مَعِي دُولَارَاتٌ.","Yes, I have dollars with me."),
- M("هَلْ تُرِيدُ جُنَيْهَاتٍ مِصْرِيَّةً؟","Would you like Egyptian pounds?"),
- J("نَعَمْ، مِنْ فَضْلِكِ.","Yes, please.")
- ]),
- sub("Amount and exchange rate","الْمَبْلَغُ وَالسِّعْرُ",[
- M("كَمْ دُولَارًا تُرِيدُ أَنْ تُبَدِّلَ؟","How many dollars would you like to exchange?"),
- J("أُرِيدُ أَنْ أُبَدِّلَ عِشْرِينَ دُولَارًا.","I would like to exchange twenty dollars."),
- M("حَسَنًا.","All right."),
- J("مَا سِعْرُ الدُّولَارِ الْيَوْمَ؟","What is the price of the dollar today?"),
- M("الدُّولَارُ بِخَمْسِينَ جُنَيْهًا.","One dollar is fifty pounds."),
- J("مُمْتَازٌ.","Excellent."),
- M("هَلْ تُوَافِقُ عَلَى هَذَا السِّعْرِ؟","Do you agree to this rate?"),
- J("نَعَمْ، أُوَافِقُ.","Yes, I agree.")
- ]),
- sub("Personal information and documents","الْمَعْلُومَاتُ الشَّخْصِيَّةُ وَالْوَثَائِقُ",[
- M("هَلْ يُمْكِنُنِي أَنْ أَرَى جَوَازَ سَفَرِكَ؟","May I see your passport?"),
- J("نَعَمْ، هَذَا جَوَازُ سَفَرِي.","Yes, here is my passport."),
- M("مَا جِنْسِيَّتُكَ؟","What is your nationality?"),
- J("أَنَا مِنْ أَمْرِيكَا.","I am from America."),
- M("هَلْ يُمْكِنُكَ أَنْ تُوَقِّعَ هُنَا؟","Could you sign here?"),
- J("نَعَمْ، طَبْعًا.","Yes, of course.")
- ]),
- sub("Payment and fees","الدَّفْعُ وَالتَّكْلِفَةُ",[
- M("هَلْ مَعَكَ نَقْدٌ أَمْ بِطَاقَةُ ائْتِمَانٍ؟","Do you have cash or a credit card?"),
- J("مَعِي نَقْدٌ.","I have cash."),
- M("التَّكْلِفَةُ خَمْسُونَ جُنَيْهًا.","The fee is fifty pounds."),
- J("كَمْ سَتُعْطِينَنِي؟","How much will you give me?"),
- M("سَأُعْطِيكَ تِسْعَمِئَةٍ وَخَمْسِينَ جُنَيْهًا.","I will give you 950 pounds."),
- J("حَسَنًا، لَا مُشْكِلَةَ.","Okay, no problem.")
- ]),
- sub("Banknotes and counting money","الْأَوْرَاقُ النَّقْدِيَّةُ وَعَدُّ الْمَالِ",[
- M("هَلْ تُرِيدُ أَوْرَاقًا قِيمَةُ كُلِّ وَرَقَةٍ خَمْسُونَ جُنَيْهًا؟","Would you like notes worth fifty pounds each?"),
- J("نَعَمْ، رَجَاءً.","Yes, please."),
- M("اِنْتَظِرْ لَحْظَةً، لَوْ سَمَحْتَ.","Wait a moment, please."),
- J("حَسَنًا.","Okay."),
- M("هَذَا مَالُكَ. هَلْ يُمْكِنُكَ أَنْ تَعُدَّ الْمَالَ؟","Here is your money. Could you count the money?"),
- J("نَعَمْ، الْمَبْلَغُ صَحِيحٌ.","Yes, the amount is correct.")
- ]),
- sub("Receipt and conclusion","الْإِيصَالُ وَالْخِتَامُ",[
- M("هَلْ تُرِيدُ إِيصَالًا؟","Would you like a receipt?"),
- J("نَعَمْ، رَجَاءً.","Yes, please."),
- M("هَذَا إِيصَالُكَ. هَلْ عِنْدَكَ أَيُّ سُؤَالٍ آخَرَ؟","Here is your receipt. Do you have any other questions?"),
- J("لَا، شُكْرًا.","No, thank you."),
- M("نَهَارُكَ سَعِيدٌ.","Have a nice day."),
- J("مَعَ السَّلَامَةِ.","Goodbye.")
- ])
+ {...sub("Checking in","تَسْجِيلُ الدُّخُولِ",[
+  M("مَسَاءُ الْخَيْرِ. هَلْ لَدَيْكَ حَجْزٌ؟","Good evening. Do you have a reservation?"),
+  J("نَعَمْ، حَجَزْتُ عَبْرَ الْإِنْتَرْنِتِ.","Yes, I made a reservation online."),
+  M("بِاسْمِ مَنْ؟","Under what name?"),
+  J("جِيمْس نَسَّاب.","James Nassab."),
+  M("هَلْ يُمْكِنُنِي أَنْ أَرَى جَوَازَ سَفَرِكَ؟","May I see your passport?"),
+  J("طَبْعًا. حَجَزْتُ غُرْفَةً مُزْدَوَجَةً لِمُدَّةِ خَمْسِ لَيَالٍ.","Of course. I reserved a double room for five nights."),
+  M("هَذَا صَحِيحٌ. وَجْبَةُ الْفُطُورِ مَشْمُولَةٌ فِي الْحَجْزِ.","That's correct. Breakfast is included in your reservation.")
+ ]),role:"Receptionist"},
+ {...sub("Payment and deposit","الدَّفْعُ وَمَبْلَغُ التَّأْمِينِ",[
+  J("هَلْ دَفَعْتُ تَكْلِفَةَ الْغُرْفَةِ بِالْفِعْلِ؟","Have I already paid for the room?"),
+  M("نَعَمْ، لَكِنْ يَجِبُ أَنْ تَدْفَعَ مَبْلَغَ تَأْمِينٍ قَابِلًا لِلِاسْتِرْدَادِ.","Yes, but you must pay a refundable deposit."),
+  J("كَمْ مَبْلَغُ التَّأْمِينِ؟","How much is the deposit?"),
+  M("خَمْسُونَ دِينَارًا.","Fifty dinars."),
+  J("هَلْ يُمْكِنُنِي أَنْ أَدْفَعَ بِبِطَاقَةِ ائْتِمَانٍ؟","Can I pay by credit card?"),
+  M("بِالتَّأْكِيدِ. سَنُعِيدُ إِلَيْكَ الْمَبْلَغَ عِنْدَ تَسْجِيلِ مُغَادَرَتِكَ.","Certainly. We will return the deposit to you when you check out.")
+ ]),role:"Receptionist"},
+ {...sub("Bellhop and finding your room","حَمَّالُ الْأَمْتِعَةِ وَالْوُصُولُ إِلَى الْغُرْفَةِ",[
+  M("هَلْ يُمْكِنُنِي أَنْ أُسَاعِدَكَ فِي حَمْلِ أَمْتِعَتِكَ؟","May I help you with your luggage?"),
+  J("نَعَمْ، مِنْ فَضْلِكَ. مَعِي حَقِيبَتَانِ.","Yes, please. I have two suitcases."),
+  M("مَا رَقْمُ غُرْفَتِكَ؟","What is your room number?"),
+  J("الْغُرْفَةُ رَقْمُ ٣٠٥. فِي أَيِّ طَابِقٍ تَقَعُ؟","Room 305. Which floor is it on?"),
+  M("فِي الطَّابِقِ الثَّالِثِ. الْمِصْعَدُ عَلَى يَمِينِكَ.","On the third floor. The elevator is on your right."),
+  J("هَلْ يُمْكِنُكَ أَنْ تُحْضِرَ الْحَقَائِبَ إِلَى غُرْفَتِي؟","Could you bring the luggage to my room?"),
+  M("طَبْعًا يَا سَيِّدِي.","Of course, sir.")
+ ]),role:"Bellhop"},
+ {...sub("Hotel facilities and services","مَرَافِقُ الْفُنْدُقِ وَخَدَمَاتُهُ",[
+  J("مَتَى يُقَدَّمُ الْفُطُورُ؟","What time is breakfast served?"),
+  M("مِنَ السَّاعَةِ السَّابِعَةِ إِلَى الْعَاشِرَةِ صَبَاحًا.","From seven until ten in the morning."),
+  J("أَيْنَ الْمَطْعَمُ؟","Where is the restaurant?"),
+  M("فِي الطَّابِقِ الْأَرْضِيِّ، بِجَانِبِ مَكْتَبِ الاِسْتِقْبَالِ.","On the ground floor, next to the reception desk."),
+  J("هَلْ فِي الْفُنْدُقِ مَسْبَحٌ وَصَالَةٌ رِيَاضِيَّةٌ؟","Does the hotel have a swimming pool and a gym?"),
+  M("نَعَمْ، كِلَاهُمَا فِي الطَّابِقِ الثَّانِي.","Yes, both are on the second floor."),
+  J("وَمَا كَلِمَةُ مُرُورِ شَبَكَةِ الْوَاي فَاي؟","And what is the Wi-Fi password?")
+ ]),role:"Receptionist"},
+ {...sub("Housekeeping and room requests","تَنْظِيفُ الْغُرَفِ وَالطَّلَبَاتُ",[
+  J("لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُنَظِّفَ غُرْفَتِي بَعْدَ الظُّهْرِ الْيَوْمَ؟","Excuse me, could you clean my room this afternoon?"),
+  M("بِالتَّأْكِيدِ. هَلْ تَحْتَاجُ إِلَى شَيْءٍ آخَرَ؟","Certainly. Do you need anything else?"),
+  J("هَلْ يُمْكِنُكَ أَنْ تُحْضِرَ لِي مِنْشَفَتَيْنِ نَظِيفَتَيْنِ وَوِسَادَةً إِضَافِيَّةً؟","Could you bring me two clean towels and an extra pillow?"),
+  M("طَبْعًا.","Of course."),
+  J("هَلْ لَدَيْكُمْ خِدْمَةُ غَسْلِ الْمَلَابِسِ؟","Is there a laundry service at the hotel?"),
+  M("نَعَمْ، هُنَاكَ كِيسٌ لِلْغَسِيلِ فِي خِزَانَتِكَ.","Yes, there is a laundry bag in your closet.")
+ ]),role:"Housekeeping employee"},
+ {...sub("Reporting a problem","الْإِبْلَاغُ عَنْ مُشْكِلَةٍ",[
+  J("مَرْحَبًا، أَتَّصِلُ مِنَ الْغُرْفَةِ رَقْمِ ٣٠٥. عِنْدِي مُشْكِلَةٌ.","Hello, I'm calling from room 305. I have a problem."),
+  M("كَيْفَ يُمْكِنُنِي أَنْ أُسَاعِدَكَ؟","How can I help you?"),
+  J("مُكَيِّفُ الْهَوَاءِ لَا يَعْمَلُ، وَلَا يُوجَدُ مَاءٌ سَاخِنٌ.","The air conditioning isn't working, and there is no hot water."),
+  M("أَنَا آسِفٌ عَلَى ذَلِكَ. سَأُرْسِلُ فَنِّيًّا إِلَى غُرْفَتِكَ.","I'm sorry about that. I'll send a technician to your room."),
+  J("كَمْ سَيَسْتَغْرِقُ ذَلِكَ مِنَ الْوَقْتِ؟","How long will that take?"),
+  M("حَوَالَيْ خَمْسَ عَشْرَةَ دَقِيقَةً.","About fifteen minutes."),
+  J("إِذَا لَمْ تَسْتَطِيعُوا إِصْلَاحَ ذَلِكَ، هَلْ يُمْكِنُنِي أَنْ أُغَيِّرَ غُرْفَتِي؟","If you cannot fix the problem, could I change rooms?")
+ ]),role:"Receptionist"},
+ {...sub("Ordering room service","الطَّلَبُ مِنْ خِدْمَةِ الْغُرَفِ",[
+  M("مَسَاءُ الْخَيْرِ. مَاذَا تُرِيدُ أَنْ تَطْلُبَ؟","Good evening. What would you like to order?"),
+  J("هَلْ يُمْكِنُكَ أَنْ تُرْسِلَ لِي قَائِمَةَ الطَّعَامِ؟","Could you send me the menu?"),
+  M("بِالتَّأْكِيدِ. يُمْكِنُكَ أَيْضًا أَنْ تَجِدَهَا عَلَى الْإِنْتَرْنِتِ.","Certainly. You can also find it online."),
+  J("أُرِيدُ شَطِيرَةً بِالْخُضَارِ وَزُجَاجَةَ مَاءٍ، مِنْ فَضْلِكَ.","I'd like a vegetable sandwich and a bottle of water, please."),
+  M("هَلْ تُرِيدُ شَيْئًا آخَرَ؟","Anything else?"),
+  J("لَا، شُكْرًا. هَلْ يُمْكِنُكَ أَنْ تُضِيفَ التَّكْلِفَةَ إِلَى حِسَابِ غُرْفَتِي؟","No, thank you. Could you add the cost to my room bill?"),
+  M("طَبْعًا.","Of course.")
+ ]),role:"Room service employee"},
+ {...sub("Checking out","تَسْجِيلُ الْمُغَادَرَةِ",[
+  J("أُرِيدُ أَنْ أُسَجِّلَ مُغَادَرَتِي، مِنْ فَضْلِكَ.","I'd like to check out, please."),
+  M("هَلِ اسْتَمْتَعْتَ بِإِقَامَتِكَ؟","Did you enjoy your stay?"),
+  J("نَعَمْ، جِدًّا. هَلْ هُنَاكَ أَيُّ رُسُومٍ إِضَافِيَّةٍ؟","Yes, very much. Are there any additional charges?"),
+  M("فَقَطْ رُسُومُ خِدْمَةِ الْغُرَفِ وَغَسْلِ الْمَلَابِسِ.","Just the room service and laundry."),
+  J("هَلْ يُمْكِنُكَ أَنْ تَطْبَعَ لِي فَاتُورَةً مُفَصَّلَةً؟","Could you print the detailed bill for me?"),
+  M("بِالتَّأْكِيدِ.","Certainly."),
+  J("هَلْ يُمْكِنُكُمْ أَنْ تَحْتَفِظُوا بِحَقَائِبِي هُنَا حَتَّى بَعْدَ الظُّهْرِ؟","Could you keep my luggage here until this afternoon?"),
+  M("طَبْعًا.","Of course.")
+ ]),role:"Receptionist"}
+ ],
+ core:[
+ V("madina-book1-221","غُرْفَة","room","ghurfa","Madina Book 1"),
+ V("ak-c10-21","لَيْلَة","night","layla","Al-Kitaab Part 1 · Ch. 10"),
+ V("madina-book2-265","اِسْتِقْبَال","reception","istiqbāl","Madina Book 2"),
+ V("remaining-a2-lift-noun","مِصْعَد","lift (elevator)","miṣʿad","Remaining A2"),
+ V("ak2-c1-21","طَابِق","Floor, story","ṭābiq","Al-Kitaab Part 2 · Ch. 1"),
+ V("remaining-a2-included","مَشْمُول","included","mashmūl","Remaining A2"),
+ V("mango-c17-20","فُطُور","breakfast","fuṭūr","Mango MSA · Ch. 17"),
+ V("c4-8","مَطْعَم","restaurant","maṭʿam","Al-Kitaab Part 1 · Ch. 4"),
+ V("mango-c11-19","صَالَة رِيَاضِيَّة","gym","ṣāla riyāḍiyya","Mango MSA · Ch. 11"),
+ V("remaining-a2-network","شَبَكَة","network","shabaka","Remaining A2"),
+ V("ak2-c3-27","مِنْشَفَة","Towel","minshafa","Al-Kitaab Part 2 · Ch. 3"),
+ V("mango-c8-31","خِزانَة","closet","khizāna","Mango MSA · Ch. 8"),
+ V("madina-book1-44","نَظِيف","clean","naẓīf","Madina Book 1"),
+ V("remaining-a1-extra","إِضَافِيّ","extra","iḍāfiyy","Remaining A1"),
+ V("mango-c18-23","سَاخِن","hot — temperature","sākhin","Mango MSA · Ch. 18"),
+ V("mango-c19-17","أَتَّصِلُ","I call","attaṣilu","Mango MSA · Ch. 19"),
+ V("ak2-c3-34","أُرْسِلُ","I send","ursilu","Al-Kitaab Part 2 · Ch. 3"),
+ V("ak2-c3-20","أُصَلِّحُ","I repair","uṣalliḥu","Al-Kitaab Part 2 · Ch. 3"),
+ V("ak2-c3-38","أُغَيِّرُ","I change","ughayyiru","Al-Kitaab Part 2 · Ch. 3"),
+ V("mango-c14-18","أُحْضِرُ","I bring","uḥḍiru","Mango MSA · Ch. 14"),
+ V("mango-c17-12","قَائِمَة الطَّعَام","menu","qāʾimat aṭ-ṭaʿām","Mango MSA · Ch. 17"),
+ V("ak2-c10-60","أُضِيفُ","I add","uḍīfu","Al-Kitaab Part 2 · Ch. 10"),
+ V("ak2-c3-4","حِسَاب","Account, bill (in a bank, shop, or restaurant)","ḥisāb","Al-Kitaab Part 2 · Ch. 3"),
+ V("ak2-c7-49","أَطْبَعُ","I print, type","aṭbaʿu","Al-Kitaab Part 2 · Ch. 7"),
+ V("remaining-a1-keep","أَحْتَفِظُ بِ","I keep","aḥtafiẓu bi","Remaining A1"),
+ V("ak-c10-23","أَسْتَمْتِعُ بِ","I enjoy","astamtiʿu bi","Al-Kitaab Part 1 · Ch. 10"),
+ V("remaining-a2-stay","إِقَامَة","stay","iqāma","Remaining A2"),
+ V("madina-book2-245","مِخَدَّة","pillow","mikhadda","Madina Book 2"),
+ V("mango-c17-23","سَانْدَوِيتْش","sandwich","sāndawītsh","Mango MSA · Ch. 17"),
+ V("mango-c12-30","حَمَّام سِبَاحَة","pool / swimming pool","ḥammām sibāḥa","Mango MSA · Ch. 12"),
+ V("ak2-c3-15","شَرْشَف","Bed sheet","sharshaf","Al-Kitaab Part 2 · Ch. 3"),
+ V("ak2-c7-11","أُسَجِّلُ","I record, register","usajjilu","Al-Kitaab Part 2 · Ch. 7"),
+ V("mango-c8-29","أَغْسِلُ الْمَلابِس","I wash clothes","aghsilu al-malābis","Mango MSA · Ch. 8"),
+ V("remaining-a1-online","عَبْرَ الْإِنْتَرْنِت","online","ʿabra l-internet","Remaining A1"),
+ V("remaining-a1-both","كِلَا / كِلْتَا","both","kilā / kiltā","Remaining A1"),
+ V("mango-c17-1","أَطْلُبُ","I order / request","aṭlubu","Mango MSA · Ch. 17"),
+ V("ak2-c4-36","وَجْبَة","Meal","wajba","Al-Kitaab Part 2 · Ch. 4"),
+ V("remaining-a1-bottle","زُجَاجَة","bottle","zujāja","Remaining A1"),
+ V("c4-1","خُضار","vegetables","khuḍār","Al-Kitaab Part 1 · Ch. 4"),
+ V("remaining-a2-double","مُزْدَوَج / ضِعْف / أُضَاعِفُ","double (adjective / noun / I double)","muzdawaj / ḍiʿf / uḍāʿifu","Remaining A2"),
+ V("mango-c16-1","أَحْتَاجُ إِلَى","I am in need of","aḥtāju ilā","Mango MSA · Ch. 16")
  ],
  supplemental:[
- S("مَكْتَب صِرَافَة","maktab ṣirāfa","Currency exchange office"),
- S("صَرَّاف","ṣarrāf","Money changer"),
- S("عُمْلَة","ʿumla","Currency"),
- S("عُمْلَات","ʿumlāt","Currencies"),
- S("صَرْف الْعُمْلَات","ṣarf al-ʿumlāt","Currency exchange"),
- S("سِعْر الصَّرْف","siʿr aṣ-ṣarf","Exchange rate"),
- S("دِينَار","dīnār","Dinar"),
- S("يُورُو","yūrū","Euro"),
- S("عُمُولَة","ʿumūla","Commission"),
- S("رَسْم","rasm","Fee"),
- S("رُسُوم","rusūm","Fees"),
- S("مُعَامَلَة","muʿāmala","Transaction"),
- S("الْمَجْمُوع","al-majmūʿ","Total"),
- S("أَدْفَعُ الْمَال","adfaʿu al-māl","I pay money"),
- S("أَصْرِفُ الْعُمْلَة","aṣrifu al-ʿumla","I exchange currency"),
- S("وَرَقَة نَقْدِيَّة","waraqa naqdiyya","Banknote"),
- S("عُمْلَة مَعْدِنِيَّة","ʿumla maʿdiniyya","Coin"),
- S("فِئَة","fiʾa","Denomination"),
- S("إِيصَال","īṣāl","Receipt"),
- {...S("بِطَاقَة ائْتِمَان","biṭāqat iʾtimān","Credit card"),source:"Supplementary · Introduced in Customs"}
+ S("تَسْجِيل الدُّخُول","tasjīl ad-dukhūl","Check-in"),
+ S("تَسْجِيل الْمُغَادَرَة","tasjīl al-mughādara","Check-out"),
+ S("غُرْفَة مُزْدَوَجَة","ghurfa muzdawaja","Double room"),
+ S("مَبْلَغ تَأْمِين","mablagh taʾmīn","Security deposit"),
+ S("قَابِل لِلِاسْتِرْدَاد","qābil lil-istirdād","Refundable"),
+ S("أَسْتَرِدُّ","astariddu","I recover; get back"),
+ S("حَمَّال الْأَمْتِعَة","ḥammāl al-amtiʿa","Bellhop"),
+ S("الطَّابِق الْأَرْضِيّ","aṭ-ṭābiq al-arḍiyy","Ground floor"),
+ S("مَرَافِق","marāfiq","Facilities"),
+ S("مَكْتَب الاِسْتِقْبَال","maktab al-istiqbāl","Reception desk"),
+ S("مَسْبَح","masbaḥ","Swimming pool"),
+ S("خِدْمَة","khidma","Service"),
+ S("خِدْمَة الْغُرَف","khidmat al-ghuraf","Room service"),
+ S("كَلِمَة الْمُرُور","kalimat al-murūr","Password"),
+ S("أُنَظِّفُ","unaẓẓifu","I clean"),
+ S("وِسَادَة","wisāda","Pillow"),
+ S("غَسِيل","ghasīl","Laundry"),
+ S("كِيس","kīs","Bag; sack"),
+ S("مُكَيِّف الْهَوَاء","mukayyif al-hawāʾ","Air conditioner"),
+ S("فَنِّيّ","fanniyy","Technician"),
+ S("إِصْلَاح","iṣlāḥ","Repair"),
+ S("شَطِيرَة","shaṭīra","Sandwich"),
+ S("فَاتُورَة","fātūra","Invoice; bill"),
+ S("مُفَصَّل","mufaṣṣal","Detailed"),
+ S("بَطَّانِيَّة","baṭṭāniyya","Blanket"),
+ S("عُطْل","ʿuṭl","Malfunction"),
+ S("صِيَانَة","ṣiyāna","Maintenance"),
+ S("خِدْمَة غَسْل الْمَلَابِس","khidmat ghasl al-malābis","Laundry service"),
+ {"ar":"حَجْز","tr":"ḥajz","en":"Reservation","source":"Supplementary · Introduced in At customs","id":"supp-customs-8","kind":"supplemental"},
+ {"ar":"أَحْجِزُ","tr":"aḥjizu","en":"I reserve; I book","source":"Supplementary · Introduced in At customs","id":"supp-customs-9","kind":"supplemental"},
+ {"ar":"بِطَاقَة ائْتِمَان","tr":"biṭāqat iʾtimān","en":"Credit card","source":"Supplementary · Introduced in At customs","id":"supp-credit-card","kind":"supplemental"},
+ {"ar":"أَمْتِعَة","tr":"amtiʿa","en":"Luggage","source":"Supplementary · Introduced in At customs","id":"supp-customs-20","kind":"supplemental"},
+ {"ar":"دِينَار","tr":"dīnār","en":"Dinar","source":"Supplementary · Introduced in At the currency exchange","id":"supp-exchange-6","kind":"supplemental"},
+ {"ar":"رُسُوم","tr":"rusūm","en":"Fees","source":"Supplementary · Introduced in At the currency exchange","id":"supp-exchange-10","kind":"supplemental"},
+ {"ar":"أَدْفَعُ","tr":"adfaʿu","en":"I pay","source":"Supplementary · Introduced in Taxi & Rideshare","id":"supp-taxi-rideshare-12","kind":"supplemental"},
+ {"ar":"يَسْتَغْرِقُ","tr":"yastaghriqu","en":"It takes (time)","source":"Supplementary · Introduced in Taxi & Rideshare","id":"supp-taxi-rideshare-10","kind":"supplemental"}
  ]
 }
 ];
 window.MOSA_LESSONS.forEach(lesson=>{
   lesson.core=lesson.core.map((x,j)=>({...x,id:x.id??`core-${lesson.id}-${j}`,source:x.id?x.source:"MoSA FAST · "+lesson.title,kind:"core"}));
-  lesson.supplemental=lesson.supplemental.map((x,j)=>({...x,id:(lesson.id==="taxi-rideshare"&&x.id)||(x.ar==="بِطَاقَة ائْتِمَان"?"supp-credit-card":`supp-${lesson.id}-${j}`),kind:"supplemental"}));
+  lesson.supplemental=lesson.supplemental.map((x,j)=>({...x,id:((lesson.id==="taxi-rideshare"||lesson.id==="hotel")&&x.id)||(x.ar==="بِطَاقَة ائْتِمَان"?"supp-credit-card":`supp-${lesson.id}-${j}`),kind:"supplemental"}));
 });
