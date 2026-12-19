@@ -339,7 +339,15 @@
     "اِفْتَحْ مَتْجَرَ التَّطْبِيقَاتِ وَابْحَثْ عَنْ اسْمِهِ.": "audio/elevenlabs/bb4dea870fcdb1214ce68da5b3fd02287f1a6b0c257e3f9ca0fb8bdac9feba6c.mp3",
     "سَتَظْهَرُ لَكَ خِيَارَاتُ التَّسْجِيلِ عِنْدَ فَتْحِ التَّطْبِيقِ.": "audio/elevenlabs/091e98dd85c17435cc7eef924b08179fbb290c48c2645d90852f518a00041f6e.mp3",
     "ابْحَثْ عَنْ خِيَارِ اللُّغَةِ فِي الْإِعْدَادَاتِ.": "audio/elevenlabs/5f7b0f9f1be5e7cbed21b7090c1a5d399775f948b7a3b3a6fd239754dca2b7b4.mp3",
-    "هَلْ هُوَ صُورَةٌ أَمْ وَثِيقَةٌ؟": "audio/elevenlabs/43a8af4690d68a81f391737dacf0713f385dd53555ce7728d98472f86fa39e6d.mp3"
+    "هَلْ هُوَ صُورَةٌ أَمْ وَثِيقَةٌ؟": "audio/elevenlabs/43a8af4690d68a81f391737dacf0713f385dd53555ce7728d98472f86fa39e6d.mp3",
+    "هَلِ الطَّابِعَةُ مُتَّصِلَةٌ بِالْحَاسُوبِ الْمَحْمُولِ؟": "audio/elevenlabs/8b4d6987caac461b77f28048b37c8b2ec19dcc695d55d3eb9f3f95cd60d4159e.mp3",
+    "سَأُرِيكَ خِيَارَ الطِّبَاعَةِ فِي الْبَرْنَامَجِ.": "audio/elevenlabs/427660f7b0453289f0f2b8b014e6aa81a05ada61fce15458786ad5e8501a1285.mp3",
+    "هَلِ الْمُشْكِلَةُ فِي الشَّاشَةِ أَمِ الْبَطَّارِيَّةِ؟": "audio/elevenlabs/d3ad8fa22d20cf7f45d806958e82049b2458f81646c12a02b8855719e145d4fc.mp3",
+    "هَلْ تَعْمَلُ وَصْلَةُ الشَّحْنِ؟": "audio/elevenlabs/bdc651363cfd76f8409d97e348acd211bd17ffded211d7ccefc73caf123a9c00.mp3",
+    "سَأَفْحَصُ الْجِهَازَ وَأُخْبِرُكَ بِتَكْلِفَةِ التَّصْلِيحِ.": "audio/elevenlabs/dd841938a911a90cd7bbf155d4d4738dc789c25ff694ca4f3dd1e176496cb419.mp3",
+    "هَلْ تُرِيدُ مُرَاجَعَةَ إِعْدَادَاتِ الْخُصُوصِيَّةِ؟": "audio/elevenlabs/65cccd797d52ef51ca5ea043806ac5a37315c7a143f194b05153ef5e6837e19a.mp3",
+    "يُمْكِنُنَا النَّظَرُ فِي الْأُذُونَاتِ الْمُتَاحَةِ.": "audio/elevenlabs/9d29a5f647fd2f7ec21d689d317f1a5a369ec2257e1bd2b610c49b8d3e443b9e.mp3",
+    "نَعَمْ، ابْحَثْ عَنْ قِسْمِ أَمْنِ الْحِسَابِ.": "audio/elevenlabs/41e8a24b87ea0d4ffacaa318fb2111b7dac26cba006064a4cef34c9473c2dff5.mp3"
   },
   "me": {
     "صَبَاحُ الْخَيْرِ. هَذَا جَوَازُ سَفَرِي.": "audio/elevenlabs/79623da30fde67d2e2bfbbf7cfd351fc35e49cc37114483cd2b6032d8f8c0302.mp3",
@@ -696,7 +704,15 @@
     "كَيْفَ أُنَزِّلُ هَذَا التَّطْبِيقَ؟": "audio/elevenlabs/d13a3db4d34b0dd654b0d62627407558212df1b4dbad31654df5362f27cb38a1.mp3",
     "هَلْ أَحْتَاجُ إِلَى إِنْشَاءِ حِسَابٍ جَدِيدٍ؟": "audio/elevenlabs/f0f5398e0d21f0e0f8444acafdb550190e3d18c7d5b74786dff292bb5e048157.mp3",
     "أُرِيدُ تَغْيِيرَ لُغَةِ التَّطْبِيقِ إِلَى الْعَرَبِيَّةِ.": "audio/elevenlabs/7825366b38d2388ddc22e6595bcd19817be878e85d5e135ccb0130ea16e7af36.mp3",
-    "أُرِيدُ إِرْسَالَ مِلَفٍّ مِنْ حَاسُوبِي إِلَى هَاتِفِي.": "audio/elevenlabs/43d4a4e7ca17b43ce5dc7fa41615d128378f368a3644b1ac3c47c501be27fd1c.mp3"
+    "أُرِيدُ إِرْسَالَ مِلَفٍّ مِنْ حَاسُوبِي إِلَى هَاتِفِي.": "audio/elevenlabs/43d4a4e7ca17b43ce5dc7fa41615d128378f368a3644b1ac3c47c501be27fd1c.mp3",
+    "وَثِيقَةٌ. أُرِيدُ نُسْخَةً رَقْمِيَّةً وَنُسْخَةً مَطْبُوعَةً.": "audio/elevenlabs/e74cd0d70b6ed7ab486a52884f7e1d7abd2728390f74d035f1d9d4c5c2ff07cd.mp3",
+    "لَا، وَلَا أَعْرِفُ كَيْفَ أَرْبِطُ الْجِهَازَيْنِ.": "audio/elevenlabs/e6830fab21abf11b017db62d8d35616d8b4fd648006fbd3546ac38812468fa75.mp3",
+    "هَاتِفِي لَا يَعْمَلُ مُنْذُ صَبَاحِ الْيَوْمِ.": "audio/elevenlabs/45118a1089ee9c37fc66e991be1b7f1bf8064710e2a5711468e9fad6eb36e6af.mp3",
+    "لَا أَعْرِفُ. الشَّاشَةُ سَوْدَاءُ.": "audio/elevenlabs/c87761d24eabd6636ef9aa51210eb73bdeedcb681e80087a6983baa7832e8cd9.mp3",
+    "نَعَمْ، وَلَكِنَّ الْجِهَازَ لَا يَسْتَجِيبُ.": "audio/elevenlabs/d9f51b1942a09e41eb5a6ad40db8e4d46cf21551409b56967f2e83eb9d1ec44e.mp3",
+    "أُرِيدُ أَنْ أَحْمِيَ مَعْلُومَاتِي الشَّخْصِيَّةَ.": "audio/elevenlabs/95bcb31c9b9d71cc196ab6bcbcf5afdf5a52ac6b89e5cc8e4de77907563cd069.mp3",
+    "نَعَمْ، خَاصَّةً إِذْنَ اسْتِخْدَامِ الْمَوْقِعِ وَالْكَامِيرَا.": "audio/elevenlabs/f2f0d1e30f07b7d9490715043b5cc688c8aed4bd063f25af8126de6b3800327c.mp3",
+    "هَلْ يُمْكِنُنِي تَغْيِيرُ كَلِمَةِ الْمُرُورِ؟": "audio/elevenlabs/8016ae4d29699e966197e979b9888c5e4ce3fd1aee4118adcd4480a325fd0610.mp3"
   },
   "vocab": {
     "صَباحُ الخَيْرِ": "audio/elevenlabs/7c79ae387b1cda844d1031dc92a33642663a9ce3086dd7272d3c0cb1806aee73.mp3",
