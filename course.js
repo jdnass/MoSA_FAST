@@ -6347,3 +6347,1417 @@ window.MOSA_LESSONS.forEach(lesson=>{
   lesson.core=lesson.core.map((x,j)=>({...x,id:x.id??`core-${lesson.id}-${j}`,source:x.id?x.source:"MoSA FAST · "+lesson.title,kind:"core"}));
   lesson.supplemental=lesson.supplemental.map((x,j)=>({...x,id:((lesson.id==="taxi-rideshare"||lesson.id==="hotel"||lesson.id==="restaurants-cafes"||lesson.id==="directions"||lesson.id==="numbers-measurements"||lesson.id==="time"||lesson.id==="safety"||lesson.id==="pharmacy")&&x.id)||(x.ar==="بِطَاقَة ائْتِمَان"?"supp-credit-card":`supp-${lesson.id}-${j}`),kind:"supplemental"}));
 });
+
+// Supplemental sentence exercises: audit additions reuse existing MoSA source IDs.
+const MOSA_SENTENCE_SUPPLEMENTS = {
+  "directions": {
+    "sections": [
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 1",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَمْشِي عَلَى طُولِ الشَّارِعِ حَتَّى أَبْلُغَ الْمَيْدَانَ.",
+            "en": "I walk along the street until I reach the public square."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَّجِهُ نَحْوَ مَرْكَزِ الْمَدِينَةِ.",
+            "en": "I head toward the city center."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَذْهَبُ مُبَاشَرَةً إِلَى الْفُنْدُقِ.",
+            "en": "I go directly to the hotel."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَمْشِي تِجَاهَ مَحَطَّةِ الْقِطَارِ.",
+            "en": "I walk toward the train station."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هُنَاكَ عَلَامَةٌ عِنْدَ الزَّاوِيَةِ.",
+            "en": "There is a sign at the corner."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَسْتَدِيرُ عِنْدَ الزَّاوِيَةِ وَأَعُودُ إِلَى الْفُنْدُقِ.",
+            "en": "I turn around at the corner and return to the hotel."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 2",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 2",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَدْخُلُ الْمَبْنَى مِنْ خِلَالِ هَذَا الْبَابِ.",
+            "en": "I enter the building through this door."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "السُّلَّمُ فِي وَسَطِ الْمَبْنَى.",
+            "en": "The staircase is in the middle of the building."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْمَكْتَبُ فِي الطَّابِقِ السُّفْلِيِّ.",
+            "en": "The office is downstairs."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَنْتَقِلُ مِنَ الطَّابِقِ السُّفْلِيِّ إِلَى الطَّابِقِ الْعُلْوِيِّ.",
+            "en": "I move from the lower floor to the upper floor."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَمْشِي عَشْرَ خُطُوَاتٍ، ثُمَّ أَنْعَطِفُ يَمِينًا.",
+            "en": "I walk ten steps, then turn right."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْمَكْتَبَةُ فِي الْمَبْنَى الْأَوْسَطِ.",
+            "en": "The library is in the middle building."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 3",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 3",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ يَمُرُّ خَطُّ الْحَافِلَةِ بِمَرْكَزِ الْمَدِينَةِ؟",
+            "en": "Does the bus route pass through the city center?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَنَقَّلُ فِي الْمَدِينَةِ بِالْمِتْرُو.",
+            "en": "I get around the city by metro."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الصَّيْدَلِيَّةُ فِي الْمُرَبَّعِ السَّكَنِيِّ التَّالِي.",
+            "en": "The pharmacy is on the next residential block."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ يُمْكِنُنِي أَنْ أُوقِفَ سَيَّارَتِي فِي أَيِّ مَكَانٍ هُنَا؟",
+            "en": "Can I park my car anywhere here?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَظُنُّ أَنَّ الْبَنْكَ فِي مَكَانٍ مَا خَلْفَ الْمَتْحَفِ.",
+            "en": "I think the bank is somewhere behind the museum."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَقَدْ بَحَثْتُ عَنْهُ فِي كُلِّ مَكَانٍ.",
+            "en": "I looked for it everywhere."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "ak2-c7-2",
+        "ar": "أَبْلُغُ",
+        "tr": "ablughu",
+        "en": "I reach, attain",
+        "source": "Shared Words · Al-Kitaab (Part 2) · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-along",
+        "ar": "عَلَى طُول",
+        "tr": "ʿalā ṭūl",
+        "en": "along",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-anywhere",
+        "ar": "فِي أَيِّ مَكَان",
+        "tr": "fī ayyi makān",
+        "en": "anywhere",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "c2-14",
+        "ar": "مَرْكَز",
+        "tr": "markaz",
+        "en": "center",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-11-direction",
+        "ar": "نَحْو",
+        "tr": "naḥw",
+        "en": "direction / side / region",
+        "source": "Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-downstairs",
+        "ar": "فِي الطَّابِق السُّفْلِيّ",
+        "tr": "fī ṭ-ṭābiq as-suflī",
+        "en": "downstairs",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-everywhere",
+        "ar": "فِي كُلّ مَكَان",
+        "tr": "fī kull makān",
+        "en": "everywhere",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-9-line",
+        "ar": "خَطّ",
+        "tr": "khaṭṭ",
+        "en": "line / route",
+        "source": "Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-middle",
+        "ar": "وَسَط / أَوْسَط",
+        "tr": "wasaṭ / awsaṭ",
+        "en": "middle",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-sign-noun",
+        "ar": "عَلَامَة",
+        "tr": "ʿalāma",
+        "en": "sign",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-somewhere",
+        "ar": "فِي مَكَان مَا",
+        "tr": "fī makān mā",
+        "en": "somewhere",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-33",
+        "ar": "مَيْدان",
+        "tr": "maydān",
+        "en": "square (public square)",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-303",
+        "ar": "سُلَّم",
+        "tr": "sullam",
+        "en": "staircase",
+        "source": "Madina Book 2 · p. 15",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-step",
+        "ar": "خُطْوَة",
+        "tr": "khuṭwa",
+        "en": "step",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-7",
+        "ar": "مُباشَرَةً",
+        "tr": "mubāsharatan",
+        "en": "straight / directly",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-through",
+        "ar": "مِنْ خِلَال",
+        "tr": "min khilāl",
+        "en": "through",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c18-12",
+        "ar": "تِجَاهَ",
+        "tr": "tijāha",
+        "en": "toward",
+        "source": "Mango MSA · Ch. 18",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-upstairs",
+        "ar": "فِي الطَّابِق الْعُلْوِيّ",
+        "tr": "fī ṭ-ṭābiq al-ʿulwī",
+        "en": "upstairs",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c1-29",
+        "ar": "أَنْتَقِلُ إِلَى",
+        "tr": "antaqilu ilā",
+        "en": "I move to",
+        "source": "Al-Kitaab Part 2 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-turn-around",
+        "ar": "أَسْتَدِيرُ",
+        "tr": "astadīru",
+        "en": "I turn / turn around",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-65",
+        "ar": "أَتَنَقَّلُ",
+        "tr": "atanaqqalu",
+        "en": "I move around",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-4",
+        "ar": "الْمُرَبَّع السَّكَنِيّ",
+        "tr": "al-murabbaʿ as-sakanī",
+        "en": "the block (street block)",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-12",
+        "ar": "الزّاوِيَة",
+        "tr": "az-zāwiya",
+        "en": "the corner",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      }
+    ]
+  },
+  "numbers-measurements": {
+    "sections": [
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 1",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أُرِيدُ زَوْجًا مِنَ الْأَحْذِيَةِ وَعِدَّةَ قُمْصَانٍ.",
+            "en": "I want a pair of shoes and several shirts."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "عِنْدِي كَثِيرٌ مِنَ الْمَاءِ، وَلَكِنْ قَلِيلٌ مِنَ الْعَصِيرِ.",
+            "en": "I have plenty of water, but little juice."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَذَا قَدْرٌ كَافٍ مِنَ الْخُبْزِ.",
+            "en": "This is a sufficient quantity of bread."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ يُمْكِنُنِي أَنْ أَحْصُلَ عَلَى مَزِيدٍ مِنَ الْمَاءِ؟",
+            "en": "Can I get some more water?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُرِيدُ أَكْثَرَ مِنْ كِيلُوغْرَامٍ مِنَ الْأَرُزِّ.",
+            "en": "I want more than a kilogram of rice."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَدْفَعُ أَقَلَّ مِنْ عَشَرَةِ دَنَانِيرَ.",
+            "en": "I pay less than ten dinars."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 2",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 2",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "قَرَأْتُ جُزْءًا مِنَ الْكِتَابِ.",
+            "en": "I read part of the book."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْمِتْرُ وَحْدَةُ قِيَاسِ الطُّولِ.",
+            "en": "The meter is a unit of length."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَرْسُمُ دَائِرَةً عَلَى الْوَرَقَةِ.",
+            "en": "I draw a circle on the sheet of paper."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَذَا الْمَمَرُّ ضَيِّقٌ جِدًّا.",
+            "en": "This corridor is very narrow."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَبْلُغُ عَدَدُ سُكَّانِ الْبَلَدِ نَحْوَ مِلْيَارِ شَخْصٍ.",
+            "en": "The population of the country is about one billion people."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 3",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 3",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "مَا مُتَوَسِّطُ سِعْرِ هَذِهِ الْغُرَفِ؟",
+            "en": "What is the average price of these rooms?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "مُعَدَّلُ السُّرْعَةِ خَمْسُونَ كِيلُومِتْرًا فِي السَّاعَةِ.",
+            "en": "The average speed is fifty kilometers per hour."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَزْدَادُ الْأَسْعَارُ فِي الصَّيْفِ.",
+            "en": "Prices increase in the summer."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَنْخَفِضُ السِّعْرُ فِي نِهَايَةِ الشَّهْرِ.",
+            "en": "The price decreases at the end of the month."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "عِنْدَنَا قَدْرٌ كَبِيرٌ مِنَ الْخَضْرَاوَاتِ.",
+            "en": "We have a large quantity of vegetables."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "ak-c10-19",
+        "ar": "أَكْثَر",
+        "tr": "akthar",
+        "en": "more",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-6",
+        "ar": "جُزْء مِنْ",
+        "tr": "juzʾ min",
+        "en": "Part (of)",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-enough",
+        "ar": "كَافٍ",
+        "tr": "kāfin",
+        "en": "enough",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-less",
+        "ar": "أَقَلّ",
+        "tr": "aqall",
+        "en": "less",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-many",
+        "ar": "كَثِير مِنْ",
+        "tr": "kathīr min",
+        "en": "many",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-unit",
+        "ar": "وَحْدَة",
+        "tr": "waḥda",
+        "en": "unit",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c9-56",
+        "ar": "قَدْر مِنْ / قَدْر كَبِير مِنْ",
+        "tr": "qadr min / qadr kabīr min",
+        "en": "an amount of; a large amount of; a great deal of",
+        "source": "Al-Kitaab Part 2 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-few",
+        "ar": "قَلِيل مِنْ",
+        "tr": "qalīl min",
+        "en": "few",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-202",
+        "ar": "مَزِيد",
+        "tr": "mazīd",
+        "en": "more",
+        "source": "Madina Book 2 · p. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-pair",
+        "ar": "زَوْج",
+        "tr": "zawj",
+        "en": "pair",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-rate",
+        "ar": "مُعَدَّل",
+        "tr": "muʿaddal",
+        "en": "rate",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-15",
+        "ar": "عِدَّة",
+        "tr": "ʿidda",
+        "en": "several",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-208",
+        "ar": "ضَيِّق",
+        "tr": "ḍayyiq",
+        "en": "narrow",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-14",
+        "ar": "أَنْخَفِضُ",
+        "tr": "ankhafiḍu",
+        "en": "I become lower; I decrease",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-circle-noun",
+        "ar": "دَائِرَة",
+        "tr": "dāʾira",
+        "en": "circle",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-average",
+        "ar": "مُتَوَسِّط",
+        "tr": "mutawassiṭ",
+        "en": "average",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-billion",
+        "ar": "مِلْيَار",
+        "tr": "milyār",
+        "en": "billion",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-11",
+        "ar": "أَزْدَادُ",
+        "tr": "azdādu",
+        "en": "I increase",
+        "source": "Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      }
+    ]
+  },
+  "time": {
+    "sections": [
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 1",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "سَأَعُودُ بَعْدَ قَلِيلٍ.",
+            "en": "I will be back in a little while."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَنْتَظِرُ هُنَيْهَةً قَبْلَ أَنْ أَدْخُلَ.",
+            "en": "I wait a little while before I go in."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَدُومُ الدَّرْسُ سَاعَةً وَنِصْفًا.",
+            "en": "The lesson lasts an hour and a half."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَصِلُ الْحَافِلَةُ فِي فَتْرَةٍ وَجِيزَةٍ.",
+            "en": "The bus arrives in a short time."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَفْتَحُ الْمَتْحَفُ قَرِيبًا.",
+            "en": "The museum opens soon."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "سَيَبْدَأُ الْفِلْمُ بَعْدَ مُدَّةٍ وَجِيزَةٍ.",
+            "en": "The movie will start in a little while."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَمَّا يَصِلِ الْقِطَارُ.",
+            "en": "The train has not arrived yet."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 2",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 2",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَقْرَأُ الْكِتَابَ أَثْنَاءَ الرِّحْلَةِ.",
+            "en": "I read the book during the journey."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَعْمَلُ فِي أَثْنَاءِ النَّهَارِ.",
+            "en": "I work during the daytime."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "زُرْتُ مَتْحَفَيْنِ خِلَالَ الْأُسْبُوعِ الْمَاضِي.",
+            "en": "I visited two museums during the past week."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَعَلَّمُ الْعَرَبِيَّةَ بِانْتِظَامٍ.",
+            "en": "I study Arabic regularly."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "عِنْدِي دَرْسٌ يَوْمِيٌّ.",
+            "en": "I have a daily lesson."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَعْمَلُ الْمُكَيِّفُ بِاسْتِمْرَارٍ.",
+            "en": "The air conditioner runs continuously."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "كُلَّمَا زُرْتُ الْمَدِينَةَ، ذَهَبْتُ إِلَى الْمَتْحَفِ.",
+            "en": "Whenever I visit the city, I go to the museum."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 3",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 3",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "مَا زِلْتُ فِي الْفُنْدُقِ.",
+            "en": "I am still at the hotel."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَا يَزَالُ صَدِيقِي يَنْتَظِرُ.",
+            "en": "My friend is still waiting."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "قَرَأْتُ هَذَا الْكِتَابَ بِالْفِعْلِ.",
+            "en": "I have already read this book."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَمْ أَزُرْ هَذَا الْمَكَانَ قَطُّ.",
+            "en": "I have never visited this place."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "وَصَلْتُ الْبَارِحَةَ.",
+            "en": "I arrived last night."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "زُرْتُ مِصْرَ مُؤَخَّرًا.",
+            "en": "I visited Egypt recently."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "وَصَلَتِ الْحَافِلَةُ أَخِيرًا.",
+            "en": "The bus finally arrived."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ يُمْكِنُكَ أَنْ تَقُولَ ذَلِكَ مَرَّةً أُخْرَى؟",
+            "en": "Can you say that once again?"
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 4",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 4",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "سَأُسَافِرُ هَذَا الْأُسْبُوعَ.",
+            "en": "I will travel this week."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "سَأَزُورُ عَائِلَتِي فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ.",
+            "en": "I will visit my family over the weekend."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَوْمُ الْإِثْنَيْنِ يَوْمُ عَمَلٍ.",
+            "en": "Monday is a working day."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "سَأُسَافِرُ إِلَى لُبْنَانَ فِي الْعَامِ الْمُقْبِلِ.",
+            "en": "I will travel to Lebanon next year."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "فِي أَيِّ فَصْلٍ مِنَ السَّنَةِ تُفَضِّلُ السَّفَرَ؟",
+            "en": "In which season of the year do you prefer to travel?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُحِبُّ الرَّبِيعَ وَالصَّيْفَ.",
+            "en": "I like spring and summer."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْجَوُّ لَطِيفٌ فِي الْخَرِيفِ وَبَارِدٌ فِي الشِّتَاءِ.",
+            "en": "The weather is pleasant in autumn and cold in winter."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "mango-c11-34",
+        "ar": "بَعْدَ قَلِيلٍ",
+        "tr": "baʿda qalīl",
+        "en": "in a little while",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-36",
+        "ar": "أَثْناءَ",
+        "tr": "athnāʾa",
+        "en": "during",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-73",
+        "ar": "فِي أَثْنَاءِ",
+        "tr": "fī athnāʾi",
+        "en": "during",
+        "source": "Madina Book 2 · p. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-last1-taking-time",
+        "ar": "أَدُومُ",
+        "tr": "adūmu",
+        "en": "I last",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-35",
+        "ar": "فِي فَتْرَةٍ وَجِيزَةٍ",
+        "tr": "fī fatratin wajīza",
+        "en": "in a short time",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-daily",
+        "ar": "يَوْمِيّ",
+        "tr": "yawmī",
+        "en": "daily",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-123",
+        "ar": "لَا يَزَالُ",
+        "tr": "lā yazālu",
+        "en": "he still is",
+        "source": "Madina Book 2 · p. 7",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-8",
+        "ar": "ما زِلْتُ",
+        "tr": "mā ziltu",
+        "en": "I am still",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-166",
+        "ar": "الْبَارِحَةَ",
+        "tr": "al-bāriḥata",
+        "en": "last night",
+        "source": "Madina Book 2 · p. 9",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-211",
+        "ar": "قَطُّ",
+        "tr": "qaṭṭu",
+        "en": "never (emphasize past negative)",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-6",
+        "ar": "كُلَّمَا",
+        "tr": "kullamā",
+        "en": "every time / whenever",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-1",
+        "ar": "عُطْلَة نِهَايَة الأُسْبُوع",
+        "tr": "ʿuṭlat nihāyat al-usbūʿ",
+        "en": "weekend",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-18",
+        "ar": "يَوْم عَمَل",
+        "tr": "yawm ʿamal",
+        "en": "weekday / working day",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-212",
+        "ar": "الْعَامُ الْمُقْبِلُ",
+        "tr": "al-ʿāmu l-muqbilu",
+        "en": "next year",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-3",
+        "ar": "هُنَيْهَة",
+        "tr": "hunayha",
+        "en": "a while",
+        "source": "Madina Book 2 · p. 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-266",
+        "ar": "بِانْتِظَامٍ",
+        "tr": "bintiẓāmin",
+        "en": "regularly",
+        "source": "Madina Book 2 · p. 13",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-7",
+        "ar": "مُؤَخَّرًا",
+        "tr": "muʾakhkharan",
+        "en": "recently / lately",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-167",
+        "ar": "الْأُسْبُوعُ الْمَاضِي",
+        "tr": "al-usbūʿu l-māḍī",
+        "en": "last week",
+        "source": "Madina Book 2 · p. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-already",
+        "ar": "بِالْفِعْل",
+        "tr": "bi-l-fiʿl",
+        "en": "already",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-15",
+        "ar": "الخَريف",
+        "tr": "al-kharīf",
+        "en": "autumn",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-24",
+        "ar": "بِاسْتِمْرَار",
+        "tr": "bi-stimrār",
+        "en": "Continuously",
+        "source": "Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-7",
+        "ar": "خِلَالَ",
+        "tr": "khilāla",
+        "en": "during",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-27",
+        "ar": "بَعْدَ مُدَّةٍ وَجِيزَةٍ",
+        "tr": "baʿda muddatin wajīzatin",
+        "en": "in a little while",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-224",
+        "ar": "مَرَّةً أُخْرَى",
+        "tr": "marratan ukhrā",
+        "en": "once again",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-12",
+        "ar": "فَصْل",
+        "tr": "faṣl",
+        "en": "season",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-25",
+        "ar": "قَرِيبًا",
+        "tr": "qarīban",
+        "en": "soon",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-13",
+        "ar": "الرَّبيع",
+        "tr": "al-rabīʿ",
+        "en": "spring",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-14",
+        "ar": "الصَّيْف",
+        "tr": "al-ṣayf",
+        "en": "summer",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-23",
+        "ar": "هٰذَا الأُسْبُوعَ",
+        "tr": "hādhā al-usbūʿa",
+        "en": "this week",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-16",
+        "ar": "الشِّتاء",
+        "tr": "al-shitāʾ",
+        "en": "winter",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-1",
+        "ar": "أَخيرًا",
+        "tr": "akhīran",
+        "en": "finally; at last",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-217",
+        "ar": "لَمَّا",
+        "tr": "lammā",
+        "en": "not yet (with a verb)",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      }
+    ]
+  },
+  "safety": {
+    "sections": [
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 1",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَمْشِي بِحَذَرٍ فِي الشَّارِعِ الْمُزْدَحِمِ.",
+            "en": "I walk carefully in the crowded street."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَجَنَّبُ الْأَمَاكِنَ الْخَطِيرَةَ.",
+            "en": "I avoid dangerous places."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْمِي نَفْسِي وَأَتَّبِعُ تَعْلِيمَاتِ السَّلَامَةِ.",
+            "en": "I protect myself and follow the safety instructions."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَنَا خَائِفٌ مِنَ الْحَرِيقِ.",
+            "en": "I am afraid of the fire."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "شَعَرْتُ بِالْخَوْفِ عِنْدَمَا سَمِعْتُ صَوْتَ الْإِنْذَارِ.",
+            "en": "I felt fear when I heard the sound of the alarm."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَا أُرِيدُ أَنْ أَتَعَرَّضَ لِلْخَطَرِ.",
+            "en": "I do not want to be exposed to danger."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 2",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 2",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "سَمِعْتُ صَوْتًا عَالِيًا فَجْأَةً.",
+            "en": "I suddenly heard a loud sound."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَقَعُ أَحْيَانًا عِنْدَمَا أَجْرِي بِسُرْعَةٍ.",
+            "en": "I sometimes fall when I run fast."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُخْبِرُ الْمَسْؤُولَ بِالْوَاقِعَةِ فَوْرًا.",
+            "en": "I immediately tell the official about the incident."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَصِيحُ لِطَلَبِ الْمُسَاعَدَةِ.",
+            "en": "I shout to ask for help."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُصِبْتُ فِي حَادِثٍ.",
+            "en": "I was injured in an accident."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَا أُرِيدُ أَنْ أُسَبِّبَ مُشْكِلَةً.",
+            "en": "I do not want to cause a problem."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 3",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 3",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَتَّصِلُ بِإِدَارَةِ الْإِطْفَاءِ.",
+            "en": "I call the fire department."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "وَصَلَ رَجُلُ إِطْفَاءٍ إِلَى الْمَبْنَى.",
+            "en": "A firefighter arrived at the building."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُرِيدُ أَنْ أُنْقِذَ صَدِيقِي.",
+            "en": "I want to rescue my friend."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَاجُ إِلَى إِسْعَافٍ عَاجِلٍ.",
+            "en": "I need urgent emergency medical assistance."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "remaining-a2-carefully",
+        "ar": "بِحَذَر",
+        "tr": "biḥadhar",
+        "en": "carefully",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-fear",
+        "ar": "خَوْف",
+        "tr": "khawf",
+        "en": "fear",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-23",
+        "ar": "رَجُل إِطْفَاء",
+        "tr": "rajul iṭfāʾ",
+        "en": "fireman / firefighter",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-14",
+        "ar": "إِسْعَاف",
+        "tr": "isʿāf",
+        "en": "first aid / emergency medical assistance",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-2",
+        "ar": "أَتَعَرَّضُ لِـ",
+        "tr": "ataʿarraḍu li-",
+        "en": "I am exposed to / undergo",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-4",
+        "ar": "أُصَابُ",
+        "tr": "uṣābu",
+        "en": "I am injured / get injured",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-avoid",
+        "ar": "أَتَجَنَّبُ",
+        "tr": "atajannabu",
+        "en": "I avoid",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-cause",
+        "ar": "أُسَبِّبُ",
+        "tr": "usabbibu",
+        "en": "I cause",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-374",
+        "ar": "أَقَعُ",
+        "tr": "aqaʿu",
+        "en": "I fall",
+        "source": "Shared Words · Madina (Book 2)",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-protect",
+        "ar": "أَحْمِي",
+        "tr": "aḥmī",
+        "en": "I protect",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-24",
+        "ar": "أُنْقِذُ",
+        "tr": "unqidhu",
+        "en": "I save / rescue",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-shout-verb",
+        "ar": "أَصِيحُ",
+        "tr": "aṣīḥu",
+        "en": "I shout",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-immediately",
+        "ar": "فَوْرًا",
+        "tr": "fawran",
+        "en": "immediately",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-13",
+        "ar": "وَاقِعَة",
+        "tr": "wāqiʿa",
+        "en": "incident",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-suddenly",
+        "ar": "فَجْأَةً",
+        "tr": "fajʾatan",
+        "en": "suddenly",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-22",
+        "ar": "إِدَارَة الإِطْفَاء",
+        "tr": "idārat al-iṭfāʾ",
+        "en": "the fire department",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-15",
+        "ar": "خَائِف",
+        "tr": "khāʾif",
+        "en": "Afraid",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      }
+    ]
+  },
+  "pharmacy": {
+    "sections": [
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 1",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "عِنْدِي رَشْحٌ وَأُحِسُّ بِالضَّعْفِ.",
+            "en": "I have a cold and feel weak."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَنَا مُتْعَبٌ وَحَلْقِي يُؤْلِمُنِي.",
+            "en": "I am tired and my throat hurts."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُعَانِي مِنِ انْسِدَادِ الْأَنْفِ.",
+            "en": "I suffer from nasal congestion."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَمْرَضُ أَحْيَانًا فِي الشِّتَاءِ.",
+            "en": "I sometimes get sick in winter."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ هَذَا الْمَرَضُ بِسَبَبِ فَيْرُوسٍ؟",
+            "en": "Is this illness caused by a virus?"
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 2",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة 2",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَاجُ إِلَى عِلَاجٍ لِهَذَا الْمَرَضِ.",
+            "en": "I need treatment for this illness."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ يَجِبُ أَنْ أَبْلَعَ الْقُرْصَ كَامِلًا؟",
+            "en": "Do I need to swallow the tablet whole?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَاجُ إِلَى وَصْفَةٍ طِبِّيَّةٍ.",
+            "en": "I need a medical prescription."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَلْ دَرَجَةُ حَرَارَتِي طَبِيعِيَّةٌ؟",
+            "en": "Is my temperature normal?"
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُحَاوِلُ أَنْ أَتَنَاوَلَ طَعَامًا صِحِّيًّا.",
+            "en": "I try to eat healthy food."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "mango-c16-10",
+        "ar": "رَشْح",
+        "tr": "rashḥ",
+        "en": "a cold",
+        "source": "Mango MSA · Ch. 16",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-375",
+        "ar": "أَمْرَضُ",
+        "tr": "amraḍu",
+        "en": "I fall sick",
+        "source": "Madina Book 2 · p. 19",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-medical",
+        "ar": "طِبِّيّ",
+        "tr": "ṭibbī",
+        "en": "medical",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-18",
+        "ar": "مُتْعَب",
+        "tr": "mutʿab",
+        "en": "tired",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-16",
+        "ar": "ضَعْف",
+        "tr": "ḍaʿf",
+        "en": "Weakness",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-healthy",
+        "ar": "صِحِّيّ",
+        "tr": "ṣiḥḥī",
+        "en": "healthy",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-normal",
+        "ar": "طَبِيعِيّ",
+        "tr": "ṭabīʿī",
+        "en": "normal",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-464",
+        "ar": "عِلَاج",
+        "tr": "ʿilāj",
+        "en": "treatment",
+        "source": "Shared Words · Madina (Book 2)",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-virus",
+        "ar": "فَيْرُوس",
+        "tr": "fayrūs",
+        "en": "virus",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c6-36",
+        "ar": "أُحِسُّ",
+        "tr": "uḥissu",
+        "en": "I feel",
+        "source": "Al-Kitaab Part 2 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-439",
+        "ar": "أَبْلَعُ",
+        "tr": "ablaʿu",
+        "en": "I swallow",
+        "source": "Madina Book 2 · p. 22",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c16-8",
+        "ar": "يُؤْلِمُ",
+        "tr": "yuʾlimu",
+        "en": "it hurts",
+        "source": "Mango MSA · Ch. 16",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c16-6",
+        "ar": "اِنْسِدَاد الأَنْف",
+        "tr": "insidād al-anf",
+        "en": "stuffy nose / nasal congestion",
+        "source": "Mango MSA · Ch. 16",
+        "kind": "core"
+      }
+    ]
+  }
+};
+window.MOSA_LESSONS.forEach(lesson=>{
+  const extra=MOSA_SENTENCE_SUPPLEMENTS[lesson.id];
+  if(!extra)return;
+  lesson.sections.push(...extra.sections);
+  lesson.core.push(...extra.core.filter(word=>![...lesson.core,...lesson.supplemental].some(existing=>existing.id===word.id)));
+});
