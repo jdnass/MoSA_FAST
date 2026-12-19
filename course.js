@@ -17968,3 +17968,8658 @@ window.MOSA_LESSONS.push(...[
     ]
   }
 ]);
+
+// Chapters 22–31: practical conversations and supplemental sentence exercises.
+window.MOSA_LESSONS.push(...[
+  {
+    "id": "clothing-shopping",
+    "title": "Clothing Shopping",
+    "arabic": "التَّسَوُّقُ لِشِرَاءِ الْمَلَابِسِ",
+    "other": "Shop assistant",
+    "role": "Shop assistant",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Finding clothes",
+        "arabic": "الْبَحْثُ عَنِ الْمَلَابِسِ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَبْحَثُ عَنْ قَمِيصٍ وَسِرْوَالٍ لِلْعَمَلِ.",
+            "en": "I'm looking for a shirt and trousers for work."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا قِسْمُ الْمَلَابِسِ الرِّجَالِيَّةِ.",
+            "en": "This is the men's clothing section."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكُمْ بَدْلَاتٌ أَيْضًا؟",
+            "en": "Do you have suits as well?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَعِنْدَنَا سُتَرٌ وَمَعَاطِفُ.",
+            "en": "Yes, and we have jackets and coats."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَرَى قَمِيصًا قَصِيرَ الْأَكْمَامِ.",
+            "en": "I'd like to see a short-sleeved shirt."
+          },
+          {
+            "speaker": "other",
+            "ar": "تَفَضَّلْ، هَذِهِ هِيَ الْقُمْصَانُ.",
+            "en": "Here you are; these are the shirts."
+          }
+        ]
+      },
+      {
+        "title": "Colors and styles",
+        "arabic": "الْأَلْوَانُ وَالْأَسَالِيبُ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكُمْ هَذَا الْقَمِيصُ بِاللَّوْنِ الْأَزْرَقِ؟",
+            "en": "Do you have this shirt in blue?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، عِنْدَنَا أَزْرَقُ فَاتِحٌ وَأَزْرَقُ غَامِقٌ.",
+            "en": "Yes, we have light blue and dark blue."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُفَضِّلُ اللَّوْنَ الْغَامِقَ.",
+            "en": "I prefer the dark color."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُرِيدُ قَمِيصًا مُلَوَّنًا أَمْ أَبْيَضَ؟",
+            "en": "Do you want a colored shirt or a white one?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ قَمِيصًا أَزْرَقَ وَسِرْوَالًا أَسْوَدَ.",
+            "en": "I want a blue shirt and black trousers."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا اللَّوْنُ يُنَاسِبُكَ جِدًّا.",
+            "en": "This color suits you very well."
+          }
+        ]
+      },
+      {
+        "title": "Sizes and trying on",
+        "arabic": "الْمَقَاسَاتُ وَتَجْرِبَةُ الْمَلَابِسِ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا مَقَاسُ هَذِهِ السُّتْرَةِ؟",
+            "en": "What size is this jacket?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا مَقَاسٌ مُتَوَسِّطٌ.",
+            "en": "This is a medium size."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهَا؟",
+            "en": "May I try it on?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بِالطَّبْعِ، غُرْفَةُ الْقِيَاسِ هُنَاكَ.",
+            "en": "Of course; the fitting room is over there."
+          },
+          {
+            "speaker": "james",
+            "ar": "هِيَ ضَيِّقَةٌ قَلِيلًا. هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
+            "en": "It's a little tight. Do you have a larger size?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، جَرِّبْ هَذِهِ السُّتْرَةَ.",
+            "en": "Yes, try this jacket."
+          }
+        ]
+      },
+      {
+        "title": "Fabric and quality",
+        "arabic": "الْقُمَاشُ وَالنَّوْعِيَّةُ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مِمَّ صُنِعَ هَذَا الثَّوْبُ؟",
+            "en": "What is this garment made of?"
+          },
+          {
+            "speaker": "other",
+            "ar": "صُنِعَ مِنَ الْقُطْنِ.",
+            "en": "It's made of cotton."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكُمْ قُمَاشٌ مِنَ الْحَرِيرِ؟",
+            "en": "Do you have silk fabric?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلَكِنَّ الْحَرِيرَ أَغْلَى مِنَ الْقُطْنِ.",
+            "en": "Yes, but silk is more expensive than cotton."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ قُمَاشًا خَفِيفًا لِلصَّيْفِ.",
+            "en": "I want lightweight fabric for summer."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا خَفِيفٌ وَنَوْعِيَّتُهُ جَيِّدَةٌ.",
+            "en": "This is light and of good quality."
+          }
+        ]
+      },
+      {
+        "title": "Shoes and accessories",
+        "arabic": "الْأَحْذِيَةُ وَالْإِكْسِسْوَارَاتُ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَحْتَاجُ إِلَى حِذَاءٍ وَحِزَامٍ.",
+            "en": "I need a pair of shoes and a belt."
+          },
+          {
+            "speaker": "other",
+            "ar": "مَا مَقَاسُ حِذَائِكَ؟",
+            "en": "What is your shoe size?"
+          },
+          {
+            "speaker": "james",
+            "ar": "مَقَاسِي اثْنَانِ وَأَرْبَعُونَ.",
+            "en": "My size is forty-two."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُفَضِّلُ الْحِذَاءَ الْأَسْوَدَ أَمِ الْبُنِّيَّ؟",
+            "en": "Do you prefer the black shoe or the brown one?"
+          },
+          {
+            "speaker": "james",
+            "ar": "الْأَسْوَدَ. وَأُرِيدُ زَوْجًا مِنَ الْجَوَارِبِ.",
+            "en": "The black one. And I want a pair of socks."
+          },
+          {
+            "speaker": "other",
+            "ar": "عِنْدَنَا جَوَارِبُ وَقُبَّعَاتٌ وَقُفَّازَاتٌ هُنَا.",
+            "en": "We have socks, hats and gloves here."
+          }
+        ]
+      },
+      {
+        "title": "Payment and exchanges",
+        "arabic": "الدَّفْعُ وَالِاسْتِبْدَالُ",
+        "role": "Shop assistant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "كَمْ ثَمَنُ هَذِهِ الْبَدْلَةِ؟",
+            "en": "How much is this suit?"
+          },
+          {
+            "speaker": "other",
+            "ar": "ثَمَنُهَا مِئَةُ دِينَارٍ، وَعَلَيْهَا خَصْمٌ.",
+            "en": "It costs one hundred dinars, and it is discounted."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ أَسْتَطِيعُ إِرْجَاعَهَا إِذَا لَمْ تُنَاسِبْنِي؟",
+            "en": "Can I return it if it doesn't fit me?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، مَعَ الْإِيصَالِ، خِلَالَ أُسْبُوعٍ.",
+            "en": "Yes, with the receipt, within a week."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي اسْتِبْدَالُهَا بِمَقَاسٍ آخَرَ؟",
+            "en": "Can I exchange it for another size?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، إِذَا كَانَ الْمَقَاسُ الْآخَرُ مُتَوَفِّرًا.",
+            "en": "Yes, if the other size is available."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَرْتَدِي مَلَابِسِي قَبْلَ أَنْ أَذْهَبَ إِلَى الْعَمَلِ.",
+            "en": "I get dressed before I go to work."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَلْبَسُ خَطِيبَتِي فُسْتَانًا جَمِيلًا.",
+            "en": "My fiancée wears a beautiful dress."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَشْتَرِي تَنُّورَةً وَوِشَاحًا هَدِيَّةً.",
+            "en": "I buy a skirt and a scarf as a gift."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَلْبَسُ مِعْطَفًا وَقُفَّازَاتٍ فِي الشِّتَاءِ.",
+            "en": "I wear a coat and gloves in winter."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "زِرُّ الْقَمِيصِ مَكْسُورٌ.",
+            "en": "The shirt button is broken."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "بِنْطَالُ الْجِينْزِ أَطْوَلُ مِمَّا أُرِيدُ.",
+            "en": "The jeans are longer than I want."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَاجُ إِلَى لِبَاسِ سِبَاحَةٍ وَصَنَادِلَ.",
+            "en": "I need swimwear and sandals."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَذَا الْقُمَاشُ نَاعِمٌ وَهَذَا خَشِنٌ.",
+            "en": "This fabric is soft and that one is rough."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "mango-c8-1",
+        "ar": "أَلْبَسُ",
+        "en": "I wear",
+        "tr": "albasu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-wear-alt",
+        "ar": "أَرْتَدِي",
+        "en": "I wear",
+        "tr": "artadī",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-4",
+        "ar": "فُسْتان",
+        "en": "dress",
+        "tr": "fustān",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-7",
+        "ar": "مَلابِس",
+        "en": "clothes",
+        "tr": "malābis",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-12",
+        "ar": "سُتْرَة",
+        "en": "jacket",
+        "tr": "sutra",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-13",
+        "ar": "سِرْوال",
+        "en": "pants",
+        "tr": "sirwāl",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-14",
+        "ar": "جَوارِب",
+        "en": "socks",
+        "tr": "jawārib",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-15",
+        "ar": "أَحْذِيَة",
+        "en": "shoes",
+        "tr": "aḥdhiya",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-16",
+        "ar": "وِشاح",
+        "en": "scarf",
+        "tr": "wishāḥ",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-17",
+        "ar": "مِعْطَف",
+        "en": "coat",
+        "tr": "miʿṭaf",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-18",
+        "ar": "قُفّازات",
+        "en": "gloves",
+        "tr": "quffāzāt",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-19",
+        "ar": "قُبَّعَة",
+        "en": "hat",
+        "tr": "qubbaʿa",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-20",
+        "ar": "بَدْلَة",
+        "en": "suit",
+        "tr": "badla",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-21",
+        "ar": "تَنُّورَة",
+        "en": "skirt",
+        "tr": "tannūra",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-23",
+        "ar": "حِزام",
+        "en": "belt",
+        "tr": "ḥizām",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-swimwear-libas",
+        "ar": "لِباس سِباحَة",
+        "en": "swimwear",
+        "tr": "libās sibāḥa",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-clothing-libas",
+        "ar": "لِباس",
+        "en": "clothing / attire",
+        "tr": "libās",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-28",
+        "ar": "أَرْتَدِي مَلابِسِي",
+        "en": "I get dressed",
+        "tr": "artadī malābisī",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-10",
+        "ar": "صَنادِل",
+        "en": "sandals",
+        "tr": "ṣanādil",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-234",
+        "ar": "قَمِيص",
+        "en": "shirt",
+        "tr": "qamīṣ",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-235",
+        "ar": "قُمْصَان",
+        "en": "shirts",
+        "tr": "qumṣān",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-38",
+        "ar": "زِرّ",
+        "en": "button",
+        "tr": "zirr",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-48",
+        "ar": "قُمَاش",
+        "en": "cloth",
+        "tr": "qumāsh",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-50",
+        "ar": "ثَوْب",
+        "en": "garment; clothes",
+        "tr": "thawb",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-53",
+        "ar": "مُلَوَّن",
+        "en": "colored",
+        "tr": "mulawwan",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-286",
+        "ar": "حِذَاء",
+        "en": "shoe",
+        "tr": "ḥidhāʾ",
+        "source": "Madina Book 2 · p. 14",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-292",
+        "ar": "كُمّ",
+        "en": "sleeve",
+        "tr": "kumm",
+        "source": "Madina Book 2 · p. 15",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-3",
+        "ar": "حَرِير",
+        "en": "Silk",
+        "tr": "ḥarīr",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-23",
+        "ar": "غَامِق",
+        "en": "Dark (in color)",
+        "tr": "ghāmiq",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-24",
+        "ar": "فَاتِح",
+        "en": "Light (in color)",
+        "tr": "fātiḥ",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-jeans",
+        "ar": "بِنْطَال جِينْز",
+        "en": "jeans",
+        "tr": "binṭāl jīnz",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-t-shirt",
+        "ar": "قَمِيص قَصِير الْأَكْمَام",
+        "en": "T-shirt",
+        "tr": "qamīṣ qaṣīr al-akmām",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-size",
+        "ar": "حَجْم / مَقَاس",
+        "en": "size",
+        "tr": "ḥajm / maqās",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-fit",
+        "ar": "لَائِق بَدَنِيًّا / يُنَاسِبُ",
+        "en": "fit (physically) / it fits",
+        "tr": "lāʾiq badaniyyan / yunāsibu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-50",
+        "ar": "لَوْن",
+        "en": "colour",
+        "tr": "lawn",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-51",
+        "ar": "أَلْوَان",
+        "en": "colours",
+        "tr": "alwān",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-22",
+        "ar": "أَسْوَد",
+        "en": "black",
+        "tr": "aswad",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-23",
+        "ar": "أَزْرَق",
+        "en": "blue",
+        "tr": "azraq",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-291",
+        "ar": "أَبْيَض",
+        "en": "white",
+        "tr": "abyaḍ",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-41",
+        "ar": "بُنِّيّ",
+        "en": "Brown",
+        "tr": "bunniyy",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-153",
+        "ar": "خَفِيف",
+        "en": "light",
+        "tr": "khafīf",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-208",
+        "ar": "ضَيِّق",
+        "en": "narrow",
+        "tr": "ḍayyiq",
+        "source": "Madina Book 2 · p. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-21",
+        "ar": "غالٍ",
+        "en": "expensive",
+        "tr": "ghālin",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-16",
+        "ar": "خَصْم",
+        "en": "discount",
+        "tr": "khaṣm",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-18",
+        "ar": "رَخِيص",
+        "en": "cheap",
+        "tr": "rakhīṣ",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-2",
+        "ar": "أَشْتَرِي",
+        "en": "I buy",
+        "tr": "ashtarī",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-6",
+        "ar": "أُبَدِّلُ",
+        "en": "I change",
+        "tr": "ubaddilu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-1",
+        "ar": "أَحْتَاجُ",
+        "en": "I need",
+        "tr": "aḥtāju",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-5",
+        "ar": "أَسْتَطِيعُ",
+        "en": "I can",
+        "tr": "astaṭīʿu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-22",
+        "ar": "قَليلًا",
+        "en": "a little",
+        "tr": "qalīlan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-14",
+        "ar": "الصَّيْف",
+        "en": "summer",
+        "tr": "al-ṣayf",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-16",
+        "ar": "الشِّتاء",
+        "en": "winter",
+        "tr": "al-shitāʾ",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-17",
+        "ar": "هَدِيَّة",
+        "en": "gift",
+        "tr": "hadiyya",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-17",
+        "ar": "جَمِيل",
+        "en": "beautiful",
+        "tr": "jamīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-80",
+        "ar": "نَوْعِيَّة",
+        "en": "quality",
+        "tr": "nawʿiyya",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "c1-37",
+        "ar": "عَمَل",
+        "en": "working; work",
+        "tr": "ʿamal",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-19",
+        "ar": "أَفْضَل",
+        "en": "better",
+        "tr": "afḍal",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-2",
+        "ar": "إِذا",
+        "en": "if; when",
+        "tr": "idhā",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-16",
+        "ar": "مَكْسُور",
+        "en": "broken",
+        "tr": "maksūr",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-114",
+        "ar": "ثَقِيل",
+        "en": "heavy",
+        "tr": "thaqīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-clothing-shopping-1",
+        "ar": "مَلَابِس رِجَالِيَّة",
+        "tr": "malābis rijāliyya",
+        "en": "men's clothes",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-2",
+        "ar": "غُرْفَة الْقِيَاس",
+        "tr": "ghurfat al-qiyās",
+        "en": "fitting room",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-3",
+        "ar": "قُطْن",
+        "tr": "quṭn",
+        "en": "cotton",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-4",
+        "ar": "اسْتِبْدَال",
+        "tr": "istibdāl",
+        "en": "exchange or replacement",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-5",
+        "ar": "إِرْجَاع",
+        "tr": "irjāʿ",
+        "en": "returning an item",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-6",
+        "ar": "مَقَاس مُتَوَسِّط",
+        "tr": "maqās mutawassiṭ",
+        "en": "medium size",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-7",
+        "ar": "أَحْذِيَة وَإِكْسِسْوَارَات",
+        "tr": "aḥdhiya wa-iksiswārāt",
+        "en": "shoes and accessories",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-8",
+        "ar": "أُجَرِّبُ",
+        "tr": "ujarribu",
+        "en": "I try on; I try",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-9",
+        "ar": "أَدْفَعُ",
+        "tr": "adfaʿu",
+        "en": "I pay",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-10",
+        "ar": "إِيصَال",
+        "tr": "īṣāl",
+        "en": "receipt",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-11",
+        "ar": "صُنِعَ مِنْ",
+        "tr": "ṣuniʿa min",
+        "en": "it was made of",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-clothing-shopping-12",
+        "ar": "مُتَوَفِّر",
+        "tr": "mutawaffir",
+        "en": "available",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "souvenir-shopping",
+    "title": "Souvenir Shopping",
+    "arabic": "شِرَاءُ التَّذْكَارَاتِ",
+    "other": "Shopkeeper",
+    "role": "Shopkeeper",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "At the local market",
+        "arabic": "فِي السُّوقِ الْمَحَلِّيِّ",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَبْحَثُ عَنْ هَدِيَّةٍ لِعَائِلَتِي.",
+            "en": "I'm looking for a gift for my family."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَهْلًا وَسَهْلًا! عِنْدَنَا تَذْكَارَاتٌ كَثِيرَةٌ.",
+            "en": "Welcome! We have many souvenirs."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هَذِهِ الْأَشْيَاءُ مِنْ هَذَا الْبَلَدِ؟",
+            "en": "Are these things from this country?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذِهِ مُنْتَجَاتٌ مَحَلِّيَّةٌ.",
+            "en": "Yes, these are local products."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ شَيْئًا تَقْلِيدِيًّا.",
+            "en": "I'd like something traditional."
+          },
+          {
+            "speaker": "other",
+            "ar": "تَفَضَّلْ، اُنْظُرْ إِلَى هَذَا الصُّنْدُوقِ الْخَشَبِيِّ.",
+            "en": "Here, have a look at this wooden box."
+          }
+        ]
+      },
+      {
+        "title": "Handicrafts and materials",
+        "arabic": "الْحِرَفُ الْيَدَوِيَّةُ وَالْمَوَادُّ",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ صُنِعَ هَذَا الصَّحْنُ يَدَوِيًّا؟",
+            "en": "Was this plate handmade?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، صَنَعَهُ حِرَفِيٌّ مَحَلِّيٌّ.",
+            "en": "Yes, a local artisan made it."
+          },
+          {
+            "speaker": "james",
+            "ar": "مِنْ أَيِّ مَادَّةٍ صُنِعَ؟",
+            "en": "What material is it made of?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هُوَ مِنَ الْفَخَّارِ، وَهَذَا مِنْ خَشَبِ الزَّيْتُونِ.",
+            "en": "It's pottery, and this is olive wood."
+          },
+          {
+            "speaker": "james",
+            "ar": "نَقْشُهُ جَمِيلٌ جِدًّا.",
+            "en": "Its pattern is very beautiful."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا النَّقْشُ جُزْءٌ مِنْ تُرَاثِنَا.",
+            "en": "This pattern is part of our heritage."
+          }
+        ]
+      },
+      {
+        "title": "Jewelry and gifts",
+        "arabic": "الْمُجَوْهَرَاتُ وَالْهَدَايَا",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ هَدِيَّةً لِخَطِيبَتِي.",
+            "en": "I want a gift for my fiancée."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تَبْحَثُ عَنْ خَاتَمٍ أَمْ قِلَادَةٍ؟",
+            "en": "Are you looking for a ring or a necklace?"
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هَذَا الْخَاتَمُ مِنَ الذَّهَبِ؟",
+            "en": "Is this ring made of gold?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا، هُوَ مِنَ الْفِضَّةِ.",
+            "en": "No, it's made of silver."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَبِيعُ مُجَوْهَرَاتٍ مِنَ الذَّهَبِ أَيْضًا؟",
+            "en": "Do you sell gold jewelry as well?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هِيَ فِي هَذَا الصُّنْدُوقِ.",
+            "en": "Yes, it's in this box."
+          }
+        ]
+      },
+      {
+        "title": "Negotiating a price",
+        "arabic": "التَّفَاوُضُ عَلَى السِّعْرِ",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "بِكَمْ هَذِهِ اللَّوْحَةُ الْفَنِّيَّةُ؟",
+            "en": "How much is this painting?"
+          },
+          {
+            "speaker": "other",
+            "ar": "ثَلَاثُونَ دِينَارًا.",
+            "en": "Thirty dinars."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَذَا غَالٍ قَلِيلًا. هَلْ يُمْكِنُكَ تَخْفِيضُ السِّعْرِ؟",
+            "en": "That's a little expensive. Can you lower the price?"
+          },
+          {
+            "speaker": "other",
+            "ar": "يُمْكِنُنِي أَنْ أَبِيعَهَا بِخَمْسَةٍ وَعِشْرِينَ دِينَارًا.",
+            "en": "I can sell it for twenty-five dinars."
+          },
+          {
+            "speaker": "james",
+            "ar": "وَإِذَا اشْتَرَيْتُ لَوْحَتَيْنِ، هَلْ تُعْطِينِي خَصْمًا؟",
+            "en": "And if I buy two paintings, will you give me a discount?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، يُمْكِنُنِي تَقْدِيمُ سِعْرٍ أَفْضَلَ.",
+            "en": "Yes, I can offer a better price."
+          }
+        ]
+      },
+      {
+        "title": "Choosing and comparing",
+        "arabic": "الِاخْتِيَارُ وَالْمُقَارَنَةُ",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَيُّهُمَا أَفْضَلُ، هَذَا أَمْ ذَلِكَ؟",
+            "en": "Which is better, this one or that one?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا أَصْغَرُ، وَلَكِنَّ نَوْعِيَّتَهُ أَفْضَلُ.",
+            "en": "This one is smaller, but its quality is better."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُحِبُّ شَكْلَ هَذَا الْكُوبِ.",
+            "en": "I like the shape of this cup."
+          },
+          {
+            "speaker": "other",
+            "ar": "هُوَ مُزَيَّنٌ بِنُقُوشٍ تَقْلِيدِيَّةٍ.",
+            "en": "It's decorated with traditional patterns."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكَ مَجْمُوعَةٌ مِنْ سِتَّةِ أَكْوَابٍ؟",
+            "en": "Do you have a set of six cups?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذِهِ الْمَجْمُوعَةُ كَامِلَةٌ.",
+            "en": "Yes, this set is complete."
+          }
+        ]
+      },
+      {
+        "title": "Wrapping purchases",
+        "arabic": "تَغْلِيفُ الْمُشْتَرَيَاتِ",
+        "role": "Shopkeeper",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "سَآخُذُ هَذَا. هَلْ يُمْكِنُكَ تَغْلِيفُهُ؟",
+            "en": "I'll take this. Can you wrap it?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُرِيدُ تَغْلِيفَهُ كَهَدِيَّةٍ؟",
+            "en": "Do you want it gift-wrapped?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، مِنْ فَضْلِكَ، وَهُوَ قَابِلٌ لِلْكَسْرِ.",
+            "en": "Yes, please; and it's fragile."
+          },
+          {
+            "speaker": "other",
+            "ar": "سَأَضَعُهُ فِي صُنْدُوقٍ وَأَسْتَخْدِمُ الْوَرَقَ.",
+            "en": "I'll put it in a box and use paper."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي حَمْلُهُ فِي حَقِيبَةِ السَّفَرِ؟",
+            "en": "Can I carry it in my suitcase?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلَكِنِ احْمِلْهُ بِحَذَرٍ.",
+            "en": "Yes, but carry it carefully."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَشْتَرِي هَدَايَا مِنَ السُّوقِ لِأَصْدِقَائِي.",
+            "en": "I buy gifts from the market for my friends."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَبِيعُ هَذَا الدُّكَّانُ مَجْمُوعَةً مِنَ الْمُجَوْهَرَاتِ.",
+            "en": "This shop sells a collection of jewelry."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُفَضِّلُ الْأَشْيَاءَ الْمَصْنُوعَةَ مِنَ الْخَشَبِ.",
+            "en": "I prefer things made of wood."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَرْتَدِي أُخْتِي خَاتَمًا مِنَ الْفِضَّةِ.",
+            "en": "My sister wears a silver ring."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هَذِهِ لَوْحَةٌ فَنِّيَّةٌ مِنْ فَنَّانٍ مَحَلِّيٍّ.",
+            "en": "This is a painting by a local artist."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَا أُرِيدُ أَنْ أَدْفَعَ أَكْثَرَ مِنْ ثَلَاثِينَ دِينَارًا.",
+            "en": "I do not want to pay more than thirty dinars."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "madina-book2-428",
+        "ar": "أَبِيعُ",
+        "en": "I sell",
+        "tr": "abīʿu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-ring1",
+        "ar": "خَاتَم",
+        "en": "ring (jewellery)",
+        "tr": "khātam",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-painting",
+        "ar": "لَوْحَة فَنِّيَّة",
+        "en": "painting",
+        "tr": "lawḥa fanniyya",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-8",
+        "ar": "ذَهَب",
+        "en": "Gold",
+        "tr": "dhahab",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-jewellery",
+        "ar": "مُجَوْهَرَات",
+        "en": "jewellery",
+        "tr": "mujawharāt",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-26",
+        "ar": "فِضَّة",
+        "en": "Silver",
+        "tr": "fiḍḍa",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-17",
+        "ar": "هَدِيَّة",
+        "en": "gift",
+        "tr": "hadiyya",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-35",
+        "ar": "تُرَاث",
+        "en": "Heritage",
+        "tr": "turāth",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-80",
+        "ar": "نَوْعِيَّة",
+        "en": "quality",
+        "tr": "nawʿiyya",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-traditional",
+        "ar": "تَقْلِيدِيّ",
+        "en": "traditional",
+        "tr": "taqlīdī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-wooden",
+        "ar": "خَشَبِيّ",
+        "en": "wooden",
+        "tr": "khashabī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-box",
+        "ar": "صُنْدُوق",
+        "en": "box",
+        "tr": "ṣundūq",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c4-27",
+        "ar": "مَحَلِّيّ",
+        "en": "Local",
+        "tr": "maḥalliyy",
+        "source": "Al-Kitaab Part 2 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-wood",
+        "ar": "خَشَب",
+        "en": "wood",
+        "tr": "khashab",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c17-7",
+        "ar": "كُوب",
+        "en": "glass / cup",
+        "tr": "kūb",
+        "source": "Mango MSA · Ch. 17",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-10",
+        "ar": "مَحَلّ",
+        "en": "Shop, store",
+        "tr": "maḥall",
+        "source": "Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-12",
+        "ar": "السِّعْر",
+        "en": "the price",
+        "tr": "as-siʿr",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-2",
+        "ar": "أَشْتَرِي",
+        "en": "I buy",
+        "tr": "ashtarī",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-13",
+        "ar": "سوق",
+        "en": "market",
+        "tr": "sūq",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-236",
+        "ar": "دُكَّان",
+        "en": "shop",
+        "tr": "dukkān",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-19",
+        "ar": "أَفْضَل",
+        "en": "better",
+        "tr": "afḍal",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-group",
+        "ar": "مَجْمُوعَة",
+        "en": "group",
+        "tr": "majmūʿa",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-artist",
+        "ar": "فَنَّان",
+        "en": "artist",
+        "tr": "fannān",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-17",
+        "ar": "جَمِيل",
+        "en": "beautiful",
+        "tr": "jamīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-58",
+        "ar": "كَامِل",
+        "en": "complete",
+        "tr": "kāmil",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "c2-13",
+        "ar": "بَلَد",
+        "en": "country",
+        "tr": "balad",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-21",
+        "ar": "غالٍ",
+        "en": "expensive",
+        "tr": "ghālin",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "c3-19",
+        "ar": "عَائِلَة",
+        "en": "extended family",
+        "tr": "ʿāʾila",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-29",
+        "ar": "خَطِيب",
+        "en": "fiancé",
+        "tr": "khaṭīb",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-3",
+        "ar": "بِكَمْ",
+        "en": "how much",
+        "tr": "bi-kam",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-33",
+        "ar": "أَنْظُرُ",
+        "en": "I look",
+        "tr": "anẓuru",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-26",
+        "ar": "أُحِبُّ",
+        "en": "I love",
+        "tr": "uḥibbu",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-wear-alt",
+        "ar": "أَرْتَدِي",
+        "en": "I wear",
+        "tr": "artadī",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-2",
+        "ar": "أُخْت",
+        "en": "sister",
+        "tr": "ukht",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-16",
+        "ar": "خَصْم",
+        "en": "discount",
+        "tr": "khaṣm",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-pack",
+        "ar": "أَحْزِمُ",
+        "en": "I pack (luggage)",
+        "tr": "aḥzimu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-material",
+        "ar": "مَادَّة",
+        "en": "material",
+        "tr": "mādda",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-209",
+        "ar": "ثَمَن",
+        "en": "price",
+        "tr": "thaman",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-carry",
+        "ar": "أَحْمِلُ",
+        "en": "I carry",
+        "tr": "aḥmilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-carefully",
+        "ar": "بِحَذَر",
+        "en": "carefully",
+        "tr": "biḥadhar",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-39",
+        "ar": "بِالطَّبْع",
+        "en": "of course",
+        "tr": "bi-ṭ-ṭabʿ",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-2",
+        "ar": "إِذا",
+        "en": "if; when",
+        "tr": "idhā",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-22",
+        "ar": "قَليلًا",
+        "en": "a little",
+        "tr": "qalīlan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "c4-12",
+        "ar": "صَديق",
+        "en": "friend",
+        "tr": "ṣadīq",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-less",
+        "ar": "أَقَلّ",
+        "en": "less",
+        "tr": "aqall",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-195",
+        "ar": "وَرَق",
+        "en": "paper",
+        "tr": "waraq",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-349",
+        "ar": "أَكْسِرُ",
+        "en": "I break",
+        "tr": "aksiru",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-souvenir-shopping-1",
+        "ar": "تَذْكَار",
+        "tr": "tadhkār",
+        "en": "souvenir",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-2",
+        "ar": "حِرْفَة يَدَوِيَّة",
+        "tr": "ḥirfa yadawiyya",
+        "en": "handicraft",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-3",
+        "ar": "حِرَفِيّ",
+        "tr": "ḥirafiyy",
+        "en": "artisan",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-4",
+        "ar": "مَصْنُوع يَدَوِيًّا",
+        "tr": "maṣnūʿ yadawiyyan",
+        "en": "handmade",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-5",
+        "ar": "فَخَّار",
+        "tr": "fakhkhār",
+        "en": "pottery",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-6",
+        "ar": "نَقْش",
+        "tr": "naqsh",
+        "en": "engraving; pattern",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-7",
+        "ar": "قِلَادَة",
+        "tr": "qilāda",
+        "en": "necklace",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-8",
+        "ar": "تَغْلِيف",
+        "tr": "taghlīf",
+        "en": "wrapping",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-9",
+        "ar": "قَابِل لِلْكَسْر",
+        "tr": "qābil lil-kasr",
+        "en": "fragile",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-10",
+        "ar": "تَخْفِيض السِّعْر",
+        "tr": "takhfīḍ as-siʿr",
+        "en": "price reduction",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-11",
+        "ar": "مُنْتَج مَحَلِّيّ",
+        "tr": "muntaj maḥalliyy",
+        "en": "local product",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-12",
+        "ar": "مُزَيَّن",
+        "tr": "muzayyan",
+        "en": "decorated",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-13",
+        "ar": "أُغَلِّفُ",
+        "tr": "ughallifu",
+        "en": "I wrap",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-14",
+        "ar": "تُرَاث مَحَلِّيّ",
+        "tr": "turāth maḥalliyy",
+        "en": "local heritage",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-15",
+        "ar": "مَجْمُوعَة كَامِلَة",
+        "tr": "majmūʿa kāmila",
+        "en": "complete set",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-16",
+        "ar": "أَدْفَعُ",
+        "tr": "adfaʿu",
+        "en": "I pay",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-souvenir-shopping-17",
+        "ar": "تَفَاوُض",
+        "tr": "tafāwuḍ",
+        "en": "negotiation",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "tourism-travel",
+    "title": "Tourism & Travel",
+    "arabic": "السِّيَاحَةُ وَالسَّفَرُ",
+    "other": "Tour guide",
+    "role": "Tour guide",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "At the tourist information office",
+        "arabic": "فِي مَكْتَبِ الْمَعْلُومَاتِ السِّيَاحِيَّةِ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَذِهِ أَوَّلُ زِيَارَةٍ لِي إِلَى الْمَدِينَةِ.",
+            "en": "This is my first visit to the city."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَهْلًا بِكَ! مَا الْأَمَاكِنُ الَّتِي تُرِيدُ زِيَارَتَهَا؟",
+            "en": "Welcome! What places do you want to visit?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَزُورَ الْأَمَاكِنَ التَّارِيخِيَّةَ.",
+            "en": "I want to visit historical places."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَنْصَحُكَ بِزِيَارَةِ الْقَلْعَةِ وَالْمَتْحَفِ.",
+            "en": "I recommend visiting the castle and museum."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكَ خَرِيطَةٌ لِلْمَدِينَةِ؟",
+            "en": "Do you have a map of the city?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذَا دَلِيلٌ لِلسُّيَّاحِ أَيْضًا.",
+            "en": "Yes, this is also a guide for tourists."
+          }
+        ]
+      },
+      {
+        "title": "Planning an itinerary",
+        "arabic": "تَخْطِيطُ الرِّحْلَةِ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "سَأَقْضِي ثَلَاثَةَ أَيَّامٍ هُنَا.",
+            "en": "I'll spend three days here."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُفَضِّلُ الْبَقَاءَ فِي الْمَدِينَةِ أَمِ السَّفَرَ إِلَى الرِّيفِ؟",
+            "en": "Do you prefer to stay in the city or travel to the countryside?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ يَوْمًا فِي الرِّيفِ وَيَوْمَيْنِ هُنَا.",
+            "en": "I want one day in the countryside and two days here."
+          },
+          {
+            "speaker": "other",
+            "ar": "يُمْكِنُكَ الذَّهَابُ إِلَى الْقَرْيَةِ بِالْحَافِلَةِ.",
+            "en": "You can go to the village by bus."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تُوجَدُ رِحْلَةٌ فِي الصَّبَاحِ؟",
+            "en": "Is there a trip in the morning?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَتَعُودُ الْحَافِلَةُ فِي الْمَسَاءِ.",
+            "en": "Yes, and the bus returns in the evening."
+          }
+        ]
+      },
+      {
+        "title": "Booking a guided tour",
+        "arabic": "حَجْزُ جَوْلَةٍ سِيَاحِيَّةٍ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَحْجِزَ جَوْلَةً مَعَ دَلِيلٍ.",
+            "en": "I want to book a tour with a guide."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُرِيدُ جَوْلَةً خَاصَّةً أَمْ مَعَ مَجْمُوعَةٍ؟",
+            "en": "Do you want a private tour or one with a group?"
+          },
+          {
+            "speaker": "james",
+            "ar": "مَعَ مَجْمُوعَةٍ. كَمْ تَسْتَغْرِقُ الْجَوْلَةُ؟",
+            "en": "With a group. How long does the tour take?"
+          },
+          {
+            "speaker": "other",
+            "ar": "تَسْتَغْرِقُ سَاعَتَيْنِ.",
+            "en": "It takes two hours."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَتَحَدَّثُ الدَّلِيلُ بِالْإِنْجِلِيزِيَّةِ وَالْعَرَبِيَّةِ؟",
+            "en": "Does the guide speak English and Arabic?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَيُمْكِنُكَ أَنْ تَسْأَلَهُ بِأَيِّ اللُّغَتَيْنِ.",
+            "en": "Yes, and you can ask him in either language."
+          }
+        ]
+      },
+      {
+        "title": "Admission and opening hours",
+        "arabic": "الدُّخُولُ وَسَاعَاتُ الْعَمَلِ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَتَى يَفْتَحُ الْمَتْحَفُ؟",
+            "en": "When does the museum open?"
+          },
+          {
+            "speaker": "other",
+            "ar": "يَفْتَحُ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا.",
+            "en": "It opens at nine in the morning."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُوَ مَفْتُوحٌ يَوْمَ الْجُمُعَةِ؟",
+            "en": "Is it open on Friday?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا، هُوَ مُغْلَقٌ يَوْمَ الْجُمُعَةِ.",
+            "en": "No, it's closed on Friday."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَشْمَلُ سِعْرُ التَّذْكِرَةِ دُخُولَ الْقَصْرِ؟",
+            "en": "Does the ticket price include entry to the palace?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا، لِلْقَصْرِ تَذْكِرَةٌ مُنْفَصِلَةٌ.",
+            "en": "No, the palace has a separate ticket."
+          }
+        ]
+      },
+      {
+        "title": "Historical and religious sites",
+        "arabic": "الْمَوَاقِعُ التَّارِيخِيَّةُ وَالدِّينِيَّةُ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَتَى بُنِيَتْ هَذِهِ الْقَلْعَةُ؟",
+            "en": "When was this castle built?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بُنِيَتْ مُنْذُ قُرُونٍ.",
+            "en": "It was built centuries ago."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي زِيَارَةُ الْكَنِيسَةِ الْقَدِيمَةِ؟",
+            "en": "Can I visit the old church?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَهُنَاكَ جَامِعٌ تَارِيخِيٌّ قَرِيبٌ مِنْهَا.",
+            "en": "Yes, and there is a historical mosque near it."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي أَنْ أَلْتَقِطَ صُورَةً فِي الدَّاخِلِ؟",
+            "en": "Can I take a photo inside?"
+          },
+          {
+            "speaker": "other",
+            "ar": "اِسْأَلْ عَنِ الْقَوَاعِدِ عِنْدَ الْمَدْخَلِ.",
+            "en": "Ask about the rules at the entrance."
+          }
+        ]
+      },
+      {
+        "title": "Photography and recommendations",
+        "arabic": "التَّصْوِيرُ وَالنَّصَائِحُ",
+        "role": "Tour guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَيْنَ يُمْكِنُنِي أَنْ أَلْتَقِطَ صُوَرًا جَمِيلَةً؟",
+            "en": "Where can I take beautiful photos?"
+          },
+          {
+            "speaker": "other",
+            "ar": "مِنْ أَعْلَى التَّلِّ يُمْكِنُكَ رُؤْيَةُ الْمَدِينَةِ كُلِّهَا.",
+            "en": "From the top of the hill, you can see the whole city."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ طَرِيقٌ سَهْلٌ إِلَى هُنَاكَ؟",
+            "en": "Is there an easy way to get there?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، اُمْشِ مِنْ هُنَا حَتَّى نِهَايَةِ الشَّارِعِ.",
+            "en": "Yes, walk from here to the end of the street."
+          },
+          {
+            "speaker": "james",
+            "ar": "شُكْرًا! أُرِيدُ أَيْضًا أَنْ أَتَعَرَّفَ عَلَى ثَقَافَةِ الْبَلَدِ.",
+            "en": "Thank you! I also want to get to know the country's culture."
+          },
+          {
+            "speaker": "other",
+            "ar": "زُرِ السُّوقَ الْقَدِيمَ وَتَحَدَّثْ مَعَ السُّكَّانِ.",
+            "en": "Visit the old market and talk with the residents."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أُسَافِرُ فِي عُطْلَةِ الصَّيْفِ.",
+            "en": "I travel during summer vacation."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَحْمِلُ السَّائِحُ كَامِيرَا وَخَرِيطَةً.",
+            "en": "The tourist carries a camera and a map."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَزُورُ الزَّائِرُ الْمَتْحَفَ فِي الصَّبَاحِ.",
+            "en": "The visitor visits the museum in the morning."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَلْتَقِطُ صُورَةً فُوتُوغْرَافِيَّةً لِلْقَصْرِ.",
+            "en": "I take a photograph of the palace."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَسْتَمْتِعُ بِالسَّفَرِ وَالتَّعَرُّفِ عَلَى ثَقَافَاتٍ جَدِيدَةٍ.",
+            "en": "I enjoy traveling and getting to know new cultures."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَشْتَرِكُ عَشَرَةُ أَشْخَاصٍ فِي الْجَوْلَةِ.",
+            "en": "Ten people take part in the tour."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "ak-c11-9",
+        "ar": "جَوْلَة",
+        "en": "tour",
+        "tr": "jawla",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-guide",
+        "ar": "دَلِيل",
+        "en": "guide (noun)",
+        "tr": "dalīl",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-palace",
+        "ar": "قَصْر",
+        "en": "palace",
+        "tr": "qaṣr",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-photograph",
+        "ar": "أَلْتَقِطُ صُورَةً",
+        "en": "I photograph",
+        "tr": "altaqiṭu ṣūratan",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-castle",
+        "ar": "قَلْعَة",
+        "en": "castle",
+        "tr": "qalʿa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-group",
+        "ar": "مَجْمُوعَة",
+        "en": "group",
+        "tr": "majmūʿa",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "c4-17",
+        "ar": "السَّفَر",
+        "en": "travel / traveling",
+        "tr": "al-safar",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-photo",
+        "ar": "صُورَة فُوتُوغْرَافِيَّة",
+        "en": "photo; photograph",
+        "tr": "ṣūra fūtūghrāfiyya",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-315",
+        "ar": "عُطْلَةُ الصَّيْفِ",
+        "en": "summer holidays",
+        "tr": "ʿuṭlatu ṣ-ṣayfi",
+        "source": "Madina Book 2 · p. 16",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c1-26",
+        "ar": "كَنِيسَة",
+        "en": "Church",
+        "tr": "kanīsa",
+        "source": "Al-Kitaab Part 2 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-9",
+        "ar": "مُغْلَق",
+        "en": "closed",
+        "tr": "mughlaq",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-4",
+        "ar": "جامِع",
+        "en": "mosque",
+        "tr": "jāmiʿ",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c12-10",
+        "ar": "عُطْلَة",
+        "en": "official holiday",
+        "tr": "ʿuṭla",
+        "source": "Al-Kitaab Part 1 · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-tourist",
+        "ar": "سَائِح",
+        "en": "tourist",
+        "tr": "sāʾiḥ",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-visitor",
+        "ar": "زَائِر",
+        "en": "visitor",
+        "tr": "zāʾir",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-206",
+        "ar": "مَتْحَف",
+        "en": "museum",
+        "tr": "matḥaf",
+        "source": "Madina Book 2 · p. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c12-6",
+        "ar": "أَزورُ",
+        "en": "I visit",
+        "tr": "azūru",
+        "source": "Al-Kitaab Part 1 · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-16",
+        "ar": "خَرِيطَة",
+        "en": "map",
+        "tr": "kharīṭa",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-331",
+        "ar": "تَذْكِرَة",
+        "en": "ticket",
+        "tr": "tadhkira",
+        "source": "Madina Book 2 · p. 16",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-camera",
+        "ar": "كَامِيرَا",
+        "en": "camera",
+        "tr": "kāmīrā",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "c4-18",
+        "ar": "أُسافِرُ",
+        "en": "I travel",
+        "tr": "usāfiru",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-19",
+        "ar": "رِحْلَة",
+        "en": "trip",
+        "tr": "riḥla",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-12",
+        "ar": "السِّياحَة",
+        "en": "tourism",
+        "tr": "al-siyāḥa",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c12-4",
+        "ar": "إِجازَة",
+        "en": "vacation from work",
+        "tr": "ijāza",
+        "source": "Al-Kitaab Part 1 · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-34",
+        "ar": "مَدِينَة",
+        "en": "city",
+        "tr": "madīna",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c3-25",
+        "ar": "صُورَة",
+        "en": "picture",
+        "tr": "ṣūra",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-16",
+        "ar": "أَتَعَرَّفُ عَلى",
+        "en": "I get to know; meet",
+        "tr": "ataʿarrafu ʿalā",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-36",
+        "ar": "الرِّيف",
+        "en": "countryside",
+        "tr": "ar-rīf",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c1-5",
+        "ar": "الثَّقَافَة",
+        "en": "culture",
+        "tr": "al-thaqāfa",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-189",
+        "ar": "قَدِيم",
+        "en": "old",
+        "tr": "qadīm",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-28",
+        "ar": "مَتى؟",
+        "en": "when?",
+        "tr": "matā?",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-14",
+        "ar": "يَوْم",
+        "en": "day",
+        "tr": "yawm",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-405",
+        "ar": "أَفْتَحُ",
+        "en": "I open",
+        "tr": "aftaḥu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-17",
+        "ar": "جَمِيل",
+        "en": "beautiful",
+        "tr": "jamīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-22",
+        "ar": "قَرْن",
+        "en": "Century",
+        "tr": "qarn",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "c2-13",
+        "ar": "بَلَد",
+        "en": "country",
+        "tr": "balad",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-71",
+        "ar": "سَهْل",
+        "en": "easy",
+        "tr": "sahl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-ending",
+        "ar": "نِهَايَة",
+        "en": "ending",
+        "tr": "nihāya",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-18",
+        "ar": "الْإِنْجِلِيزِيَّة",
+        "en": "English",
+        "tr": "al-injilīziyya",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-hill",
+        "ar": "تَلّ",
+        "en": "hill",
+        "tr": "tall",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "c3-1",
+        "ar": "التَّارِيخ",
+        "en": "history",
+        "tr": "al-tārīkh",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-8",
+        "ar": "أَسْتَمْتِعُ",
+        "en": "I enjoy",
+        "tr": "astamtiʿu",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-5",
+        "ar": "جَدِيد",
+        "en": "new",
+        "tr": "jadīd",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-35",
+        "ar": "قَرْيَة",
+        "en": "village",
+        "tr": "qarya",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-56",
+        "ar": "مَعْلُومَات",
+        "en": "Information",
+        "tr": "maʿlūmāt",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-check",
+        "ar": "أَتَحَقَّقُ مِنْ",
+        "en": "I check",
+        "tr": "ataḥaqqaqu min",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-14",
+        "ar": "الصَّيْف",
+        "en": "summer",
+        "tr": "al-ṣayf",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-2",
+        "ar": "إِذا",
+        "en": "if; when",
+        "tr": "idhā",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-12",
+        "ar": "السِّعْر",
+        "en": "the price",
+        "tr": "as-siʿr",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-schedule",
+        "ar": "جَدْوَل زَمَنِيّ",
+        "en": "schedule",
+        "tr": "jadwal zamanī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-ask",
+        "ar": "أَسْأَلُ",
+        "en": "I ask",
+        "tr": "asʾalu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-10",
+        "ar": "أَتَحَدَّثُ",
+        "en": "I speak",
+        "tr": "ataḥaddathu",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-411",
+        "ar": "أَسْمَحُ",
+        "en": "I permit",
+        "tr": "asmaḥu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-13",
+        "ar": "أَمْشِي",
+        "en": "I walk",
+        "tr": "amshī",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-452",
+        "ar": "أَسِيرُ",
+        "en": "I walk; I travel",
+        "tr": "asīru",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-top",
+        "ar": "أَعْلَى / قِمَّة",
+        "en": "top",
+        "tr": "aʿlā / qimma",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-23",
+        "ar": "أَسْتَمْتِعُ بِـ",
+        "en": "I enjoy",
+        "tr": "astamtiʿu bi-",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-5",
+        "ar": "مَفْتُوح",
+        "en": "open",
+        "tr": "maftūḥ",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-12",
+        "ar": "أُخَطِّطُ",
+        "en": "I plan",
+        "tr": "ukhaṭṭiṭu",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-335",
+        "ar": "أَصِلُ",
+        "en": "I arrive",
+        "tr": "aṣilu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-350",
+        "ar": "أَبْنِي",
+        "en": "I build",
+        "tr": "abnī",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-tourism-travel-1",
+        "ar": "مَكْتَب الْمَعْلُومَات السِّيَاحِيَّة",
+        "tr": "maktab al-maʿlūmāt as-siyāḥiyya",
+        "en": "tourist information office",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-2",
+        "ar": "جَوْلَة سِيَاحِيَّة",
+        "tr": "jawla siyāḥiyya",
+        "en": "sightseeing tour",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-3",
+        "ar": "دَلِيل سِيَاحِيّ",
+        "tr": "dalīl siyāḥiyy",
+        "en": "tour guide",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-4",
+        "ar": "مَوْقِع تَارِيخِيّ",
+        "tr": "mawqiʿ tārīkhiyy",
+        "en": "historical site",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-5",
+        "ar": "سَاعَات الْعَمَل",
+        "tr": "sāʿāt al-ʿamal",
+        "en": "opening hours",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-6",
+        "ar": "تَذْكِرَة مُنْفَصِلَة",
+        "tr": "tadhkira munfaṣila",
+        "en": "separate ticket",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-7",
+        "ar": "تَرْتِيب الرِّحْلَة",
+        "tr": "tartīb ar-riḥla",
+        "en": "trip arrangements",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-8",
+        "ar": "أَحْجِزُ",
+        "tr": "aḥjizu",
+        "en": "I book",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-9",
+        "ar": "حَجْز",
+        "tr": "ḥajz",
+        "en": "reservation; booking",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-10",
+        "ar": "جَوْلَة خَاصَّة",
+        "tr": "jawla khāṣṣa",
+        "en": "private tour",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-11",
+        "ar": "يَسْتَغْرِقُ",
+        "tr": "yastaghriqu",
+        "en": "it takes (time)",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-12",
+        "ar": "أَنْصَحُ",
+        "tr": "anṣaḥu",
+        "en": "I advise; I recommend",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-13",
+        "ar": "بُنِيَ",
+        "tr": "buniya",
+        "en": "it was built",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-14",
+        "ar": "يَشْمَلُ",
+        "tr": "yashmalu",
+        "en": "it includes",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-tourism-travel-15",
+        "ar": "مَدْخَل",
+        "tr": "madkhal",
+        "en": "entrance",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "the-weather",
+    "title": "The Weather",
+    "arabic": "الطَّقْسُ",
+    "other": "Friend",
+    "role": "Friend",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Today's weather",
+        "arabic": "طَقْسُ الْيَوْمِ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "كَيْفَ الطَّقْسُ الْيَوْمَ؟",
+            "en": "How is the weather today?"
+          },
+          {
+            "speaker": "other",
+            "ar": "الْجَوُّ مُشْمِسٌ وَدَافِئٌ.",
+            "en": "It is sunny and warm."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ رِيَاحٌ؟",
+            "en": "Is it windy?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلَكِنَّهَا خَفِيفَةٌ.",
+            "en": "Yes, but the winds are light."
+          },
+          {
+            "speaker": "james",
+            "ar": "أَظُنُّ أَنَّ الْجَوَّ مُنَاسِبٌ لِنُزْهَةٍ.",
+            "en": "I think the weather is suitable for an outing."
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، لِنَذْهَبْ إِلَى الْحَدِيقَةِ.",
+            "en": "Yes, let's go to the park."
+          }
+        ]
+      },
+      {
+        "title": "Temperatures and humidity",
+        "arabic": "دَرَجَاتُ الْحَرَارَةِ وَالرُّطُوبَةُ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "كَمْ دَرَجَةُ الْحَرَارَةِ الْآنَ؟",
+            "en": "What is the temperature now?"
+          },
+          {
+            "speaker": "other",
+            "ar": "خَمْسٌ وَعِشْرُونَ دَرَجَةً مِئَوِيَّةً.",
+            "en": "Twenty-five degrees Celsius."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَكُونُ الْجَوُّ حَارًّا بَعْدَ الظُّهْرِ؟",
+            "en": "Will it be hot in the afternoon?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، سَتَرْتَفِعُ دَرَجَةُ الْحَرَارَةِ.",
+            "en": "Yes, the temperature will rise."
+          },
+          {
+            "speaker": "james",
+            "ar": "وَهَلْ الْجَوُّ رَطْبٌ؟",
+            "en": "And is it humid?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، نِسْبَةُ الرُّطُوبَةِ مُرْتَفِعَةٌ الْيَوْمَ.",
+            "en": "Yes, the humidity is high today."
+          }
+        ]
+      },
+      {
+        "title": "Checking the forecast",
+        "arabic": "النَّظَرُ فِي تَوَقُّعَاتِ الطَّقْسِ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ نَظَرْتَ فِي تَوَقُّعَاتِ الطَّقْسِ لِغَدٍ؟",
+            "en": "Did you check tomorrow's weather forecast?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، سَيَكُونُ الْجَوُّ غَائِمًا.",
+            "en": "Yes, it will be cloudy."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ سَتُمْطِرُ؟",
+            "en": "Will it rain?"
+          },
+          {
+            "speaker": "other",
+            "ar": "مِنَ الْمُحْتَمَلِ أَنْ تُمْطِرَ فِي الْمَسَاءِ.",
+            "en": "It is likely to rain in the evening."
+          },
+          {
+            "speaker": "james",
+            "ar": "إِذَنْ سَآخُذُ مِظَلَّتِي مَعِي.",
+            "en": "Then I will take my umbrella with me."
+          },
+          {
+            "speaker": "other",
+            "ar": "فِكْرَةٌ جَيِّدَةٌ.",
+            "en": "Good idea."
+          }
+        ]
+      },
+      {
+        "title": "Seasons and climate",
+        "arabic": "الْفُصُولُ وَالْمُنَاخُ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا أَفْضَلُ فَصْلٍ لِزِيَارَةِ هَذَا الْبَلَدِ؟",
+            "en": "What is the best season to visit this country?"
+          },
+          {
+            "speaker": "other",
+            "ar": "أُفَضِّلُ الرَّبِيعَ، لِأَنَّ الْجَوَّ مُعْتَدِلٌ.",
+            "en": "I prefer spring because the weather is mild."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلِ الشِّتَاءُ بَارِدٌ جِدًّا؟",
+            "en": "Is winter very cold?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَيَتَسَاقَطُ الثَّلْجُ عَلَى الْجِبَالِ.",
+            "en": "Yes, and snow falls on the mountains."
+          },
+          {
+            "speaker": "james",
+            "ar": "وَكَيْفَ الصَّيْفُ وَالْخَرِيفُ؟",
+            "en": "And how are summer and autumn?"
+          },
+          {
+            "speaker": "other",
+            "ar": "الصَّيْفُ حَارٌّ، وَالْخَرِيفُ أَلْطَفُ.",
+            "en": "Summer is hot, and autumn is milder."
+          }
+        ]
+      },
+      {
+        "title": "Rain, wind and storms",
+        "arabic": "الْمَطَرُ وَالرِّيَاحُ وَالْعَوَاصِفُ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "اُنْظُرْ إِلَى السَّحَابَاتِ فِي السَّمَاءِ!",
+            "en": "Look at the clouds in the sky!"
+          },
+          {
+            "speaker": "other",
+            "ar": "تَبْدُو الرِّيَاحُ قَوِيَّةً.",
+            "en": "The winds seem strong."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَسْمَعُ الرَّعْدَ؟",
+            "en": "Do you hear the thunder?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَرَأَيْتُ الْبَرْقَ أَيْضًا.",
+            "en": "Yes, and I saw lightning too."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ نُؤَجِّلُ رِحْلَتَنَا؟",
+            "en": "Shall we postpone our trip?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، لِنَنْتَظِرْ حَتَّى تَنْتَهِيَ الْعَاصِفَةُ.",
+            "en": "Yes, let's wait until the storm ends."
+          }
+        ]
+      },
+      {
+        "title": "Changing plans",
+        "arabic": "تَغْيِيرُ الْخُطَطِ",
+        "role": "Friend",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "كُنْتُ أُرِيدُ الذَّهَابَ إِلَى الشَّاطِئِ الْيَوْمَ.",
+            "en": "I wanted to go to the beach today."
+          },
+          {
+            "speaker": "other",
+            "ar": "وَلَكِنَّ الْمَطَرَ غَزِيرٌ.",
+            "en": "But the rain is heavy."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ نَذْهَبُ إِلَى الْمَتْحَفِ بَدَلًا مِنْ ذَلِكَ؟",
+            "en": "Shall we go to the museum instead?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، سَنَكُونُ فِي الدَّاخِلِ.",
+            "en": "Yes, we'll be indoors."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَلَابِسِي مُبْتَلَّةٌ. سَأُغَيِّرُهَا أَوَّلًا.",
+            "en": "My clothes are wet. I'll change them first."
+          },
+          {
+            "speaker": "other",
+            "ar": "حَسَنًا، سَأَنْتَظِرُكَ.",
+            "en": "Okay, I'll wait for you."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "مُنَاخُ الصَّحْرَاءِ جَافٌّ.",
+            "en": "The desert climate is dry."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَغْرُبُ الشَّمْسُ فِي الْمَسَاءِ.",
+            "en": "The sun sets in the evening."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَنْخَفِضُ دَرَجَةُ الْحَرَارَةِ لَيْلًا.",
+            "en": "The temperature falls at night."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَكُونُ الْجَوُّ بَارِدًا قَلِيلًا فِي الصَّبَاحِ.",
+            "en": "It is a little cool in the morning."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَاجُ إِلَى مِعْطَفٍ عِنْدَمَا يَتَسَاقَطُ الثَّلْجُ.",
+            "en": "I need a coat when it snows."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "لَا تُوجَدُ سَحَابَةٌ وَاحِدَةٌ فِي السَّمَاءِ.",
+            "en": "There is not a single cloud in the sky."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "ak-c5-1",
+        "ar": "الجَوّ / الطَّقْس",
+        "en": "weather; atmosphere",
+        "tr": "al-jaww / al-ṭaqs",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-2",
+        "ar": "بارِد",
+        "en": "cold",
+        "tr": "bārid",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-3",
+        "ar": "حارّ",
+        "en": "hot",
+        "tr": "ḥārr",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-4",
+        "ar": "مُشْمِس",
+        "en": "sunny",
+        "tr": "mushmis",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-5",
+        "ar": "غائِم",
+        "en": "cloudy",
+        "tr": "ghāʾim",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-6",
+        "ar": "ثَلْج",
+        "en": "snow",
+        "tr": "thalj",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-7",
+        "ar": "مَطَر",
+        "en": "rain",
+        "tr": "maṭar",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-8",
+        "ar": "الرُّطوبة",
+        "en": "humidity",
+        "tr": "al-ruṭūba",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-9",
+        "ar": "دَرَجة",
+        "en": "degree",
+        "tr": "daraja",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-10",
+        "ar": "دَرَجة الحَرارة",
+        "en": "temperature",
+        "tr": "darajat al-ḥarāra",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-12",
+        "ar": "فَصْل",
+        "en": "season",
+        "tr": "faṣl",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-13",
+        "ar": "الرَّبيع",
+        "en": "spring",
+        "tr": "al-rabīʿ",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-14",
+        "ar": "الصَّيْف",
+        "en": "summer",
+        "tr": "al-ṣayf",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-15",
+        "ar": "الخَريف",
+        "en": "autumn",
+        "tr": "al-kharīf",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-16",
+        "ar": "الشِّتاء",
+        "en": "winter",
+        "tr": "al-shitāʾ",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-17",
+        "ar": "الشَّمْس",
+        "en": "the sun",
+        "tr": "ash-shams",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-21",
+        "ar": "رِيَاح",
+        "en": "wind",
+        "tr": "riyāḥ",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-23",
+        "ar": "رَطْب",
+        "en": "humid",
+        "tr": "raṭb",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-24",
+        "ar": "دَافِئ",
+        "en": "warm",
+        "tr": "dāfiʾ",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-242",
+        "ar": "السَّمَاء",
+        "en": "sky",
+        "tr": "as-samāʾ",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-cool",
+        "ar": "بَارِد قَلِيلًا",
+        "en": "cool (slightly cold)",
+        "tr": "bārid qalīlan",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-rain",
+        "ar": "تُمْطِرُ",
+        "en": "it rains",
+        "tr": "tumṭiru",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-snow",
+        "ar": "يَتَسَاقَطُ الثَّلْجُ",
+        "en": "it snows",
+        "tr": "yatasāqaṭu th-thalju",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-umbrella",
+        "ar": "مِظَلَّة",
+        "en": "umbrella",
+        "tr": "miẓalla",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-climate",
+        "ar": "مُنَاخ",
+        "en": "climate",
+        "tr": "munākh",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-cloud",
+        "ar": "سَحَابَة",
+        "en": "cloud",
+        "tr": "saḥāba",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-dry",
+        "ar": "جَافّ / أُجَفِّفُ",
+        "en": "dry / I dry (something)",
+        "tr": "jāff / ujaffifu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-heat-noun",
+        "ar": "حَرَارَة",
+        "en": "heat",
+        "tr": "ḥarāra",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-storm-noun",
+        "ar": "عَاصِفَة",
+        "en": "storm",
+        "tr": "ʿāṣifa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-wet",
+        "ar": "مُبْتَلّ",
+        "en": "wet",
+        "tr": "mubtall",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-rise",
+        "ar": "أَرْتَفِعُ",
+        "en": "I rise",
+        "tr": "artafiʿu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-14",
+        "ar": "أَنْخَفِضُ",
+        "en": "I become lower; I decrease",
+        "tr": "ankhafiḍu",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-11",
+        "ar": "أَزْدَادُ",
+        "en": "I increase",
+        "tr": "azdādu",
+        "source": "Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-153",
+        "ar": "خَفِيف",
+        "en": "light",
+        "tr": "khafīf",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-253",
+        "ar": "قَوِيّ",
+        "en": "strong",
+        "tr": "qawī",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-11",
+        "ar": "أَظُنُّ أَنَّ",
+        "en": "I think; believe that",
+        "tr": "aẓunnu anna",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-instead",
+        "ar": "بَدَلًا مِنْ ذَلِكَ",
+        "en": "instead",
+        "tr": "badalan min dhalika",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-instead-of",
+        "ar": "بَدَلًا مِنْ",
+        "en": "instead of",
+        "tr": "badalan min",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-51",
+        "ar": "مَلَابِس",
+        "en": "clothes",
+        "tr": "malābis",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-17",
+        "ar": "مِعْطَف",
+        "en": "coat",
+        "tr": "miʿṭaf",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-14",
+        "ar": "صَحْرَاء",
+        "en": "Desert",
+        "tr": "ṣaḥrāʾ",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-1",
+        "ar": "أَحْتَاجُ",
+        "en": "I need",
+        "tr": "aḥtāju",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "c4-28",
+        "ar": "كُنْتُ",
+        "en": "I was",
+        "tr": "kuntu",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-10",
+        "ar": "فِكْرَة",
+        "en": "idea",
+        "tr": "fikra",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-4",
+        "ar": "جَبَل",
+        "en": "mountain",
+        "tr": "jabal",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "c2-20",
+        "ar": "اللَّيْل",
+        "en": "night",
+        "tr": "al-layl",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-7",
+        "ar": "مُحْتَمَل",
+        "en": "possible / probable",
+        "tr": "muḥtamal",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-1",
+        "ar": "الشّاطِئ",
+        "en": "the beach",
+        "tr": "ash-shāṭiʾ",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-38",
+        "ar": "أُغَيِّرُ",
+        "en": "I change",
+        "tr": "ughayyiru",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-wait",
+        "ar": "أَنْتَظِرُ",
+        "en": "I wait",
+        "tr": "antaẓiru",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-25",
+        "ar": "لِأَنَّ",
+        "en": "because",
+        "tr": "liʾanna",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-39",
+        "ar": "بِالطَّبْع",
+        "en": "of course",
+        "tr": "bi-ṭ-ṭabʿ",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-22",
+        "ar": "قَليلًا",
+        "en": "a little",
+        "tr": "qalīlan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c12-4",
+        "ar": "إِجازَة",
+        "en": "vacation from work",
+        "tr": "ijāza",
+        "source": "Al-Kitaab Part 1 · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-8",
+        "ar": "أَسْمَعُ",
+        "en": "I hear",
+        "tr": "asmaʿu",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-23",
+        "ar": "أَنْتَهي مِنْ",
+        "en": "I finish",
+        "tr": "antahī min",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-368",
+        "ar": "أَنْتَهِي",
+        "en": "I finish; I come to an end",
+        "tr": "antahī",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-the-weather-1",
+        "ar": "تَوَقُّعَات الطَّقْس",
+        "tr": "tawaqquʿāt aṭ-ṭaqs",
+        "en": "weather forecast",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-2",
+        "ar": "دَرَجَة مِئَوِيَّة",
+        "tr": "daraja miʾawiyya",
+        "en": "degree Celsius",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-3",
+        "ar": "مُعْتَدِل",
+        "tr": "muʿtadil",
+        "en": "mild; moderate",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-4",
+        "ar": "رَعْد",
+        "tr": "raʿd",
+        "en": "thunder",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-5",
+        "ar": "بَرْق",
+        "tr": "barq",
+        "en": "lightning",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-6",
+        "ar": "مَطَر غَزِير",
+        "tr": "maṭar ghazīr",
+        "en": "heavy rain",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-7",
+        "ar": "نِسْبَة الرُّطُوبَة",
+        "tr": "nisbat ar-ruṭūba",
+        "en": "humidity level",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-8",
+        "ar": "رِيَاح قَوِيَّة",
+        "tr": "riyāḥ qawiyya",
+        "en": "strong winds",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-9",
+        "ar": "تَغْرُبُ الشَّمْسُ",
+        "tr": "taghrubu ash-shams",
+        "en": "the sun sets",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-10",
+        "ar": "تَنْخَفِضُ دَرَجَةُ الْحَرَارَةِ",
+        "tr": "tankhafiḍu darajat al-ḥarāra",
+        "en": "the temperature falls",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-11",
+        "ar": "تَرْتَفِعُ دَرَجَةُ الْحَرَارَةِ",
+        "tr": "tartafiʿu darajat al-ḥarāra",
+        "en": "the temperature rises",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-12",
+        "ar": "أُؤَجِّلُ",
+        "tr": "uʾajjilu",
+        "en": "I postpone",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-the-weather-13",
+        "ar": "لَيْلًا",
+        "tr": "laylan",
+        "en": "at night",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "city-activities",
+    "title": "City Activities",
+    "arabic": "الْأَنْشِطَةُ فِي الْمَدِينَةِ",
+    "other": "Friend / attendant",
+    "role": "Friend / attendant",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Deciding what to do",
+        "arabic": "اخْتِيَارُ النَّشَاطِ",
+        "role": "Friend / attendant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَاذَا نَفْعَلُ فِي الْمَدِينَةِ هَذَا الْمَسَاءَ؟",
+            "en": "What shall we do in the city this evening?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُحِبُّ الْفَنَّ أَمِ الْمُوسِيقَى؟",
+            "en": "Do you like art or music?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُحِبُّ الِاثْنَيْنِ، وَلَكِنَّنِي أُفَضِّلُ الْمُوسِيقَى.",
+            "en": "I like both, but I prefer music."
+          },
+          {
+            "speaker": "other",
+            "ar": "هُنَاكَ حَفْلٌ مُوسِيقِيٌّ اللَّيْلَةَ.",
+            "en": "There is a concert tonight."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ عِنْدَكَ وَقْتٌ لِزِيَارَةِ الْمَتْحَفِ قَبْلَهُ؟",
+            "en": "Do you have time to visit the museum before it?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، سَنَذْهَبُ بَعْدَ الْغَدَاءِ.",
+            "en": "Yes, we'll go after lunch."
+          }
+        ]
+      },
+      {
+        "title": "Going to the cinema",
+        "arabic": "الذَّهَابُ إِلَى السِّينَمَا",
+        "role": "Cinema employee",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا الْأَفْلَامُ الَّتِي تُعْرَضُ الْيَوْمَ؟",
+            "en": "What films are showing today?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هُنَاكَ فِيلْمٌ عَرَبِيٌّ وَفِيلْمٌ أَجْنَبِيٌّ.",
+            "en": "There is an Arabic film and a foreign film."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ لِلْفِيلْمِ الْعَرَبِيِّ تَرْجَمَةٌ إِنْجِلِيزِيَّةٌ عَلَى الشَّاشَةِ؟",
+            "en": "Does the Arabic film have English subtitles?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ. يَبْدَأُ فِي السَّاعَةِ السَّابِعَةِ.",
+            "en": "Yes. It starts at seven."
+          },
+          {
+            "speaker": "james",
+            "ar": "كَمْ يَدُومُ الْفِيلْمُ؟",
+            "en": "How long does the film last?"
+          },
+          {
+            "speaker": "other",
+            "ar": "سَاعَةً وَنِصْفَ سَاعَةٍ.",
+            "en": "An hour and a half."
+          }
+        ]
+      },
+      {
+        "title": "At the theater",
+        "arabic": "فِي الْمَسْرَحِ",
+        "role": "Ticket clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ مَا زَالَتْ هُنَاكَ تَذَاكِرُ لِلْمَسْرَحِيَّةِ؟",
+            "en": "Are there still tickets for the play?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هُنَاكَ مَقَاعِدُ فِي الصَّفِّ الثَّالِثِ.",
+            "en": "Yes, there are seats in the third row."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ تَذْكِرَتَيْنِ لِهَذَا الْعَرْضِ.",
+            "en": "I would like two tickets to this performance."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُفَضِّلُ الْجُلُوسَ فِي الْوَسَطِ؟",
+            "en": "Do you prefer to sit in the middle?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ. هَلْ هَذِهِ الْمَسْرَحِيَّةُ مُضْحِكَةٌ؟",
+            "en": "Yes. Is this play funny?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَالْمُمَثِّلُونَ مَعْرُوفُونَ جِدًّا.",
+            "en": "Yes, and the actors are very well known."
+          }
+        ]
+      },
+      {
+        "title": "Concerts and music",
+        "arabic": "الْحَفَلَاتُ الْمُوسِيقِيَّةُ",
+        "role": "Friend / attendant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا نَوْعُ الْمُوسِيقَى فِي هَذَا الْحَفْلِ؟",
+            "en": "What kind of music is at this concert?"
+          },
+          {
+            "speaker": "other",
+            "ar": "مُوسِيقَى عَرَبِيَّةٌ تَقْلِيدِيَّةٌ.",
+            "en": "Traditional Arabic music."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ سَيُغَنِّي الْمُغَنِّي الْمَشْهُورُ؟",
+            "en": "Will the famous singer sing?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَسَيَعْزِفُ الْفَنَّانُونَ عَلَى آلَاتٍ مُخْتَلِفَةٍ.",
+            "en": "Yes, and the artists will play different instruments."
+          },
+          {
+            "speaker": "james",
+            "ar": "أَسْتَمْتِعُ بِسَمَاعِ الْمُوسِيقَى الْحَيَّةِ.",
+            "en": "I enjoy listening to live music."
+          },
+          {
+            "speaker": "other",
+            "ar": "سَيَبْدَأُ الْحَفْلُ قَرِيبًا.",
+            "en": "The concert will begin soon."
+          }
+        ]
+      },
+      {
+        "title": "Art and exhibitions",
+        "arabic": "الْفَنُّ وَالْمَعَارِضُ",
+        "role": "Museum attendant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُوجَدُ مَعْرِضٌ فَنِّيٌّ فِي هَذَا الْمَتْحَفِ؟",
+            "en": "Is there an art exhibition in this museum?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، فِي الطَّابِقِ الْعُلْوِيِّ.",
+            "en": "Yes, on the upper floor."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَنْ رَسَمَ هَذِهِ اللَّوْحَةَ الْفَنِّيَّةَ؟",
+            "en": "Who painted this painting?"
+          },
+          {
+            "speaker": "other",
+            "ar": "رَسَمَهَا فَنَّانٌ مِنْ هَذِهِ الْمَدِينَةِ.",
+            "en": "An artist from this city painted it."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُسْمَحُ بِالتَّصْوِيرِ هُنَا؟",
+            "en": "Is photography allowed here?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلَكِنْ دُونَ اسْتِخْدَامِ الْفَلَاشِ.",
+            "en": "Yes, but without using the flash."
+          }
+        ]
+      },
+      {
+        "title": "Libraries and public parks",
+        "arabic": "الْمَكْتَبَاتُ وَالْمُتَنَزَّهَاتُ",
+        "role": "Friend / attendant",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ تُوجَدُ مَكْتَبَةٌ عَامَّةٌ هُنَا؟",
+            "en": "Is there a public library here?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، بِجَانِبِ الْمُتَنَزَّهِ الْكَبِيرِ.",
+            "en": "Yes, next to the large park."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَقْرَأَ كِتَابًا بِالْعَرَبِيَّةِ.",
+            "en": "I want to read a book in Arabic."
+          },
+          {
+            "speaker": "other",
+            "ar": "لَدَيْهِمْ كُتُبٌ وَمَجَلَّاتٌ كَثِيرَةٌ.",
+            "en": "They have many books and magazines."
+          },
+          {
+            "speaker": "james",
+            "ar": "بَعْدَ ذَلِكَ، هَلْ نَتَمَشَّى فِي الْمُتَنَزَّهِ؟",
+            "en": "After that, shall we take a walk in the park?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هُنَاكَ مَقْهًى جَمِيلٌ أَيْضًا.",
+            "en": "Yes, there's a nice café too."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أُحِبُّ رَسْمَ الصُّوَرِ وَقِرَاءَةَ الْكُتُبِ.",
+            "en": "I like drawing pictures and reading books."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يُصَفِّقُ الْجُمْهُورُ بَعْدَ الْعَرْضِ.",
+            "en": "The audience applauds after the show."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَعْزِفُ أَخِي عَلَى الْغِيتَارِ وَتَعْزِفُ أُخْتِي عَلَى الْبِيَانُو.",
+            "en": "My brother plays the guitar and my sister plays the piano."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَسْمَعُ أُغْنِيَةً عَرَبِيَّةً وَأُغَنِّي مَعَهَا.",
+            "en": "I listen to an Arabic song and sing along."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَرْقُصُ الرَّاقِصُ عَلَى الْمَسْرَحِ.",
+            "en": "The dancer dances on the stage."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَشْتَرِكُ فِي حَدَثٍ ثَقَافِيٍّ فِي الْمَدِينَةِ.",
+            "en": "I participate in a cultural event in the city."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "remaining-a1-music",
+        "ar": "مُوسِيقَى",
+        "en": "music",
+        "tr": "mūsīqā",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-musical",
+        "ar": "مُوسِيقِيّ",
+        "en": "musical",
+        "tr": "mūsīqī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-film",
+        "ar": "فِيلْم",
+        "en": "film; movie",
+        "tr": "fīlm",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-8",
+        "ar": "حَفْل",
+        "en": "party",
+        "tr": "ḥafl",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-12",
+        "ar": "أَرْسُمُ",
+        "en": "I draw",
+        "tr": "arsumu",
+        "source": "Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-15",
+        "ar": "مُتَنَزَّه",
+        "en": "park",
+        "tr": "mutanazzah",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "c3-25",
+        "ar": "صُورَة",
+        "en": "picture",
+        "tr": "ṣūra",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-play",
+        "ar": "مَسْرَحِيَّة",
+        "en": "play (theatre)",
+        "tr": "masraḥiyya",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-show",
+        "ar": "عَرْض",
+        "en": "show (noun)",
+        "tr": "ʿarḍ",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-concert",
+        "ar": "حَفْل مُوسِيقِيّ",
+        "en": "concert",
+        "tr": "ḥafl mūsīqī",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-gallery",
+        "ar": "مَعْرِض فَنِّيّ",
+        "en": "gallery",
+        "tr": "maʿriḍ fannī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-35",
+        "ar": "أَشْتَرِكُ فِي",
+        "en": "I participate in, share in",
+        "tr": "ashtariku fī",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-painting",
+        "ar": "لَوْحَة فَنِّيَّة",
+        "en": "painting",
+        "tr": "lawḥa fanniyya",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-34",
+        "ar": "الْفَنّ",
+        "en": "art",
+        "tr": "al-fann",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-artist",
+        "ar": "فَنَّان",
+        "en": "artist",
+        "tr": "fannān",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-dancer",
+        "ar": "رَاقِص",
+        "en": "dancer",
+        "tr": "rāqiṣ",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-16",
+        "ar": "حَدَث",
+        "en": "event",
+        "tr": "ḥadath",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-guitar",
+        "ar": "غِيتَار",
+        "en": "guitar",
+        "tr": "ghītār",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-dance-verb",
+        "ar": "أَرْقُصُ",
+        "en": "I dance",
+        "tr": "arquṣu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-sing",
+        "ar": "أُغَنِّي",
+        "en": "I sing",
+        "tr": "ughannī",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-instrument",
+        "ar": "آلَة",
+        "en": "instrument (tool or musical instrument)",
+        "tr": "āla",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-piano",
+        "ar": "بِيَانُو",
+        "en": "piano",
+        "tr": "biyānū",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-9",
+        "ar": "جُمْهُور",
+        "en": "public; audience",
+        "tr": "jumhūr",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-singer",
+        "ar": "مُغَنٍّ",
+        "en": "singer",
+        "tr": "mughannin",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-song",
+        "ar": "أُغْنِيَة",
+        "en": "song",
+        "tr": "ughniya",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-9",
+        "ar": "مَسْرَح",
+        "en": "theater",
+        "tr": "masraḥ",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-206",
+        "ar": "مَتْحَف",
+        "en": "museum",
+        "tr": "matḥaf",
+        "source": "Madina Book 2 · p. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-152",
+        "ar": "مَكْتَبَة",
+        "en": "library",
+        "tr": "maktaba",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-screen",
+        "ar": "شَاشَة",
+        "en": "screen",
+        "tr": "shāsha",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-331",
+        "ar": "تَذْكِرَة",
+        "en": "ticket",
+        "tr": "tadhkira",
+        "source": "Madina Book 2 · p. 16",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-actor",
+        "ar": "مُمَثِّل",
+        "en": "actor",
+        "tr": "mumaththil",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-actress",
+        "ar": "مُمَثِّلَة",
+        "en": "actress",
+        "tr": "mumaththila",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-cinema",
+        "ar": "دَار سِينَمَا",
+        "en": "cinema",
+        "tr": "dār sīnamā",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-dance-noun",
+        "ar": "رَقْص",
+        "en": "dance",
+        "tr": "raqṣ",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-singing",
+        "ar": "غِنَاء",
+        "en": "singing",
+        "tr": "ghināʾ",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-282",
+        "ar": "مَقْعَد",
+        "en": "seat",
+        "tr": "maqʿad",
+        "source": "Madina Book 2 · p. 14",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-34",
+        "ar": "مَدِينَة",
+        "en": "city",
+        "tr": "madīna",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-26",
+        "ar": "أُحِبُّ",
+        "en": "I love",
+        "tr": "uḥibbu",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-411",
+        "ar": "أَسْمَحُ",
+        "en": "I permit",
+        "tr": "asmaḥu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-2",
+        "ar": "بَعْدَ ذٰلِكَ",
+        "en": "after that",
+        "tr": "baʿda dhālika",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-18",
+        "ar": "مَشْهُور",
+        "en": "Famous",
+        "tr": "mashhūr",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c7-11",
+        "ar": "عامّ",
+        "en": "general; public",
+        "tr": "ʿāmm",
+        "source": "Al-Kitaab Part 1 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c9-11",
+        "ar": "أَبْدَأُ",
+        "en": "I begin",
+        "tr": "abdaʾu",
+        "source": "Al-Kitaab Part 1 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-7",
+        "ar": "أَفْعَلُ",
+        "en": "I do",
+        "tr": "afʿalu",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-8",
+        "ar": "أَسْتَمْتِعُ",
+        "en": "I enjoy",
+        "tr": "astamtiʿu",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-4",
+        "ar": "مَجَلَّة",
+        "en": "magazine; journal",
+        "tr": "majalla",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "c4-20",
+        "ar": "أَقْرَأُ",
+        "en": "I read",
+        "tr": "aqraʾu",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-19",
+        "ar": "التَّصْوير",
+        "en": "photography",
+        "tr": "al-taṣwīr",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-31",
+        "ar": "مَقْهَى",
+        "en": "café",
+        "tr": "maqhā",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c9-1",
+        "ar": "آخَر",
+        "en": "other; another",
+        "tr": "ākhar",
+        "source": "Al-Kitaab Part 1 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-18",
+        "ar": "لاحِقًا",
+        "en": "later",
+        "tr": "lāḥiqan",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-10",
+        "ar": "ساعَة",
+        "en": "hour",
+        "tr": "sāʿa",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-last1-taking-time",
+        "ar": "أَدُومُ",
+        "en": "I last",
+        "tr": "adūmu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-17",
+        "ar": "جَمِيل",
+        "en": "beautiful",
+        "tr": "jamīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-275",
+        "ar": "صَفّ",
+        "en": "row",
+        "tr": "ṣaff",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-15",
+        "ar": "الْمُضْحِك",
+        "en": "funny",
+        "tr": "al-muḍḥik",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-8",
+        "ar": "أَسْمَعُ",
+        "en": "I hear",
+        "tr": "asmaʿu",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-18",
+        "ar": "السِّباحة",
+        "en": "swimming",
+        "tr": "al-sibāḥa",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-city-activities-1",
+        "ar": "تَرْجَمَة عَلَى الشَّاشَة",
+        "tr": "tarjama ʿalā ash-shāsha",
+        "en": "subtitles",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-2",
+        "ar": "مُوسِيقَى حَيَّة",
+        "tr": "mūsīqā ḥayya",
+        "en": "live music",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-3",
+        "ar": "آلَة مُوسِيقِيَّة",
+        "tr": "āla mūsīqiyya",
+        "en": "musical instrument",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-4",
+        "ar": "أَعْزِفُ عَلَى",
+        "tr": "aʿzifu ʿalā",
+        "en": "I play an instrument",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-5",
+        "ar": "أُصَفِّقُ",
+        "tr": "uṣaffiqu",
+        "en": "I applaud",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-6",
+        "ar": "فَلَاش",
+        "tr": "falāsh",
+        "en": "camera flash",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-7",
+        "ar": "مَكْتَبَة عَامَّة",
+        "tr": "maktaba ʿāmma",
+        "en": "public library",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-8",
+        "ar": "تَذَاكِر",
+        "tr": "tadhākir",
+        "en": "tickets",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-9",
+        "ar": "عَرْض مَسْرَحِيّ",
+        "tr": "ʿarḍ masraḥiyy",
+        "en": "theatrical performance",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-10",
+        "ar": "مُمَثِّلُون",
+        "tr": "mumaththilūn",
+        "en": "actors",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-11",
+        "ar": "حَدَث ثَقَافِيّ",
+        "tr": "ḥadath thaqāfiyy",
+        "en": "cultural event",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-city-activities-12",
+        "ar": "مَجَلَّات",
+        "tr": "majallāt",
+        "en": "magazines",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "nature-activities",
+    "title": "Nature Activities",
+    "arabic": "الْأَنْشِطَةُ فِي الطَّبِيعَةِ",
+    "other": "Friend / guide",
+    "role": "Friend / guide",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Hiking in the mountains",
+        "arabic": "التَّنَزُّهُ فِي الْجِبَالِ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَتَنَزَّهَ سَيْرًا عَلَى الْأَقْدَامِ.",
+            "en": "I want to go hiking."
+          },
+          {
+            "speaker": "other",
+            "ar": "هُنَاكَ طَرِيقٌ جَمِيلٌ فِي الْجَبَلِ.",
+            "en": "There is a beautiful trail in the mountain."
+          },
+          {
+            "speaker": "james",
+            "ar": "كَمْ يَبْلُغُ طُولُ الطَّرِيقِ؟",
+            "en": "How long is the trail?"
+          },
+          {
+            "speaker": "other",
+            "ar": "خَمْسَةُ كِيلُومِتْرَاتٍ ذَهَابًا وَإِيَابًا.",
+            "en": "Five kilometers there and back."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَجِبُ أَنْ نَتَسَلَّقَ صُخُورًا؟",
+            "en": "Do we have to climb rocks?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا، يُمْكِنُنَا الْمَشْيُ عَلَى الْمَسَارِ الْمُخَصَّصِ.",
+            "en": "No, we can walk along the designated trail."
+          }
+        ]
+      },
+      {
+        "title": "At the beach",
+        "arabic": "عَلَى الشَّاطِئِ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ نَذْهَبُ إِلَى الشَّاطِئِ الْيَوْمَ؟",
+            "en": "Shall we go to the beach today?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، أُحِبُّ السِّبَاحَةَ فِي الْبَحْرِ.",
+            "en": "Yes, I love swimming in the sea."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُسْمَحُ بِالسِّبَاحَةِ هُنَا؟",
+            "en": "Is swimming allowed here?"
+          },
+          {
+            "speaker": "other",
+            "ar": "اِنْظُرْ إِلَى اللَّافِتَةِ وَاسْأَلِ الْمُنْقِذَ.",
+            "en": "Look at the sign and ask the lifeguard."
+          },
+          {
+            "speaker": "james",
+            "ar": "سَأَجْلِسُ عَلَى الرِّمَالِ قَلِيلًا.",
+            "en": "I'll sit on the sand for a bit."
+          },
+          {
+            "speaker": "other",
+            "ar": "لِنَجْلِسْ فِي الظِّلِّ.",
+            "en": "Let's sit in the shade."
+          }
+        ]
+      },
+      {
+        "title": "Camping and picnics",
+        "arabic": "التَّخْيِيمُ وَالنُّزْهَاتُ الْخَلَوِيَّةُ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أُخَيِّمَ بِجَانِبِ الْبُحَيْرَةِ.",
+            "en": "I want to camp beside the lake."
+          },
+          {
+            "speaker": "other",
+            "ar": "هُنَاكَ مُخَيَّمٌ قَرِيبٌ مِنَ الْغَابَةِ.",
+            "en": "There is a campsite near the forest."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَجِبُ أَنْ نُحْضِرَ خَيْمَةً مَعَنَا؟",
+            "en": "Do we need to bring a tent with us?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَمَاءً وَطَعَامًا.",
+            "en": "Yes, and water and food."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ نَذْهَبُ فِي نُزْهَةٍ خَلَوِيَّةٍ قُرْبَ النَّهْرِ؟",
+            "en": "Shall we have a picnic near the river?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلْنَتْرُكِ الْمَكَانَ نَظِيفًا.",
+            "en": "Yes, and let's leave the place clean."
+          }
+        ]
+      },
+      {
+        "title": "Plants and countryside",
+        "arabic": "النَّبَاتَاتُ وَالرِّيفُ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا هَذِهِ النَّبَاتَاتُ فِي الْحَقْلِ؟",
+            "en": "What are these plants in the field?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَذَا قَمْحٌ، وَهُنَاكَ أَشْجَارُ زَيْتُونٍ.",
+            "en": "This is wheat, and there are olive trees over there."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تُوجَدُ مَزْرَعَةٌ قَرِيبَةٌ؟",
+            "en": "Is there a farm nearby?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، يُمْكِنُنَا التَّحَدُّثُ مَعَ الْفَلَّاحِ.",
+            "en": "Yes, we can talk with the farmer."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَتَى يَقْطِفُ الْفَلَّاحُونَ الزَّيْتُونَ؟",
+            "en": "When do the farmers pick olives?"
+          },
+          {
+            "speaker": "other",
+            "ar": "عَادَةً فِي الْخَرِيفِ.",
+            "en": "Usually in autumn."
+          }
+        ]
+      },
+      {
+        "title": "Landscapes and views",
+        "arabic": "الْمَنَاظِرُ الطَّبِيعِيَّةُ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَيُّ جَبَلٍ هَذَا؟",
+            "en": "Which mountain is this?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هُوَ مِنْ أَعْلَى الْجِبَالِ فِي الْمِنْطَقَةِ.",
+            "en": "It is one of the highest mountains in the region."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَرَى الْوَادِيَ بَيْنَ الْجَبَلَيْنِ؟",
+            "en": "Do you see the valley between the two mountains?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَأَرَى نَهْرًا يَمُرُّ بِهِ.",
+            "en": "Yes, and I see a river running through it."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَلْتَقِطَ صُورَةً لِهَذَا الْمَنْظَرِ.",
+            "en": "I want to take a photo of this view."
+          },
+          {
+            "speaker": "other",
+            "ar": "اِصْعَدْ إِلَى التَّلِّ، فَالْمَنْظَرُ أَجْمَلُ مِنْ هُنَاكَ.",
+            "en": "Go up to the hill; the view is more beautiful from there."
+          }
+        ]
+      },
+      {
+        "title": "Observing nature",
+        "arabic": "مُلَاحَظَةُ الطَّبِيعَةِ",
+        "role": "Friend / guide",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا هَذَا الطَّائِرُ فَوْقَ الشَّجَرَةِ؟",
+            "en": "What is that bird above the tree?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا أَعْرِفُ اسْمَهُ، وَلَكِنَّ صَوْتَهُ جَمِيلٌ.",
+            "en": "I don't know its name, but its sound is beautiful."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تُوجَدُ حَيَوَانَاتٌ أُخْرَى فِي الْغَابَةِ؟",
+            "en": "Are there other animals in the forest?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، وَلَكِنْ لَا تَقْتَرِبْ مِنْهَا.",
+            "en": "Yes, but do not approach them."
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَرَى الْأَزْهَارَ عِنْدَ النَّهْرِ.",
+            "en": "I want to see the flowers by the river."
+          },
+          {
+            "speaker": "other",
+            "ar": "لِنَمْشِ بِهُدُوءٍ وَنُحَافِظْ عَلَى الطَّبِيعَةِ.",
+            "en": "Let's walk quietly and take care of nature."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَسْتَمْتِعُ بِالْمَشْيِ فِي الْغَابَةِ.",
+            "en": "I enjoy walking in the forest."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَزْرَعُ الْفَلَّاحُ الْقَمْحَ فِي الْحَقْلِ.",
+            "en": "The farmer grows wheat in the field."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تَنْبُتُ الْأَزْهَارُ بَيْنَ الصُّخُورِ.",
+            "en": "Flowers grow between the rocks."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَصْطَادُ صَدِيقِي السَّمَكَ فِي الْبُحَيْرَةِ.",
+            "en": "My friend fishes in the lake."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "فِي الصَّحْرَاءِ رِمَالٌ كَثِيرَةٌ وَنَبَاتَاتٌ قَلِيلَةٌ.",
+            "en": "In the desert there is a lot of sand and few plants."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْعُشْبُ أَخْضَرُ بَعْدَ الْمَطَرِ.",
+            "en": "The grass is green after the rain."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "الْبَحْرُ الْأَبْيَضُ الْمُتَوَسِّطُ بَيْنَ أُورُوبَّا وَإِفْرِيقِيَا وَآسِيَا.",
+            "en": "The Mediterranean Sea lies between Europe, Africa and Asia."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "ak-c11-4",
+        "ar": "جَبَل",
+        "en": "mountain",
+        "tr": "jabal",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-94",
+        "ar": "غَابَة",
+        "en": "forest",
+        "tr": "ghāba",
+        "source": "Madina Book 2 · p. 5",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-219",
+        "ar": "نَهْر",
+        "en": "river",
+        "tr": "nahr",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-86",
+        "ar": "فَلَّاح",
+        "en": "farmer",
+        "tr": "fallāḥ",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-91",
+        "ar": "حَقْل",
+        "en": "field",
+        "tr": "ḥaql",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-lake",
+        "ar": "بُحَيْرَة",
+        "en": "lake",
+        "tr": "buḥayra",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-plant",
+        "ar": "نَبَات",
+        "en": "plant",
+        "tr": "nabāt",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-3",
+        "ar": "بَحْر",
+        "en": "sea",
+        "tr": "baḥr",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-18",
+        "ar": "السِّباحة",
+        "en": "swimming",
+        "tr": "al-sibāḥa",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-11",
+        "ar": "الرِّمَال",
+        "en": "the sand",
+        "tr": "ar-rimāl",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-hike",
+        "ar": "أَتَنَزَّهُ سَيْرًا عَلَى الْأَقْدَامِ",
+        "en": "I hike",
+        "tr": "atanazzahu sayran ʿalā l-aqdāmi",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c12-16",
+        "ar": "نُزْهَة خَلَوِيَّة",
+        "en": "picnic",
+        "tr": "nuzha khalawiyya",
+        "source": "Mango MSA · Ch. 12",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-31",
+        "ar": "البَحْر الأَبْيَض المُتَوَسِّط",
+        "en": "The Mediterranean Sea",
+        "tr": "al-baḥr al-abyaḍ al-mutawassiṭ",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-animal",
+        "ar": "حَيَوَان",
+        "en": "animal",
+        "tr": "ḥayawān",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-21",
+        "ar": "طَائِر",
+        "en": "bird",
+        "tr": "ṭāʾir",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-camp-noun",
+        "ar": "مُخَيَّم",
+        "en": "camp",
+        "tr": "mukhayyam",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-14",
+        "ar": "صَحْرَاء",
+        "en": "Desert",
+        "tr": "ṣaḥrāʾ",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-farm",
+        "ar": "مَزْرَعَة",
+        "en": "farm",
+        "tr": "mazraʿa",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-grass",
+        "ar": "عُشْب",
+        "en": "grass",
+        "tr": "ʿushb",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-hill",
+        "ar": "تَلّ",
+        "en": "hill",
+        "tr": "tall",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-camp-verb",
+        "ar": "أُخَيِّمُ",
+        "en": "I camp",
+        "tr": "ukhayyimu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-climb",
+        "ar": "أَتَسَلَّقُ",
+        "en": "I climb",
+        "tr": "atasallaqu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-pick",
+        "ar": "أَقْطِفُ",
+        "en": "I pick (pluck fruit, flowers, etc.)",
+        "tr": "aqṭifu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-plant",
+        "ar": "أَزْرَعُ",
+        "en": "I plant",
+        "tr": "azraʿu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c2-37",
+        "ar": "طَبِيعَة",
+        "en": "Nature",
+        "tr": "ṭabīʿa",
+        "source": "Al-Kitaab Part 2 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-1",
+        "ar": "الشّاطِئ",
+        "en": "the beach",
+        "tr": "ash-shāṭiʾ",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-276",
+        "ar": "شَجَرَة",
+        "en": "tree",
+        "tr": "shajara",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-valley",
+        "ar": "وَادٍ",
+        "en": "valley",
+        "tr": "wādin",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-13",
+        "ar": "أَمْشِي",
+        "en": "I walk",
+        "tr": "amshī",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-18",
+        "ar": "طَرِيق",
+        "en": "Path, road, way",
+        "tr": "ṭarīq",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "c4-4",
+        "ar": "سَمَك",
+        "en": "fish",
+        "tr": "samak",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-452",
+        "ar": "أَسِيرُ",
+        "en": "I walk; I travel",
+        "tr": "asīru",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-rock-stone",
+        "ar": "صَخْرَة",
+        "en": "rock (stone)",
+        "tr": "ṣakhra",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-251",
+        "ar": "حَجَر",
+        "en": "stone",
+        "tr": "ḥajar",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-90",
+        "ar": "زَهْرَة",
+        "en": "flower",
+        "tr": "zahra",
+        "source": "Madina Book 2 · p. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-farm",
+        "ar": "أَزْرَعُ الأَرْضَ",
+        "en": "I farm",
+        "tr": "azraʿu l-arḍa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-farming",
+        "ar": "زِرَاعَة",
+        "en": "farming",
+        "tr": "zirāʿa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-camping",
+        "ar": "تَخْيِيم",
+        "en": "camping",
+        "tr": "takhyīm",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-fish",
+        "ar": "أَصْطَادُ السَّمَكَ",
+        "en": "I fish",
+        "tr": "aṣṭādu s-samaka",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-fishing",
+        "ar": "صَيْد السَّمَك",
+        "en": "fishing",
+        "tr": "ṣayd as-samak",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-16",
+        "ar": "أَسْبَحُ",
+        "en": "I swim",
+        "tr": "asbaḥu",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c18-28",
+        "ar": "قَمْح",
+        "en": "wheat",
+        "tr": "qamḥ",
+        "source": "Mango MSA · Ch. 18",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-photograph",
+        "ar": "أَلْتَقِطُ صُورَةً",
+        "en": "I photograph",
+        "tr": "altaqiṭu ṣūratan",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-39",
+        "ar": "هُدُوء",
+        "en": "calm, quiet",
+        "tr": "hudūʾ",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-40",
+        "ar": "بِهُدُوءٍ",
+        "en": "calmly, quietly",
+        "tr": "bihudūʾin",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-74",
+        "ar": "أُورُوبَّا",
+        "en": "Europe",
+        "tr": "ūrubbā",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-13",
+        "ar": "آسِيَا",
+        "en": "Asia",
+        "tr": "āsiyā",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c17-8",
+        "ar": "مَاء",
+        "en": "water",
+        "tr": "māʾ",
+        "source": "Mango MSA · Ch. 17",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-44",
+        "ar": "نَظِيف",
+        "en": "clean",
+        "tr": "naẓīf",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-104",
+        "ar": "أَخْضَر",
+        "en": "green",
+        "tr": "akhḍar",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-17",
+        "ar": "جَمِيل",
+        "en": "beautiful",
+        "tr": "jamīl",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-6",
+        "ar": "بَيْنَ",
+        "en": "between; among",
+        "tr": "bayna",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-3",
+        "ar": "يَجِبُ",
+        "en": "should / must",
+        "tr": "yajibu",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-173",
+        "ar": "طُول",
+        "en": "length",
+        "tr": "ṭūl",
+        "source": "Madina Book 2 · p. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-top",
+        "ar": "أَعْلَى / قِمَّة",
+        "en": "top",
+        "tr": "aʿlā / qimma",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c9-12",
+        "ar": "أَجْلِسُ",
+        "en": "I sit",
+        "tr": "ajlisu",
+        "source": "Al-Kitaab Part 1 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-ask",
+        "ar": "أَسْأَلُ",
+        "en": "I ask",
+        "tr": "asʾalu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-411",
+        "ar": "أَسْمَحُ",
+        "en": "I permit",
+        "tr": "asmaḥu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-28",
+        "ar": "مَتى؟",
+        "en": "when?",
+        "tr": "matā?",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-15",
+        "ar": "الخَريف",
+        "en": "autumn",
+        "tr": "al-kharīf",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-7",
+        "ar": "مَطَر",
+        "en": "rain",
+        "tr": "maṭar",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "c1-11",
+        "ar": "مِنْطَقَة",
+        "en": "area, region",
+        "tr": "minṭaqa",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-track",
+        "ar": "مَسَار",
+        "en": "track",
+        "tr": "masār",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-407",
+        "ar": "أَمُرُّ",
+        "en": "I pass",
+        "tr": "amurru",
+        "source": "Madina Book 2 · p. 20",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-nature-activities-1",
+        "ar": "خَيْمَة",
+        "tr": "khayma",
+        "en": "tent",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-2",
+        "ar": "مُنْقِذ",
+        "tr": "munqidh",
+        "en": "lifeguard; rescuer",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-3",
+        "ar": "ظِلّ",
+        "tr": "ẓill",
+        "en": "shade",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-4",
+        "ar": "مَسَار مُخَصَّص",
+        "tr": "masār mukhaṣṣaṣ",
+        "en": "designated trail",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-5",
+        "ar": "مَنْظَر طَبِيعِيّ",
+        "tr": "manẓar ṭabīʿiyy",
+        "en": "landscape; natural view",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-6",
+        "ar": "أُحَافِظُ عَلَى",
+        "tr": "uḥāfiẓu ʿalā",
+        "en": "I preserve; I take care of",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-7",
+        "ar": "خَشَب الزَّيْتُون",
+        "tr": "khashab az-zaytūn",
+        "en": "olive wood",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-8",
+        "ar": "مُخَيَّم قُرْبَ الْبُحَيْرَة",
+        "tr": "mukhayyam qurba al-buḥayra",
+        "en": "campsite near the lake",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-9",
+        "ar": "خَمْسَة كِيلُومِتْرَات",
+        "tr": "khamsat kīlūmitrāt",
+        "en": "five kilometers",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-10",
+        "ar": "ذَهَابًا وَإِيَابًا",
+        "tr": "dhahāban wa-iyāban",
+        "en": "there and back",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-11",
+        "ar": "تَنْبُتُ",
+        "tr": "tanbutu",
+        "en": "it grows; sprouts",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-12",
+        "ar": "أَقْتَرِبُ مِنْ",
+        "tr": "aqtaribu min",
+        "en": "I approach",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-nature-activities-13",
+        "ar": "شَجَرَة زَيْتُون",
+        "tr": "shajarat zaytūn",
+        "en": "olive tree",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "barber",
+    "title": "Barber",
+    "arabic": "عِنْدَ الْحَلَّاقِ",
+    "other": "Barber",
+    "role": "Barber",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Making an appointment",
+        "arabic": "حَجْزُ مَوْعِدٍ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَرْحَبًا، هَلْ عِنْدَكَ مَوْعِدٌ شَاغِرٌ الْيَوْمَ؟",
+            "en": "Hello, do you have an available appointment today?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، فِي السَّاعَةِ الثَّالِثَةِ.",
+            "en": "Yes, at three o'clock."
+          },
+          {
+            "speaker": "james",
+            "ar": "كَمْ تَسْتَغْرِقُ الْحِلَاقَةُ؟",
+            "en": "How long does the haircut take?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَحْوَ نِصْفِ سَاعَةٍ.",
+            "en": "About half an hour."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَشْمَلُ الْمَوْعِدُ حِلَاقَةَ اللِّحْيَةِ؟",
+            "en": "Does the appointment include a beard shave?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، إِذَا أَرَدْتَ ذَلِكَ.",
+            "en": "Yes, if you want that."
+          }
+        ]
+      },
+      {
+        "title": "Explaining the haircut",
+        "arabic": "وَصْفُ قَصَّةِ الشَّعْرِ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أَقُصَّ شَعْرِي.",
+            "en": "I want to get my hair cut."
+          },
+          {
+            "speaker": "other",
+            "ar": "كَيْفَ تُرِيدُ قَصَّةَ شَعْرِكَ؟",
+            "en": "How would you like your haircut?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُهُ قَصِيرًا مِنَ الْجَانِبَيْنِ.",
+            "en": "I want it short on the sides."
+          },
+          {
+            "speaker": "other",
+            "ar": "وَمِنَ الْأَعْلَى؟",
+            "en": "And on top?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُفَضِّلُ أَنْ يَبْقَى أَطْوَلَ قَلِيلًا.",
+            "en": "I prefer it to remain a little longer."
+          },
+          {
+            "speaker": "other",
+            "ar": "حَسَنًا، سَأَقُصُّهُ بِالْمِقَصِّ مِنَ الْأَعْلَى.",
+            "en": "Okay, I'll cut it with scissors on top."
+          }
+        ]
+      },
+      {
+        "title": "Length and style",
+        "arabic": "الطُّولُ وَالتَّسْرِيحَةُ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "لَا تَقُصَّ الْكَثِيرَ مِنَ الشَّعْرِ، مِنْ فَضْلِكَ.",
+            "en": "Please don't cut off too much hair."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ أَقُصُّ سَنْتِيمِتْرًا وَاحِدًا؟",
+            "en": "Shall I cut off one centimeter?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، هَذَا كَافٍ.",
+            "en": "Yes, that's enough."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ عِنْدَكَ صُورَةٌ لِلتَّسْرِيحَةِ الَّتِي تُرِيدُهَا؟",
+            "en": "Do you have a photo of the hairstyle you want?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، هَذِهِ الصُّورَةُ عَلَى هَاتِفِي.",
+            "en": "Yes, this picture is on my phone."
+          },
+          {
+            "speaker": "other",
+            "ar": "فَهِمْتُ. سَأَتَّبِعُ هَذَا الشَّكْلَ.",
+            "en": "I understand. I'll follow this style."
+          }
+        ]
+      },
+      {
+        "title": "Trimming the beard",
+        "arabic": "تَهْذِيبُ اللِّحْيَةِ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُكَ تَهْذِيبُ لِحْيَتِي أَيْضًا؟",
+            "en": "Could you trim my beard too?"
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُرِيدُ أَنْ أَحْلِقَهَا كُلَّهَا؟",
+            "en": "Do you want me to shave it all off?"
+          },
+          {
+            "speaker": "james",
+            "ar": "لَا، أُرِيدُ أَنْ أَحْتَفِظَ بِاللِّحْيَةِ.",
+            "en": "No, I want to keep my beard."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ أُقَصِّرُ الشَّارِبَ أَيْضًا؟",
+            "en": "Shall I shorten the mustache too?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، وَنَظِّفِ الشَّعْرَ حَوْلَ الرَّقَبَةِ.",
+            "en": "Yes, and clean up the hair around the neck."
+          },
+          {
+            "speaker": "other",
+            "ar": "سَأَسْتَخْدِمُ الْمُوسَى بِحَذَرٍ.",
+            "en": "I'll use the razor carefully."
+          }
+        ]
+      },
+      {
+        "title": "Washing and styling",
+        "arabic": "غَسْلُ الشَّعْرِ وَتَسْرِيحُهُ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُكَ أَنْ تَغْسِلَ شَعْرِي؟",
+            "en": "Can you wash my hair?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، تَفَضَّلْ بِالْجُلُوسِ هُنَا.",
+            "en": "Yes, please sit here."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُكَ تَجْفِيفُهُ بَعْدَ الْغَسْلِ؟",
+            "en": "Can you dry it after washing?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بِالطَّبْعِ. هَلْ تُرِيدُ اسْتِخْدَامَ الْفُرْشَاةِ أَمِ الْمُشْطِ؟",
+            "en": "Of course. Would you like me to use the brush or the comb?"
+          },
+          {
+            "speaker": "james",
+            "ar": "الْمُشْطَ، مِنْ فَضْلِكَ، وَلَا أُرِيدُ أَيَّ زَيْتٍ.",
+            "en": "The comb, please, and I don't want any oil."
+          },
+          {
+            "speaker": "other",
+            "ar": "حَسَنًا، سَأُسَرِّحُ شَعْرَكَ.",
+            "en": "Okay, I'll style your hair."
+          }
+        ]
+      },
+      {
+        "title": "Checking the result and paying",
+        "arabic": "فَحْصُ النَّتِيجَةِ وَالدَّفْعُ",
+        "role": "Barber",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي أَنْ أَرَى شَعْرِي مِنَ الْخَلْفِ؟",
+            "en": "Can I see my hair from the back?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، تَفَضَّلْ هَذِهِ الْمِرْآةَ.",
+            "en": "Yes, here is this mirror."
+          },
+          {
+            "speaker": "james",
+            "ar": "مُمْتَازٌ! هَلْ يُمْكِنُكَ تَقْصِيرُ هَذَا الْجَانِبِ قَلِيلًا؟",
+            "en": "Excellent! Could you shorten this side a little?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بِالطَّبْعِ. هَلْ هَكَذَا أَفْضَلُ؟",
+            "en": "Of course. Is that better?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، شُكْرًا. كَمْ أَدْفَعُ؟",
+            "en": "Yes, thanks. How much do I pay?"
+          },
+          {
+            "speaker": "other",
+            "ar": "عِشْرُونَ دِينَارًا لِلْحِلَاقَةِ وَاللِّحْيَةِ.",
+            "en": "Twenty dinars for the haircut and beard."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَذْهَبُ إِلَى الْحَلَّاقِ مَرَّةً فِي الشَّهْرِ.",
+            "en": "I go to the barber once a month."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْلِقُ لِحْيَتِي فِي الصَّبَاحِ.",
+            "en": "I shave my beard in the morning."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَغْسِلُ شَعْرِي ثُمَّ أُجَفِّفُهُ.",
+            "en": "I wash my hair, then I dry it."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَنْظُرُ إِلَى وَجْهِي فِي الْمِرْآةِ.",
+            "en": "I look at my face in the mirror."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "شَعْرُ أَخِي أَطْوَلُ مِنْ شَعْرِي.",
+            "en": "My brother's hair is longer than mine."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَقُصُّ الْحَلَّاقُ الشَّعْرَ حَوْلَ الْأُذُنِ.",
+            "en": "The barber cuts the hair around the ear."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "madina-book2-24",
+        "ar": "لِحْيَة",
+        "en": "beard",
+        "tr": "liḥya",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-454",
+        "ar": "أَغْسِلُ",
+        "en": "I wash",
+        "tr": "aghsilu",
+        "source": "Madina Book 2 · p. 22",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-22",
+        "ar": "حَلَّاق",
+        "en": "barber",
+        "tr": "ḥallāq",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-54",
+        "ar": "مُشْط",
+        "en": "comb",
+        "tr": "mushṭ",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-196",
+        "ar": "مِرْآة",
+        "en": "mirror",
+        "tr": "mirʾāh",
+        "source": "Madina Book 2 · p. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-21",
+        "ar": "شَعْر",
+        "en": "Hair",
+        "tr": "shaʿr",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-brush-noun",
+        "ar": "فُرْشَاة",
+        "en": "brush",
+        "tr": "furshāh",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-429",
+        "ar": "أَحْلِقُ",
+        "en": "I shave",
+        "tr": "aḥliqu",
+        "source": "Madina Book 2 · p. 21",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-264",
+        "ar": "مُوسَى",
+        "en": "razor",
+        "tr": "mūsā",
+        "source": "Madina Book 2 · p. 13",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-17",
+        "ar": "قَصِير",
+        "en": "short (height)",
+        "tr": "qaṣīr",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-16",
+        "ar": "طَوِيل",
+        "en": "tall",
+        "tr": "ṭawīl",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-28",
+        "ar": "مَوْعِد",
+        "en": "appointment",
+        "tr": "mawʿid",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c1-8",
+        "ar": "جَانِب",
+        "en": "Side",
+        "tr": "jānib",
+        "source": "Al-Kitaab Part 2 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-11-direction",
+        "ar": "نَحْو",
+        "en": "direction / side / region",
+        "tr": "naḥw",
+        "source": "Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c16-25",
+        "ar": "أُذُن",
+        "en": "ear",
+        "tr": "udhun",
+        "source": "Mango MSA · Ch. 16",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c16-21",
+        "ar": "رَقَبَة",
+        "en": "neck",
+        "tr": "raqaba",
+        "source": "Mango MSA · Ch. 16",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-dry",
+        "ar": "جَافّ / أُجَفِّفُ",
+        "en": "dry / I dry (something)",
+        "tr": "jāff / ujaffifu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-173",
+        "ar": "طُول",
+        "en": "length",
+        "tr": "ṭūl",
+        "source": "Madina Book 2 · p. 9",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-362",
+        "ar": "أَقْطَعُ",
+        "en": "I cut",
+        "tr": "aqṭaʿu",
+        "source": "Madina Book 2 · p. 18",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-44",
+        "ar": "نَظِيف",
+        "en": "clean",
+        "tr": "naẓīf",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-19",
+        "ar": "أَفْضَل",
+        "en": "better",
+        "tr": "afḍal",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-39",
+        "ar": "بِالطَّبْع",
+        "en": "of course",
+        "tr": "bi-ṭ-ṭabʿ",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c3-25",
+        "ar": "صُورَة",
+        "en": "picture",
+        "tr": "ṣūra",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-24",
+        "ar": "اِتْبَعْ",
+        "en": "follow (command, to a man)",
+        "tr": "itbaʿ",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-7",
+        "ar": "أَتَّبِعُ",
+        "en": "I follow",
+        "tr": "attabiʿu",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-178",
+        "ar": "هٰكَذَا",
+        "en": "like this, so",
+        "tr": "hākadhā",
+        "source": "Madina Book 2 · p. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c10-29",
+        "ar": "حَوْلَ",
+        "en": "around",
+        "tr": "ḥawla",
+        "source": "Mango MSA · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c9-10",
+        "ar": "ساعَة",
+        "en": "hour",
+        "tr": "sāʿa",
+        "source": "Mango MSA · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-keep",
+        "ar": "أَحْتَفِظُ بِـ",
+        "en": "I keep",
+        "tr": "aḥtafiẓu bi-",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-check",
+        "ar": "أَتَحَقَّقُ مِنْ",
+        "en": "I check",
+        "tr": "ataḥaqqaqu min",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c8-13",
+        "ar": "أُريدُ أَنْ",
+        "en": "I want to",
+        "tr": "urīdu an",
+        "source": "Al-Kitaab Part 1 · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-22",
+        "ar": "قَليلًا",
+        "en": "a little",
+        "tr": "qalīlan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-19",
+        "ar": "واحِد",
+        "en": "one (١)",
+        "tr": "wāḥid",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-ok",
+        "ar": "حَسَنًا / لَا بَأْسَ",
+        "en": "OK",
+        "tr": "ḥasanan / lā baʾsa",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-all-right",
+        "ar": "حَسَنًا",
+        "en": "all right",
+        "tr": "ḥasanan",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-enough",
+        "ar": "كَافٍ",
+        "en": "enough",
+        "tr": "kāfin",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-3",
+        "ar": "شُكْرًا",
+        "en": "thanks",
+        "tr": "shukran",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-2",
+        "ar": "إِذا",
+        "en": "if; when",
+        "tr": "idhā",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-482",
+        "ar": "الَّتِي",
+        "en": "who; which (feminine singular)",
+        "tr": "allatī",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c9-3",
+        "ar": "ثُمَّ",
+        "en": "then",
+        "tr": "thumma",
+        "source": "Al-Kitaab Part 1 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-1",
+        "ar": "مَرْحَبًا",
+        "en": "hello",
+        "tr": "marḥaban",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-293",
+        "ar": "مَهْلًا",
+        "en": "slowly please, don't hurry",
+        "tr": "mahlan",
+        "source": "Madina Book 2 · p. 15",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-28",
+        "ar": "نَتِيجَة",
+        "en": "result",
+        "tr": "natīja",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-36",
+        "ar": "مَشْغُول",
+        "en": "busy",
+        "tr": "mashghūl",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-barber-1",
+        "ar": "حِلَاقَة",
+        "tr": "ḥilāqa",
+        "en": "haircut; shaving",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-2",
+        "ar": "قَصَّة شَعْر",
+        "tr": "qaṣṣat shaʿr",
+        "en": "haircut style",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-3",
+        "ar": "تَسْرِيحَة",
+        "tr": "tasrīḥa",
+        "en": "hairstyle",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-4",
+        "ar": "مِقَصّ",
+        "tr": "miqaṣṣ",
+        "en": "scissors",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-5",
+        "ar": "شَارِب",
+        "tr": "shārib",
+        "en": "mustache",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-6",
+        "ar": "تَهْذِيب اللِّحْيَة",
+        "tr": "tahdhīb al-liḥya",
+        "en": "beard trimming",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-7",
+        "ar": "أُسَرِّحُ شَعْرِي",
+        "tr": "usarriḥu shaʿrī",
+        "en": "I style my hair",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-8",
+        "ar": "أَقُصُّ",
+        "tr": "aquṣṣu",
+        "en": "I cut (hair)",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-9",
+        "ar": "أُقَصِّرُ",
+        "tr": "uqaṣṣiru",
+        "en": "I shorten",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-10",
+        "ar": "أُنَظِّفُ",
+        "tr": "unaẓẓifu",
+        "en": "I clean",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-11",
+        "ar": "حَوْلَ الرَّقَبَة",
+        "tr": "ḥawla ar-raqaba",
+        "en": "around the neck",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-12",
+        "ar": "مِنَ الْخَلْف",
+        "tr": "mina al-khalf",
+        "en": "from behind",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-13",
+        "ar": "مِنَ الْجَانِبَيْن",
+        "tr": "mina al-jānibayn",
+        "en": "from both sides",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-14",
+        "ar": "مِنَ الْأَعْلَى",
+        "tr": "mina al-aʿlā",
+        "en": "from the top",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-15",
+        "ar": "تَجْفِيف الشَّعْر",
+        "tr": "tajfīf ash-shaʿr",
+        "en": "hair drying",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-barber-16",
+        "ar": "مَوْعِد شَاغِر",
+        "tr": "mawʿid shāghir",
+        "en": "available appointment",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "sending-package-mail",
+    "title": "Sending a Package and Mail",
+    "arabic": "إِرْسَالُ الطُّرُودِ وَالْبَرِيدِ",
+    "other": "Postal clerk",
+    "role": "Postal clerk",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "At the post office",
+        "arabic": "فِي مَكْتَبِ الْبَرِيدِ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ أَنْ أُرْسِلَ رِسَالَةً إِلَى عَائِلَتِي.",
+            "en": "I want to send a letter to my family."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُرِيدُ إِرْسَالَهَا دَاخِلَ الْبَلَدِ أَمْ إِلَى الْخَارِجِ؟",
+            "en": "Do you want to send it within the country or abroad?"
+          },
+          {
+            "speaker": "james",
+            "ar": "إِلَى الْوِلَايَاتِ الْمُتَّحِدَةِ.",
+            "en": "To the United States."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ عِنْدَكَ ظَرْفٌ وَطَابَعٌ بَرِيدِيٌّ؟",
+            "en": "Do you have an envelope and a stamp?"
+          },
+          {
+            "speaker": "james",
+            "ar": "عِنْدِي ظَرْفٌ، وَلَكِنْ لَا يُوجَدُ عِنْدِي طَابَعٌ.",
+            "en": "I have an envelope, but I don't have a stamp."
+          },
+          {
+            "speaker": "other",
+            "ar": "يُمْكِنُكَ شِرَاءُ الطَّابَعِ مِنْ هُنَا.",
+            "en": "You can buy the stamp here."
+          }
+        ]
+      },
+      {
+        "title": "Addressing a parcel",
+        "arabic": "كِتَابَةُ عُنْوَانِ الطَّرْدِ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أُرِيدُ إِرْسَالَ هَذَا الطَّرْدِ.",
+            "en": "I want to send this parcel."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ كَتَبْتَ عُنْوَانَ الْمُرْسَلِ إِلَيْهِ؟",
+            "en": "Did you write the recipient's address?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، كَتَبْتُهُ عَلَى الصُّنْدُوقِ.",
+            "en": "Yes, I wrote it on the box."
+          },
+          {
+            "speaker": "other",
+            "ar": "اُكْتُبِ الرَّمْزَ الْبَرِيدِيَّ وَاسْمَ الْمَدِينَةِ أَيْضًا.",
+            "en": "Write the postal code and city name as well."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يَجِبُ أَنْ أَكْتُبَ عُنْوَانِي أَيْضًا؟",
+            "en": "Do I have to write my address too?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذَا هُوَ مَكَانُ عُنْوَانِ الْمُرْسِلِ.",
+            "en": "Yes, this is where the sender's address goes."
+          }
+        ]
+      },
+      {
+        "title": "Packing and weighing",
+        "arabic": "التَّغْلِيفُ وَالْوَزْنُ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ هَذَا الصُّنْدُوقُ مُنَاسِبٌ لِلْإِرْسَالِ؟",
+            "en": "Is this box suitable for shipping?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ. مَاذَا يُوجَدُ فِي دَاخِلِهِ؟",
+            "en": "Yes. What is inside it?"
+          },
+          {
+            "speaker": "james",
+            "ar": "هَدِيَّةٌ قَابِلَةٌ لِلْكَسْرِ.",
+            "en": "A fragile gift."
+          },
+          {
+            "speaker": "other",
+            "ar": "يَجِبُ تَغْلِيفُهَا جَيِّدًا. لِنَزِنِ الصُّنْدُوقَ.",
+            "en": "It must be wrapped well. Let's weigh the box."
+          },
+          {
+            "speaker": "james",
+            "ar": "كَمْ يَبْلُغُ وَزْنُهُ؟",
+            "en": "How much does it weigh?"
+          },
+          {
+            "speaker": "other",
+            "ar": "كِيلُوغْرَامَيْنِ تَقْرِيبًا.",
+            "en": "About two kilograms."
+          }
+        ]
+      },
+      {
+        "title": "Shipping services and cost",
+        "arabic": "خَدَمَاتُ الشَّحْنِ وَالتَّكْلِفَةُ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَا خِيَارَاتُ إِرْسَالِ هَذَا الطَّرْدِ؟",
+            "en": "What options are there for sending this parcel?"
+          },
+          {
+            "speaker": "other",
+            "ar": "عِنْدَنَا بَرِيدٌ عَادِيٌّ وَبَرِيدٌ سَرِيعٌ.",
+            "en": "We have ordinary mail and express mail."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَا الْفَرْقُ فِي السِّعْرِ؟",
+            "en": "What's the difference in price?"
+          },
+          {
+            "speaker": "other",
+            "ar": "الْبَرِيدُ السَّرِيعُ أَغْلَى مِنَ الْبَرِيدِ الْعَادِيِّ.",
+            "en": "Express mail is more expensive than ordinary mail."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي مَعْرِفَةُ وَقْتِ التَّسْلِيمِ الْمُتَوَقَّعِ؟",
+            "en": "Can I know the expected delivery time?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، سَأَتَحَقَّقُ مِنْهُ حَسَبَ الْوِجْهَةِ.",
+            "en": "Yes, I will check it based on the destination."
+          }
+        ]
+      },
+      {
+        "title": "International documentation",
+        "arabic": "وَثَائِقُ الْبَرِيدِ الدَّوْلِيِّ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ أَحْتَاجُ إِلَى مَلْءِ اسْتِمَارَةٍ؟",
+            "en": "Do I need to fill out a form?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، اُكْتُبْ مُحْتَوَيَاتِ الطَّرْدِ وَقِيمَتَهَا.",
+            "en": "Yes, write the contents of the parcel and their value."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ أَذْكُرُ أَنَّهُ هَدِيَّةٌ؟",
+            "en": "Should I mention that it is a gift?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، ثُمَّ وَقِّعْ فِي أَسْفَلِ الِاسْتِمَارَةِ.",
+            "en": "Yes, then sign at the bottom of the form."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تُوجَدُ وُثَائِقُ أُخْرَى مَطْلُوبَةٌ؟",
+            "en": "Are any other documents required?"
+          },
+          {
+            "speaker": "other",
+            "ar": "سَأُرَاجِعُ الْمَتَطَلَّبَاتِ لِهَذِهِ الْوِجْهَةِ.",
+            "en": "I'll review the requirements for this destination."
+          }
+        ]
+      },
+      {
+        "title": "Tracking and delivery",
+        "arabic": "تَتَبُّعُ الطَّرْدِ وَالتَّسْلِيمُ",
+        "role": "Postal clerk",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُمْكِنُنِي تَتَبُّعُ الطَّرْدِ بَعْدَ إِرْسَالِهِ؟",
+            "en": "Can I track the parcel after sending it?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذَا رَقْمُ التَّتَبُّعِ عَلَى الْإِيصَالِ.",
+            "en": "Yes, here is the tracking number on the receipt."
+          },
+          {
+            "speaker": "james",
+            "ar": "كَيْفَ أَعْرِفُ أَنَّهُ وَصَلَ؟",
+            "en": "How do I know that it has arrived?"
+          },
+          {
+            "speaker": "other",
+            "ar": "تَحَقَّقْ مِنْ حَالَةِ الطَّرْدِ عَلَى الْمَوْقِعِ الْإِلِكْتُرُونِيِّ.",
+            "en": "Check the parcel's status on the website."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَاذَا أَفْعَلُ إِذَا لَمْ يَصِلْ؟",
+            "en": "What do I do if it doesn't arrive?"
+          },
+          {
+            "speaker": "other",
+            "ar": "اِتَّصِلْ بِنَا وَأَعْطِنَا رَقْمَ التَّتَبُّعِ.",
+            "en": "Contact us and give us the tracking number."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "ضَعِ الرِّسَالَةَ فِي الظَّرْفِ.",
+            "en": "Put the letter in the envelope."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُرْسِلُ هَدِيَّةً بِالْبَرِيدِ إِلَى صَدِيقِي.",
+            "en": "I mail a gift to my friend."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَزِنُ الْمُوَظَّفُ الطَّرْدَ فِي مَكْتَبِ الْبَرِيدِ.",
+            "en": "The employee weighs the parcel in the post office."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْتَفِظُ بِالْإِيصَالِ وَأُرَاجِعُ رَقْمَ التَّتَبُّعِ.",
+            "en": "I keep the receipt and check the tracking number."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يُوصِلُ الْمُوَظَّفُ الطَّرْدَ إِلَى الْعُنْوَانِ الْمَكْتُوبِ.",
+            "en": "The employee delivers the parcel to the written address."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَحْصُلُ عَلَى رِسَالَةٍ مِنْ عَائِلَتِي.",
+            "en": "I receive a letter from my family."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "mango-c5-44",
+        "ar": "الْبَرِيد",
+        "en": "mail",
+        "tr": "al-barīd",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-77",
+        "ar": "ظَرْف",
+        "en": "envelope",
+        "tr": "ẓarf",
+        "source": "Madina Book 2 · p. 4",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c9-67",
+        "ar": "أُوصِلُ",
+        "en": "I bring; I deliver; I take someone or something to",
+        "tr": "ūṣilu",
+        "source": "Al-Kitaab Part 2 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-4",
+        "ar": "أَحْصُلُ عَلى",
+        "en": "I obtain; receive",
+        "tr": "aḥṣulu ʿalā",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-stamp",
+        "ar": "طَابَع بَرِيدِيّ",
+        "en": "stamp",
+        "tr": "ṭābaʿ barīdī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "c1-12",
+        "ar": "عُنْوَان",
+        "en": "address",
+        "tr": "ʿunwān",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-box",
+        "ar": "صُنْدُوق",
+        "en": "box",
+        "tr": "ṣundūq",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "c3-24",
+        "ar": "رِسَالَة",
+        "en": "letter",
+        "tr": "risāla",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-form-noun",
+        "ar": "اِسْتِمَارَة",
+        "en": "form (document)",
+        "tr": "istimāra",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c3-34",
+        "ar": "أُرْسِلُ",
+        "en": "I send",
+        "tr": "ursilu",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-251",
+        "ar": "مَكْتَبُ الْبَرِيدِ",
+        "en": "post office",
+        "tr": "maktabu l-barīdi",
+        "source": "Madina Book 2 · p. 13",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-sign-verb",
+        "ar": "أُوَقِّعُ",
+        "en": "I sign",
+        "tr": "uwaqqiʿu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-455",
+        "ar": "أَزِنُ",
+        "en": "I weigh",
+        "tr": "azinu",
+        "source": "Madina Book 2 · p. 22",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-weight",
+        "ar": "وَزْن",
+        "en": "weight",
+        "tr": "wazn",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "c2-8",
+        "ar": "مُوَظَّف",
+        "en": "employee",
+        "tr": "muwaẓẓaf",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "c3-19",
+        "ar": "عَائِلَة",
+        "en": "extended family",
+        "tr": "ʿāʾila",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-13",
+        "ar": "يُمْكِنُنِي",
+        "en": "I can",
+        "tr": "yumkinunī",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-3",
+        "ar": "يَجِبُ",
+        "en": "should / must",
+        "tr": "yajibu",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-bottom",
+        "ar": "أَسْفَل / سُفْلِيّ",
+        "en": "bottom",
+        "tr": "asfal / suflī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-out",
+        "ar": "إِلَى الْخَارِج",
+        "en": "out",
+        "tr": "ilā l-khārij",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-6",
+        "ar": "الْوِلايات الْمُتَّحِدَة",
+        "en": "United States",
+        "tr": "al-wilāyāt al-muttaḥida",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-34",
+        "ar": "مَدِينَة",
+        "en": "city",
+        "tr": "madīna",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c2-13",
+        "ar": "بَلَد",
+        "en": "country",
+        "tr": "balad",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "c4-12",
+        "ar": "صَديق",
+        "en": "friend",
+        "tr": "ṣadīq",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-mention",
+        "ar": "أَذْكُرُ",
+        "en": "I mention",
+        "tr": "adhkuru",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-1",
+        "ar": "أَحْتَاجُ",
+        "en": "I need",
+        "tr": "aḥtāju",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "c4-43",
+        "ar": "كَتَبْتُ",
+        "en": "I wrote",
+        "tr": "katabtu",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-2",
+        "ar": "إِذا",
+        "en": "if; when",
+        "tr": "idhā",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-option",
+        "ar": "خِيَار",
+        "en": "option",
+        "tr": "khiyār",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-symbol",
+        "ar": "رَمْز",
+        "en": "symbol",
+        "tr": "ramz",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c9-3",
+        "ar": "ثُمَّ",
+        "en": "then",
+        "tr": "thumma",
+        "source": "Al-Kitaab Part 1 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-19",
+        "ar": "جَيِّدًا",
+        "en": "well",
+        "tr": "jayyidan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-17",
+        "ar": "هَدِيَّة",
+        "en": "gift",
+        "tr": "hadiyya",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "c4-22",
+        "ar": "أَكْتُبُ",
+        "en": "I write",
+        "tr": "aktubu",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-fill",
+        "ar": "أَمْلَأُ",
+        "en": "I fill",
+        "tr": "amlaʾu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-check",
+        "ar": "أَتَحَقَّقُ مِنْ",
+        "en": "I check",
+        "tr": "ataḥaqqaqu min",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-keep",
+        "ar": "أَحْتَفِظُ بِـ",
+        "en": "I keep",
+        "tr": "aḥtafiẓu bi-",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-post",
+        "ar": "أُرْسِلُ بِالْبَرِيدِ",
+        "en": "I post (send by mail)",
+        "tr": "ursilu bi-l-barīdi",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-mail",
+        "ar": "أُرْسِلُ بِالْبَرِيدِ",
+        "en": "I mail",
+        "tr": "ursilu bi-l-barīdi",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-document",
+        "ar": "وَثِيقَة",
+        "en": "document",
+        "tr": "wathīqa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-review-verb",
+        "ar": "أُرَاجِعُ",
+        "en": "I review",
+        "tr": "urājiʿu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c8-7",
+        "ar": "دُوَلِيّ",
+        "en": "international",
+        "tr": "duwalī",
+        "source": "Al-Kitaab Part 1 · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-carry",
+        "ar": "أَحْمِلُ",
+        "en": "I carry",
+        "tr": "aḥmilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-pack",
+        "ar": "أَحْزِمُ",
+        "en": "I pack (luggage)",
+        "tr": "aḥzimu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-56",
+        "ar": "مَعْلُومَات",
+        "en": "Information",
+        "tr": "maʿlūmāt",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-12",
+        "ar": "السِّعْر",
+        "en": "the price",
+        "tr": "as-siʿr",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-19",
+        "ar": "أَفْضَل",
+        "en": "better",
+        "tr": "afḍal",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-21",
+        "ar": "غالٍ",
+        "en": "expensive",
+        "tr": "ghālin",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c8-3",
+        "ar": "أُرِيدُ",
+        "en": "I want",
+        "tr": "urīdu",
+        "source": "Mango MSA · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-17",
+        "ar": "تَقْرِيبًا",
+        "en": "almost",
+        "tr": "taqrīban",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-carefully",
+        "ar": "بِحَذَر",
+        "en": "carefully",
+        "tr": "biḥadhar",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-39",
+        "ar": "بِالطَّبْع",
+        "en": "of course",
+        "tr": "bi-ṭ-ṭabʿ",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-ask",
+        "ar": "أَسْأَلُ",
+        "en": "I ask",
+        "tr": "asʾalu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-27",
+        "ar": "قِيمَة",
+        "en": "Value",
+        "tr": "qīma",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-244",
+        "ar": "وَرَقَة",
+        "en": "piece of paper",
+        "tr": "waraqa",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-sending-package-mail-1",
+        "ar": "طَرْد",
+        "tr": "ṭard",
+        "en": "parcel; package",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-2",
+        "ar": "مُرْسِل",
+        "tr": "mursil",
+        "en": "sender",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-3",
+        "ar": "مُرْسَل إِلَيْهِ",
+        "tr": "mursal ilayhi",
+        "en": "recipient",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-4",
+        "ar": "رَمْز بَرِيدِيّ",
+        "tr": "ramz barīdiyy",
+        "en": "postal code",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-5",
+        "ar": "شَحْن",
+        "tr": "shaḥn",
+        "en": "shipping",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-6",
+        "ar": "بَرِيد سَرِيع",
+        "tr": "barīd sarīʿ",
+        "en": "express mail",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-7",
+        "ar": "تَسْلِيم",
+        "tr": "taslīm",
+        "en": "delivery",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-8",
+        "ar": "رَقْم التَّتَبُّع",
+        "tr": "raqm at-tatabbuʿ",
+        "en": "tracking number",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-9",
+        "ar": "مُحْتَوَيَات الطَّرْد",
+        "tr": "muḥtawayāt aṭ-ṭard",
+        "en": "parcel contents",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-10",
+        "ar": "وِجْهَة",
+        "tr": "wijha",
+        "en": "destination",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-11",
+        "ar": "إِيصَال",
+        "tr": "īṣāl",
+        "en": "receipt",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-12",
+        "ar": "بَرِيد عَادِيّ",
+        "tr": "barīd ʿādiyy",
+        "en": "ordinary mail",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-13",
+        "ar": "تَتَبُّع",
+        "tr": "tatabbuʿ",
+        "en": "tracking",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-14",
+        "ar": "مَتَطَلَّبَات",
+        "tr": "mutaṭallabāt",
+        "en": "requirements",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-15",
+        "ar": "مَلْء اسْتِمَارَة",
+        "tr": "malʾ istimāra",
+        "en": "filling out a form",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-sending-package-mail-16",
+        "ar": "وَقْت التَّسْلِيم",
+        "tr": "waqt at-taslīm",
+        "en": "delivery time",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "natural-disasters",
+    "title": "Natural Disasters",
+    "arabic": "الْكَوَارِثُ الطَّبِيعِيَّةُ",
+    "other": "Local resident / official",
+    "role": "Local resident / official",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Understanding an alert",
+        "arabic": "فَهْمُ التَّحْذِيرِ",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "وَصَلَنِي إِشْعَارٌ طَارِئٌ عَلَى هَاتِفِي.",
+            "en": "I received an emergency notification on my phone."
+          },
+          {
+            "speaker": "other",
+            "ar": "هُوَ تَحْذِيرٌ مِنْ عَاصِفَةٍ شَدِيدَةٍ.",
+            "en": "It's a warning about a severe storm."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ خَطَرٌ عَلَى هَذِهِ الْمِنْطَقَةِ؟",
+            "en": "Is there a danger to this area?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، تَابِعِ التَّعْلِيمَاتِ الرَّسْمِيَّةَ.",
+            "en": "Yes, follow the official instructions."
+          },
+          {
+            "speaker": "james",
+            "ar": "أَيْنَ أَجِدُ الْمَعْلُومَاتِ الْجَدِيدَةَ؟",
+            "en": "Where do I find the new information?"
+          },
+          {
+            "speaker": "other",
+            "ar": "عَلَى الْمَوْقِعِ الرَّسْمِيِّ لِلسُّلُطَاتِ الْمَحَلِّيَّةِ.",
+            "en": "On the official website of the local authorities."
+          }
+        ]
+      },
+      {
+        "title": "After an earthquake",
+        "arabic": "بَعْدَ الزِّلْزَالِ",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "شَعَرْتُ بِاهْتِزَازٍ قَوِيٍّ. مَاذَا حَدَثَ؟",
+            "en": "I felt a strong shaking. What happened?"
+          },
+          {
+            "speaker": "other",
+            "ar": "حَدَثَ زِلْزَالٌ فِي الْمِنْطَقَةِ.",
+            "en": "An earthquake occurred in the area."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَضَرَّرَتْ هَذِهِ الْبِنَايَةُ؟",
+            "en": "Was this building damaged?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا أَعْرِفُ. نَنْتَظِرُ تَعْلِيمَاتِ السُّلُطَاتِ.",
+            "en": "I don't know. We are waiting for instructions from the authorities."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ يُوجَدُ أَحَدٌ مُصَابٌ هُنَا؟",
+            "en": "Is anyone injured here?"
+          },
+          {
+            "speaker": "other",
+            "ar": "وَصَلَ فَرِيقُ الْإِنْقَاذِ إِلَى الْمَكَانِ.",
+            "en": "The rescue team has arrived at the location."
+          }
+        ]
+      },
+      {
+        "title": "Flooding and road closures",
+        "arabic": "الْفَيَضَانَاتُ وَإِغْلَاقُ الطُّرُقِ",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ هَذَا الطَّرِيقُ مَفْتُوحٌ؟",
+            "en": "Is this road open?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا، غَمَرَتِ الْمِيَاهُ جُزْءًا مِنَ الطَّرِيقِ.",
+            "en": "No, water has flooded part of the road."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هَذَا بِسَبَبِ الْمَطَرِ الْغَزِيرِ؟",
+            "en": "Is this because of the heavy rain?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، حَدَثَ فَيَضَانٌ فِي هَذِهِ الْمِنْطَقَةِ.",
+            "en": "Yes, a flood happened in this area."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ طَرِيقٌ آمِنٌ آخَرُ؟",
+            "en": "Is there another safe road?"
+          },
+          {
+            "speaker": "other",
+            "ar": "اِسْأَلِ السُّلُطَاتِ عَنِ الطُّرُقِ الْمَفْتُوحَةِ.",
+            "en": "Ask the authorities about open roads."
+          }
+        ]
+      },
+      {
+        "title": "Evacuation and shelter",
+        "arabic": "الْإِخْلَاءُ وَالْمَأْوَى",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "قَالُوا إِنَّهُ يَجِبُ إِخْلَاءُ هَذِهِ الْمِنْطَقَةِ.",
+            "en": "They said this area must be evacuated."
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هَذَا مَا جَاءَ فِي التَّحْذِيرِ الرَّسْمِيِّ.",
+            "en": "Yes, that's what the official warning said."
+          },
+          {
+            "speaker": "james",
+            "ar": "أَيْنَ يُوجَدُ الْمَأْوَى الْمُخَصَّصُ لِلسُّكَّانِ؟",
+            "en": "Where is the designated shelter for residents?"
+          },
+          {
+            "speaker": "other",
+            "ar": "فِي الْمَرْكَزِ الَّذِي حَدَّدَتْهُ السُّلُطَاتُ.",
+            "en": "At the center designated by the authorities."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ وَسِيلَةُ نَقْلٍ لِلْأُسَرِ؟",
+            "en": "Is transportation available for families?"
+          },
+          {
+            "speaker": "other",
+            "ar": "سَأَسْأَلُ عَنِ الْمُسَاعَدَةِ الْمُتَاحَةِ.",
+            "en": "I will ask about the available assistance."
+          }
+        ]
+      },
+      {
+        "title": "Reporting damage and outages",
+        "arabic": "الْإِبْلَاغُ عَنِ الْأَضْرَارِ وَالِانْقِطَاعِ",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "اِنْقَطَعَتِ الْكَهْرَبَاءُ فِي الْفُنْدُقِ.",
+            "en": "The power went out at the hotel."
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، هُنَاكَ أَضْرَارٌ فِي الْمِنْطَقَةِ.",
+            "en": "Yes, there is damage in the area."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَعْمَلُ شَبَكَةُ الْمِيَاهِ؟",
+            "en": "Is the water supply working?"
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا نَعْرِفُ بَعْدُ.",
+            "en": "We don't know yet."
+          },
+          {
+            "speaker": "james",
+            "ar": "مَنْ أَتَّصِلُ بِهِ لِلْإِبْلَاغِ عَنِ الْمُشْكِلَةِ؟",
+            "en": "Who do I contact to report the problem?"
+          },
+          {
+            "speaker": "other",
+            "ar": "اتَّصِلْ بِإِدَارَةِ الْفُنْدُقِ وَتَابِعِ الْإِعْلَانَاتِ الرَّسْمِيَّةَ.",
+            "en": "Contact hotel management and follow official announcements."
+          }
+        ]
+      },
+      {
+        "title": "Checking on people",
+        "arabic": "الِاطْمِئْنَانُ عَلَى النَّاسِ",
+        "role": "Local resident / official",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "أَنَا قَلِقٌ عَلَى صَدِيقِي. لَمْ يُجِبْ عَلَى هَاتِفِهِ.",
+            "en": "I'm worried about my friend. He hasn't answered his phone."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تَعْرِفُ عُنْوَانَهُ؟",
+            "en": "Do you know his address?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، وَأَعْرِفُ اسْمَهُ الْكَامِلَ.",
+            "en": "Yes, and I know his full name."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَعْطِ هَذِهِ الْمَعْلُومَاتِ لِلْجِهَةِ الْمَسْؤُولَةِ.",
+            "en": "Give this information to the responsible authority."
+          },
+          {
+            "speaker": "james",
+            "ar": "هَلْ هُنَاكَ أَشْخَاصٌ مَفْقُودُونَ؟",
+            "en": "Are there people missing?"
+          },
+          {
+            "speaker": "other",
+            "ar": "سَنَنْتَظِرُ الْمَعْلُومَاتِ الْمُؤَكَّدَةَ.",
+            "en": "We will wait for confirmed information."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "الزِّلْزَالُ وَالْفَيَضَانُ كَارِثَتَانِ طَبِيعِيَّتَانِ.",
+            "en": "An earthquake and a flood are two natural disasters."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "تُسَبِّبُ الْعَوَاصِفُ الشَّدِيدَةُ أَضْرَارًا.",
+            "en": "Severe storms cause damage."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "دَمَّرَتِ الْعَاصِفَةُ بَعْضَ الْمَبَانِي.",
+            "en": "The storm destroyed some buildings."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يُسَاعِدُ فَرِيقُ الْإِنْقَاذِ السُّكَّانَ.",
+            "en": "The rescue team helps the residents."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَخَافُ عَلَى عَائِلَتِي وَأُرِيدُ الِاطْمِئْنَانَ عَلَيْهَا.",
+            "en": "I worry about my family and want to check that they are okay."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "مِنَ الْمُهِمِّ أَنْ نَفْهَمَ التَّعْلِيمَاتِ وَنَتَّبِعَهَا.",
+            "en": "It is important to understand and follow the instructions."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "remaining-a2-storm-noun",
+        "ar": "عَاصِفَة",
+        "en": "storm",
+        "tr": "ʿāṣifa",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-13",
+        "ar": "أَخَافُ عَلَى",
+        "en": "I am afraid for someone",
+        "tr": "akhāfu ʿalā",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-disaster",
+        "ar": "كَارِثَة",
+        "en": "disaster",
+        "tr": "kāritha",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-electricity",
+        "ar": "كَهْرَبَاء",
+        "en": "electricity",
+        "tr": "kahrabāʾ",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c17-8",
+        "ar": "مَاء",
+        "en": "water",
+        "tr": "māʾ",
+        "source": "Mango MSA · Ch. 17",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-hurt",
+        "ar": "أُؤْلِمُ / مُصَاب",
+        "en": "I hurt (cause pain) / hurt (injured)",
+        "tr": "uʾlimu / muṣāb",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-danger",
+        "ar": "خَطَر",
+        "en": "danger",
+        "tr": "khaṭar",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-378",
+        "ar": "أَخَافُ",
+        "en": "I fear; I am afraid",
+        "tr": "akhāfu",
+        "source": "Madina Book 2 · p. 19",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c8-14",
+        "ar": "أُساعِدُ",
+        "en": "I help",
+        "tr": "usāʿidu",
+        "source": "Al-Kitaab Part 1 · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-safe",
+        "ar": "آمِن",
+        "en": "safe",
+        "tr": "āmin",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c14-16",
+        "ar": "حَدَث",
+        "en": "event",
+        "tr": "ḥadath",
+        "source": "Mango MSA · Ch. 14",
+        "kind": "core"
+      },
+      {
+        "id": "c2-1",
+        "ar": "أُسْرَة",
+        "en": "family",
+        "tr": "usra",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-formal",
+        "ar": "رَسْمِيّ",
+        "en": "formal",
+        "tr": "rasmī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-population",
+        "ar": "سُكَّان",
+        "en": "population",
+        "tr": "sukkān",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-3",
+        "ar": "يَجِبُ",
+        "en": "should / must",
+        "tr": "yajibu",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-323",
+        "ar": "فَرِيق",
+        "en": "team",
+        "tr": "farīq",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "c1-11",
+        "ar": "مِنْطَقَة",
+        "en": "area, region",
+        "tr": "minṭaqa",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-18",
+        "ar": "طَرِيق",
+        "en": "Path, road, way",
+        "tr": "ṭarīq",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-instruction",
+        "ar": "تَعْلِيمَة / تَعْلِيمَات",
+        "en": "instruction",
+        "tr": "taʿlīma / taʿlīmāt",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-28",
+        "ar": "بِسَبَبِ",
+        "en": "because of",
+        "tr": "bi-sababi",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-58",
+        "ar": "كَامِل",
+        "en": "complete",
+        "tr": "kāmil",
+        "source": "Madina Book 2 · p. 3",
+        "kind": "core"
+      },
+      {
+        "id": "c3-19",
+        "ar": "عَائِلَة",
+        "en": "extended family",
+        "tr": "ʿāʾila",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "c4-12",
+        "ar": "صَديق",
+        "en": "friend",
+        "tr": "ṣadīq",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-worry",
+        "ar": "أَقْلَقُ",
+        "en": "I worry",
+        "tr": "aqlaqu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-29",
+        "ar": "مُهِمّ",
+        "en": "Important",
+        "tr": "muhimm",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c9-40",
+        "ar": "وَسِيلَة",
+        "en": "means; way",
+        "tr": "wasīla",
+        "source": "Shared Words · Al-Kitaab Part 2 · Ch. 9",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-5",
+        "ar": "جَدِيد",
+        "en": "new",
+        "tr": "jadīd",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-notice",
+        "ar": "إِشْعَار",
+        "en": "notice (announcement)",
+        "tr": "ishʿār",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-259",
+        "ar": "إِعْلَان",
+        "en": "public announcement",
+        "tr": "iʿlān",
+        "source": "Madina Book 2 · p. 13",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-7",
+        "ar": "مَطَر",
+        "en": "rain",
+        "tr": "maṭar",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-253",
+        "ar": "قَوِيّ",
+        "en": "strong",
+        "tr": "qawī",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-484",
+        "ar": "الَّذِي",
+        "en": "who; which (masculine singular)",
+        "tr": "alladhī",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-worried",
+        "ar": "قَلِق",
+        "en": "worried",
+        "tr": "qaliq",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-yet",
+        "ar": "بَعْدُ",
+        "en": "yet (in questions and negatives)",
+        "tr": "baʿdu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-56",
+        "ar": "مَعْلُومَات",
+        "en": "Information",
+        "tr": "maʿlūmāt",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-22",
+        "ar": "فُنْدُق",
+        "en": "hotel",
+        "tr": "funduq",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-ask",
+        "ar": "أَسْأَلُ",
+        "en": "I ask",
+        "tr": "asʾalu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-17",
+        "ar": "أَتَّصِلُ",
+        "en": "I call",
+        "tr": "attaṣilu",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-cause",
+        "ar": "أُسَبِّبُ",
+        "en": "I cause",
+        "tr": "usabbibu",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c5-46",
+        "ar": "هاتِف",
+        "en": "phone",
+        "tr": "hātif",
+        "source": "Mango MSA · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "c1-28",
+        "ar": "أينَ",
+        "en": "where?",
+        "tr": "ayna?",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c5-6",
+        "ar": "جُزْء مِنْ",
+        "en": "Part (of)",
+        "tr": "juzʾ min",
+        "source": "Al-Kitaab Part 2 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-24",
+        "ar": "أُنْقِذُ",
+        "en": "I save / rescue",
+        "tr": "unqidhu",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c19-18",
+        "ar": "مَفْقُود",
+        "en": "missing",
+        "tr": "mafqūd",
+        "source": "Mango MSA · Ch. 19",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-1",
+        "ar": "حَالَة طَارِئَة",
+        "en": "emergency",
+        "tr": "ḥāla ṭāriʾa",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-4",
+        "ar": "أُصَابُ",
+        "en": "I am injured / get injured",
+        "tr": "uṣābu",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c20-14",
+        "ar": "إِسْعَاف",
+        "en": "first aid / emergency medical assistance",
+        "tr": "isʿāf",
+        "source": "Mango MSA · Ch. 20",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-destroy",
+        "ar": "أُدَمِّرُ",
+        "en": "I destroy",
+        "tr": "udammiru",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-report",
+        "ar": "أُبَلِّغُ عَنْ",
+        "en": "I report",
+        "tr": "uballighu ʿan",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-protect",
+        "ar": "أَحْمِي",
+        "en": "I protect",
+        "tr": "aḥmī",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c10-7",
+        "ar": "أَتَّبِعُ",
+        "en": "I follow",
+        "tr": "attabiʿu",
+        "source": "Al-Kitaab Part 2 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-wait",
+        "ar": "أَنْتَظِرُ",
+        "en": "I wait",
+        "tr": "antaẓiru",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c8-34",
+        "ar": "مُسَاعَدَة",
+        "en": "helping; assistance",
+        "tr": "musāʿada",
+        "source": "Al-Kitaab Part 1 · Ch. 8",
+        "kind": "core"
+      },
+      {
+        "id": "c1-12",
+        "ar": "عُنْوَان",
+        "en": "address",
+        "tr": "ʿunwān",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "c3-30",
+        "ar": "أَعْرِفُ",
+        "en": "I know",
+        "tr": "aʿrifu",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-25",
+        "ar": "أَشْعُرُ بِـ",
+        "en": "I feel; experience",
+        "tr": "ashʿuru bi-",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c6-36",
+        "ar": "أُحِسُّ",
+        "en": "I feel",
+        "tr": "uḥissu",
+        "source": "Al-Kitaab Part 2 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-335",
+        "ar": "أَصِلُ",
+        "en": "I arrive",
+        "tr": "aṣilu",
+        "source": "Shared Words · Madina Book 2",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-natural-disasters-1",
+        "ar": "زِلْزَال",
+        "tr": "zilzāl",
+        "en": "earthquake",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-2",
+        "ar": "فَيَضَان",
+        "tr": "fayaḍān",
+        "en": "flood",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-3",
+        "ar": "تَحْذِير",
+        "tr": "taḥdhīr",
+        "en": "warning",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-4",
+        "ar": "إِخْلَاء",
+        "tr": "ikhlāʾ",
+        "en": "evacuation",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-5",
+        "ar": "مَأْوًى",
+        "tr": "maʾwā",
+        "en": "shelter",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-6",
+        "ar": "أَضْرَار",
+        "tr": "aḍrār",
+        "en": "damage",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-7",
+        "ar": "فَرِيق الْإِنْقَاذ",
+        "tr": "farīq al-inqādh",
+        "en": "rescue team",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-8",
+        "ar": "اهْتِزَاز",
+        "tr": "ihtizāz",
+        "en": "shaking",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-9",
+        "ar": "تَضَرُّر",
+        "tr": "taḍarrur",
+        "en": "being damaged",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-10",
+        "ar": "مَعْلُومَات مُؤَكَّدَة",
+        "tr": "maʿlūmāt muʾakkada",
+        "en": "confirmed information",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-11",
+        "ar": "سُلُطَات مَحَلِّيَّة",
+        "tr": "suluṭāt maḥalliyya",
+        "en": "local authorities",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-12",
+        "ar": "إِشْعَار طَارِئ",
+        "tr": "ishʿār ṭāriʾ",
+        "en": "emergency alert",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-13",
+        "ar": "مَطَر غَزِير",
+        "tr": "maṭar ghazīr",
+        "en": "heavy rain",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-14",
+        "ar": "أَغْمُرُ",
+        "tr": "aghmuru",
+        "en": "I flood; submerge",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-15",
+        "ar": "انْقِطَاع الْكَهْرَبَاء",
+        "tr": "inqiṭāʿ al-kahrabāʾ",
+        "en": "power outage",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-16",
+        "ar": "إِغْلَاق الطُّرُق",
+        "tr": "ighlāq aṭ-ṭuruq",
+        "en": "road closures",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-17",
+        "ar": "الِاطْمِئْنَان عَلَى",
+        "tr": "al-iṭmiʾnān ʿalā",
+        "en": "checking on someone",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-natural-disasters-18",
+        "ar": "جِهَة مَسْؤُولَة",
+        "tr": "jiha masʾūla",
+        "en": "responsible authority",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  },
+  {
+    "id": "small-talk",
+    "title": "Small Talk",
+    "arabic": "الْحَدِيثُ الْوُدِّيُّ",
+    "other": "New acquaintance",
+    "role": "New acquaintance",
+    "partnerVoice": "male",
+    "sections": [
+      {
+        "title": "Greetings and introductions",
+        "arabic": "التَّحِيَّاتُ وَالتَّعَارُفُ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "صَبَاحُ الْخَيْرِ! كَيْفَ حَالُكَ؟",
+            "en": "Good morning! How are you?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بِخَيْرٍ، شُكْرًا. وَأَنْتَ؟",
+            "en": "Fine, thank you. And you?"
+          },
+          {
+            "speaker": "james",
+            "ar": "الْحَمْدُ لِلَّهِ، أَنَا بِخَيْرٍ. اسْمِي جَيْمْس.",
+            "en": "Thank God, I am fine. My name is James."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَهْلًا يَا جَيْمْس! اسْمِي أَحْمَدُ.",
+            "en": "Hello, James! My name is Ahmad."
+          },
+          {
+            "speaker": "james",
+            "ar": "سَعِدْتُ بِلِقَائِكَ.",
+            "en": "Nice to meet you."
+          },
+          {
+            "speaker": "other",
+            "ar": "وَأَنَا سَعِدْتُ بِلِقَائِكَ أَيْضًا.",
+            "en": "Nice to meet you too."
+          }
+        ]
+      },
+      {
+        "title": "Where we are from",
+        "arabic": "مِنْ أَيْنَ نَحْنُ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مِنْ أَيْنَ أَنْتَ؟",
+            "en": "Where are you from?"
+          },
+          {
+            "speaker": "other",
+            "ar": "أَنَا مِنْ عَمَّانَ. وَأَنْتَ؟",
+            "en": "I'm from Amman. And you?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أَنَا أَمْرِيكِيٌّ. وُلِدْتُ فِي هُونُولُولُو.",
+            "en": "I'm American. I was born in Honolulu."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تَعِيشُ هُنَاكَ الْآنَ؟",
+            "en": "Do you live there now?"
+          },
+          {
+            "speaker": "james",
+            "ar": "لَا، نَشَأْتُ فِي كَانْسَاس سِيتِي، وَأَعِيشُ الْآنَ فِي مِيَامِي.",
+            "en": "No, I grew up in Kansas City and now live in Miami."
+          },
+          {
+            "speaker": "other",
+            "ar": "رَائِعٌ! هَلْ تُحِبُّ الْعَيْشَ هُنَاكَ؟",
+            "en": "Wonderful! Do you like living there?"
+          }
+        ]
+      },
+      {
+        "title": "Work and daily life",
+        "arabic": "الْعَمَلُ وَالْحَيَاةُ الْيَوْمِيَّةُ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَعْمَلُ فِي هَذِهِ الْمَدِينَةِ؟",
+            "en": "Do you work in this city?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، أَعْمَلُ فِي شَرِكَةٍ صَغِيرَةٍ. وَمَاذَا تَعْمَلُ أَنْتَ؟",
+            "en": "Yes, I work at a small company. What do you do?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أَنَا مُسْتَثْمِرٌ، وَأَعْمَلُ فِي مَجَالِ الْمَصَارِفِ.",
+            "en": "I am an investor, and I work in banking."
+          },
+          {
+            "speaker": "other",
+            "ar": "هَلْ تُحِبُّ عَمَلَكَ؟",
+            "en": "Do you like your work?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، عَمَلِي مُمْتِعٌ، وَلَكِنَّنِي مَشْغُولٌ عَادَةً.",
+            "en": "Yes, my work is interesting, but I'm usually busy."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَتَمَنَّى لَكَ التَّوْفِيقَ فِي عَمَلِكَ.",
+            "en": "I wish you success in your work."
+          }
+        ]
+      },
+      {
+        "title": "Interests and weekend plans",
+        "arabic": "الِاهْتِمَامَاتُ وَخُطَطُ نِهَايَةِ الْأُسْبُوعِ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "مَاذَا تَفْعَلُ فِي وَقْتِ فَرَاغِكَ؟",
+            "en": "What do you do in your free time?"
+          },
+          {
+            "speaker": "other",
+            "ar": "أُحِبُّ الْقِرَاءَةَ وَمُمَارَسَةَ الرِّيَاضَةِ. وَأَنْتَ؟",
+            "en": "I like reading and exercising. And you?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أُحِبُّ تَعَلُّمَ اللُّغَاتِ وَالسَّفَرَ.",
+            "en": "I like learning languages and traveling."
+          },
+          {
+            "speaker": "other",
+            "ar": "مَاذَا سَتَفْعَلُ فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ؟",
+            "en": "What will you do this weekend?"
+          },
+          {
+            "speaker": "james",
+            "ar": "سَأَزُورُ بَعْضَ الْأَصْدِقَاءِ وَأَدْرُسُ الْعَرَبِيَّةَ.",
+            "en": "I'll visit some friends and study Arabic."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَتَمَنَّى لَكَ عُطْلَةً سَعِيدَةً.",
+            "en": "I wish you a happy weekend."
+          }
+        ]
+      },
+      {
+        "title": "Brief family conversation",
+        "arabic": "حَدِيثٌ قَصِيرٌ عَنِ الْعَائِلَةِ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "هَلْ تَسْكُنُ مَعَ عَائِلَتِكَ؟",
+            "en": "Do you live with your family?"
+          },
+          {
+            "speaker": "other",
+            "ar": "نَعَمْ، أَسْكُنُ مَعَ زَوْجَتِي. وَأَنْتَ؟",
+            "en": "Yes, I live with my wife. And you?"
+          },
+          {
+            "speaker": "james",
+            "ar": "أَسْكُنُ مَعَ خَطِيبَتِي.",
+            "en": "I live with my fiancée."
+          },
+          {
+            "speaker": "other",
+            "ar": "مَا شَاءَ اللَّهُ! هَلْ عِنْدَكَ إِخْوَةٌ أَوْ أَخَوَاتٌ؟",
+            "en": "Wonderful! Do you have brothers or sisters?"
+          },
+          {
+            "speaker": "james",
+            "ar": "عِنْدِي أَخٌ وَاحِدٌ. اسْمُهُ أَنْدْرُو.",
+            "en": "I have one brother. His name is Andrew."
+          },
+          {
+            "speaker": "other",
+            "ar": "أَتَمَنَّى لَكَ وَلِعَائِلَتِكَ كُلَّ الْخَيْرِ.",
+            "en": "I wish you and your family all the best."
+          }
+        ]
+      },
+      {
+        "title": "Keeping the conversation going",
+        "arabic": "مُوَاصَلَةُ الْحَدِيثِ",
+        "role": "New acquaintance",
+        "lines": [
+          {
+            "speaker": "james",
+            "ar": "آسِفٌ، لَمْ أَفْهَمْ مَا قُلْتَهُ.",
+            "en": "Sorry, I did not understand what you said."
+          },
+          {
+            "speaker": "other",
+            "ar": "لَا مُشْكِلَةَ، سَأُكَرِّرُ مَا قُلْتُهُ.",
+            "en": "No problem, I'll repeat what I said."
+          },
+          {
+            "speaker": "james",
+            "ar": "شُكْرًا. هَلْ يُمْكِنُكَ التَّحَدُّثُ بِبُطْءٍ أَكْثَرَ؟",
+            "en": "Thanks. Can you speak more slowly?"
+          },
+          {
+            "speaker": "other",
+            "ar": "بِالطَّبْعِ! هَلْ تُرِيدُ أَنْ نَلْتَقِيَ مَرَّةً أُخْرَى؟",
+            "en": "Of course! Would you like us to meet again?"
+          },
+          {
+            "speaker": "james",
+            "ar": "نَعَمْ، يَسُرُّنِي ذَلِكَ. إِلَى اللِّقَاءِ!",
+            "en": "Yes, I'd be happy to. See you!"
+          },
+          {
+            "speaker": "other",
+            "ar": "مَعَ السَّلَامَةِ، أَرَاكَ لَاحِقًا.",
+            "en": "Goodbye, see you later."
+          }
+        ]
+      },
+      {
+        "title": "Supplemental 1",
+        "arabic": "تَدْرِيبَات إِضَافِيَّة ١",
+        "kind": "sentences",
+        "lines": [
+          {
+            "speaker": "narrator",
+            "ar": "أَنَا مَسْرُورٌ بِلِقَائِكَ.",
+            "en": "I am pleased to meet you."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَعَرَّفُ عَلَى أَصْدِقَاءَ جُدُدٍ عِنْدَمَا أُسَافِرُ.",
+            "en": "I get to know new friends when I travel."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُقَابِلُ أَحَدَ مَعَارِفِي فِي الْمَقْهَى.",
+            "en": "I meet an acquaintance in the café."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "هِوَايَتِي تَعَلُّمُ اللُّغَاتِ.",
+            "en": "My hobby is learning languages."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أَتَحَدَّثُ عَنْ عَمَلِي وَاهْتِمَامَاتِي.",
+            "en": "I talk about my work and interests."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "مَسْقَطُ رَأْسِي هُونُولُولُو.",
+            "en": "My birthplace is Honolulu."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "أُحِبُّ أَنْ أَتَعَرَّفَ عَلَى النَّاسِ مِنْ بُلْدَانٍ مُخْتَلِفَةٍ.",
+            "en": "I like to get to know people from different countries."
+          },
+          {
+            "speaker": "narrator",
+            "ar": "يَسُرُّنِي أَنْ أَلْتَقِيَ بِكَ مَرَّةً أُخْرَى.",
+            "en": "I'd be happy to meet you again."
+          }
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "mango-c1-10",
+        "ar": "سَعِدْتُ بِلِقائِكَ",
+        "en": "nice to meet you",
+        "tr": "saʿidtu bi-liqāʾika",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "c1-37",
+        "ar": "عَمَل",
+        "en": "working; work",
+        "tr": "ʿamal",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c7-12",
+        "ar": "أَعيشُ",
+        "en": "I live",
+        "tr": "aʿīshu",
+        "source": "Al-Kitaab Part 1 · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-4",
+        "ar": "كَيْفَ حالُكَ؟",
+        "en": "how are you?",
+        "tr": "kayfa ḥāluka?",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c11-16",
+        "ar": "أَتَعَرَّفُ عَلى",
+        "en": "I get to know; meet",
+        "tr": "ataʿarrafu ʿalā",
+        "source": "Al-Kitaab Part 1 · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-11",
+        "ar": "سَعِدْتُ بِلِقائِكَ أَيْضًا",
+        "en": "nice to meet you too",
+        "tr": "saʿidtu bi-liqāʾika ayḍan",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "c2-10",
+        "ar": "العَمَل / الشُّغْل",
+        "en": "work",
+        "tr": "al-ʿamal / al-shughl",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "c3-19",
+        "ar": "عَائِلَة",
+        "en": "extended family",
+        "tr": "ʿāʾila",
+        "source": "Al-Kitaab Part 1 · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "c4-12",
+        "ar": "صَديق",
+        "en": "friend",
+        "tr": "ṣadīq",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-27",
+        "ar": "أَحَد مَعَارِفِي",
+        "en": "acquaintance / someone I know",
+        "tr": "aḥad maʿārifī",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-140",
+        "ar": "أَنَا مَسْرُورٌ بِلِقَائِكَ",
+        "en": "I am happy to meet you.",
+        "tr": "anā masrūrun biliqāʾika",
+        "source": "Madina Book 2 · p. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-40",
+        "ar": "وُلِدْتُ فِي",
+        "en": "I was born in",
+        "tr": "wulidtu fī",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c2-4",
+        "ar": "لُغَة",
+        "en": "language",
+        "tr": "lugha",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "c2-13",
+        "ar": "بَلَد",
+        "en": "country",
+        "tr": "balad",
+        "source": "Al-Kitaab Part 1 · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-29",
+        "ar": "خَطِيب",
+        "en": "fiancé",
+        "tr": "khaṭīb",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c6-23",
+        "ar": "هِواية",
+        "en": "hobby",
+        "tr": "hiwāya",
+        "source": "Al-Kitaab Part 1 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-17",
+        "ar": "أُقابِلُ",
+        "en": "I meet",
+        "tr": "uqābilu",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-8",
+        "ar": "مُمْتِع",
+        "en": "interesting / enjoyable",
+        "tr": "mumtiʿ",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-191",
+        "ar": "لِقَاء",
+        "en": "meeting",
+        "tr": "liqāʾ",
+        "source": "Madina Book 2 · p. 10",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-248",
+        "ar": "مَسْرُور",
+        "en": "pleased, happy",
+        "tr": "masrūr",
+        "source": "Madina Book 2 · p. 12",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c7-11",
+        "ar": "آسِف",
+        "en": "sorry",
+        "tr": "āsif",
+        "source": "Mango MSA · Ch. 7",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-9",
+        "ar": "نَلْتَقِي",
+        "en": "we meet",
+        "tr": "naltaqī",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "c1-10",
+        "ar": "أَسْكُنُ",
+        "en": "I live, reside",
+        "tr": "askunu",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "c1-17",
+        "ar": "أَعْمَلُ",
+        "en": "I work",
+        "tr": "aʿmalu",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-179",
+        "ar": "اِسْم",
+        "en": "name",
+        "tr": "ism",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-10",
+        "ar": "أَتَحَدَّثُ",
+        "en": "I speak",
+        "tr": "ataḥaddathu",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c11-3",
+        "ar": "شُكْرًا",
+        "en": "thanks",
+        "tr": "shukran",
+        "source": "Mango MSA · Ch. 11",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-33",
+        "ar": "صَباحُ الخَيْرِ",
+        "en": "good morning",
+        "tr": "ṣabāḥu al-khayri",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-14",
+        "ar": "مَعَ السَّلامَةِ",
+        "en": "goodbye",
+        "tr": "maʿa al-salāma",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c13-1",
+        "ar": "عُطْلَة نِهَايَة الأُسْبُوع",
+        "en": "weekend",
+        "tr": "ʿuṭlat nihāyat al-usbūʿ",
+        "source": "Mango MSA · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c6-14",
+        "ar": "أُكَرِّرُ",
+        "en": "I repeat",
+        "tr": "ukarriru",
+        "source": "Mango MSA · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-16",
+        "ar": "أَفْهَمُ",
+        "en": "I understand",
+        "tr": "afhamu",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-18",
+        "ar": "لاحِقًا",
+        "en": "later",
+        "tr": "lāḥiqan",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a2-slowly",
+        "ar": "بِبُطْء",
+        "en": "slowly",
+        "tr": "bibuṭʾ",
+        "source": "Remaining A2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-15",
+        "ar": "عادَةً",
+        "en": "usually",
+        "tr": "ʿādatan",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-26",
+        "ar": "أُحِبُّ",
+        "en": "I love",
+        "tr": "uḥibbu",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-17",
+        "ar": "أُخْرَى",
+        "en": "another (feminine)",
+        "tr": "ukhrā",
+        "source": "Madina Book 2 · p. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-3",
+        "ar": "عِنْدَ",
+        "en": "at / have",
+        "tr": "ʿinda",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-4",
+        "ar": "أَخ",
+        "en": "brother",
+        "tr": "akh",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-17",
+        "ar": "أَراكَ",
+        "en": "see you",
+        "tr": "arāka",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-2",
+        "ar": "أُخْت",
+        "en": "sister",
+        "tr": "ukht",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-124",
+        "ar": "أَنَا بِخَيْر",
+        "en": "I am fine",
+        "tr": "anā bikhayr",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c6-35",
+        "ar": "أَتَحَدَّثُ عَنْ",
+        "en": "I talk about",
+        "tr": "ataḥaddathu ʿan",
+        "source": "Al-Kitaab Part 2 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-477",
+        "ar": "مَا شَاءَ اللّٰهُ",
+        "en": "what Allah has willed; mā shāʾ Allāh",
+        "tr": "mā shāʾa llāhu",
+        "source": "Madina Book 2 · p. 24",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-7",
+        "ar": "أَنْتَ",
+        "en": "you",
+        "tr": "anta",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "alif-baa-28",
+        "ar": "أنا",
+        "en": "I",
+        "tr": "anā",
+        "source": "Alif Baa",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c18-5",
+        "ar": "لَكِنَّنِي",
+        "en": "but I",
+        "tr": "lakinnanī",
+        "source": "Mango MSA · Ch. 18",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-34",
+        "ar": "مَدِينَة",
+        "en": "city",
+        "tr": "madīna",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c3-2",
+        "ar": "رَائِع",
+        "en": "great / excellent",
+        "tr": "rāʾiʿ",
+        "source": "Mango MSA · Ch. 3",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c6-23",
+        "ar": "أَنْشَأُ",
+        "en": "I grow up",
+        "tr": "anshaʾu",
+        "source": "Al-Kitaab Part 2 · Ch. 6",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c4-41",
+        "ar": "مَسْقَط الرَّأْس",
+        "en": "hometown",
+        "tr": "masqaṭ ar-raʾs",
+        "source": "Mango MSA · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c4-18",
+        "ar": "أُسافِرُ",
+        "en": "I travel",
+        "tr": "usāfiru",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c4-20",
+        "ar": "أَقْرَأُ",
+        "en": "I read",
+        "tr": "aqraʾu",
+        "source": "Al-Kitaab Part 1 · Ch. 4",
+        "kind": "core"
+      },
+      {
+        "id": "c1-7",
+        "ar": "أَدْرُسُ",
+        "en": "I study",
+        "tr": "adrusu",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "c1-13",
+        "ar": "جِنْسِيَّة",
+        "en": "nationality",
+        "tr": "jinsiyya",
+        "source": "Al-Kitaab Part 1 · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-1",
+        "ar": "مَرْحَبًا",
+        "en": "hello",
+        "tr": "marḥaban",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-15",
+        "ar": "كَيْفَ الحالُ؟",
+        "en": "how is it going?",
+        "tr": "kayfa al-ḥālu?",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-16",
+        "ar": "الأَخْبار",
+        "en": "news",
+        "tr": "al-akhbār",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-6",
+        "ar": "وَ",
+        "en": "and",
+        "tr": "wa",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c1-21",
+        "ar": "جَيِّد",
+        "en": "good",
+        "tr": "jayyid",
+        "source": "Mango MSA · Ch. 1",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c13-15",
+        "ar": "فُرْصَة سَعيدة",
+        "en": "Nice to meet you",
+        "tr": "furṣa saʿīda",
+        "source": "Al-Kitaab Part 1 · Ch. 13",
+        "kind": "core"
+      },
+      {
+        "id": "remaining-a1-prefer",
+        "ar": "أُفَضِّلُ",
+        "en": "I prefer",
+        "tr": "ufaḍḍilu",
+        "source": "Remaining A1",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book1-287",
+        "ar": "أَهْلًا وَسَهْلًا وَمَرْحَبًا",
+        "en": "welcome",
+        "tr": "ahlan wa-sahlan wa-marḥaban",
+        "source": "Madina Book 1",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c2-6",
+        "ar": "نَعَمْ",
+        "en": "yes",
+        "tr": "naʿam",
+        "source": "Mango MSA · Ch. 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c5-22",
+        "ar": "قَليلًا",
+        "en": "a little",
+        "tr": "qalīlan",
+        "source": "Al-Kitaab Part 1 · Ch. 5",
+        "kind": "core"
+      },
+      {
+        "id": "ak-c10-23",
+        "ar": "أَسْتَمْتِعُ بِـ",
+        "en": "I enjoy",
+        "tr": "astamtiʿu bi-",
+        "source": "Al-Kitaab Part 1 · Ch. 10",
+        "kind": "core"
+      },
+      {
+        "id": "mango-c15-10",
+        "ar": "أَتَمَنَّى",
+        "en": "I hope / wish",
+        "tr": "atamannā",
+        "source": "Mango MSA · Ch. 15",
+        "kind": "core"
+      },
+      {
+        "id": "madina-book2-36",
+        "ar": "مَشْغُول",
+        "en": "busy",
+        "tr": "mashghūl",
+        "source": "Madina Book 2 · p. 2",
+        "kind": "core"
+      },
+      {
+        "id": "ak2-c7-66",
+        "ar": "أَهْتَمُّ بِـ",
+        "en": "I am interested in",
+        "tr": "ahtammu bi-",
+        "source": "Al-Kitaab Part 2 · Ch. 7",
+        "kind": "core"
+      }
+    ],
+    "supplemental": [
+      {
+        "id": "supp-ch22-31-small-talk-1",
+        "ar": "حَدِيث وُدِّيّ",
+        "tr": "ḥadīth wuddiyy",
+        "en": "friendly conversation",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-2",
+        "ar": "وَقْت فَرَاغ",
+        "tr": "waqt farāgh",
+        "en": "free time",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-3",
+        "ar": "الْحَيَاة الْيَوْمِيَّة",
+        "tr": "al-ḥayāh al-yawmiyya",
+        "en": "daily life",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-4",
+        "ar": "اِهْتِمَامَات",
+        "tr": "ihtimāmāt",
+        "en": "interests",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-5",
+        "ar": "يَسُرُّنِي",
+        "tr": "yasurrunī",
+        "en": "I am pleased; I'd be happy",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-6",
+        "ar": "كُلّ الْخَيْر",
+        "tr": "kull al-khayr",
+        "en": "all the best",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-7",
+        "ar": "مُسْتَثْمِر",
+        "tr": "mustathmir",
+        "en": "investor",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-8",
+        "ar": "مَجَال الْمَصَارِف",
+        "tr": "majāl al-maṣārif",
+        "en": "banking sector",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-9",
+        "ar": "التَّوْفِيق",
+        "tr": "at-tawfīq",
+        "en": "success; good fortune",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-10",
+        "ar": "خَطِيبَة",
+        "tr": "khaṭība",
+        "en": "fiancée",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-11",
+        "ar": "إِلَى اللِّقَاءِ",
+        "tr": "ilā al-liqāʾ",
+        "en": "see you",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-12",
+        "ar": "مُمَارَسَة الرِّيَاضَة",
+        "tr": "mumārasat ar-riyāḍa",
+        "en": "exercising",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      },
+      {
+        "id": "supp-ch22-31-small-talk-13",
+        "ar": "لَا مُشْكِلَة",
+        "tr": "lā mushkila",
+        "en": "no problem",
+        "source": "MoSA FAST supplementary",
+        "kind": "supplemental"
+      }
+    ]
+  }
+]);
