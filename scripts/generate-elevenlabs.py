@@ -130,16 +130,33 @@ def main():
         else:
             records.setdefault(role,{}).pop(text,None)
             pending.append((role,text,rel))
+    # For larger lesson releases, process a deterministic prefix within the existing
+    # per-run guard. A subsequent run resumes from validated files, never regenerating
+    # earlier recordings. Do not request oversized individual clips.
+    total_pending=len(pending)
+    total_chars=sum(len(text) for _,text,_ in pending)
+    if any(len(text)>CAP for _,text,_ in pending):
+        raise RuntimeError("Safety guard: an individual clip exceeds the character budget. No speech was generated.")
+    if total_chars>CAP:
+        batch=[]
+        planned=0
+        for item in pending:
+            length=len(item[1])
+            if planned+length>CAP:
+                break
+            batch.append(item)
+            planned+=length
+        pending=batch
+        print(f"Batch limit: {len(pending)} of {total_pending} missing clips selected; the remaining clips require another run.")
     chars=sum(len(text) for _,text,_ in pending)
-    if chars>CAP:
-        raise RuntimeError(f"Safety guard: {chars} characters exceed the {CAP} character budget. No speech was generated.")
-    print(f"New audio: {len(pending)} clips / {chars} input characters; {len(targets)-len(pending)} existing clips reused.")
+    print(f"New audio: {len(pending)} clips / {chars} input characters; {len(targets)-total_pending} existing clips reused.")
     # No automatic retries: a failed request may still be billable. Preserve validated clips on failure.
     spent=0
     save(records)
     for i,(role,text,rel) in enumerate(pending,1):
         if spent+len(text)>CAP:
-            raise RuntimeError("Character/credit guard reached; rerun to resume.")
+            print(f"Character/credit guard reached: {i-1} clips saved this run; {total_pending-(i-1)} still pending. Rerun the workflow to resume.")
+            return
         raw,headers=request("/v1/text-to-speech/"+urllib.parse.quote(voices[role],safe="")+"?output_format=mp3_44100_128",
                       {"text":text,"model_id":MODEL,"language_code":"ar","voice_settings":SETTINGS})
         file=ROOT/rel
@@ -153,7 +170,11 @@ def main():
         try: spent+=max(len(text),int(count)) if count else len(text)
         except ValueError: spent+=len(text)
         print(f"Saved {i}/{len(pending)} ({role})",flush=True)
-    print(f"Complete: {len(targets)} unique role/text recordings ready. API input character guard accounted for {spent} units.")
+    remaining=total_pending-len(pending)
+    if remaining:
+        print(f"Batch complete: {len(pending)} newly validated recordings, {remaining} remaining. Rerun the workflow to resume. API input character guard accounted for {spent} units.")
+    else:
+        print(f"Complete: {len(targets)} unique role/text recordings ready. API input character guard accounted for {spent} units.")
 
 if __name__=="__main__":
     try: main()
