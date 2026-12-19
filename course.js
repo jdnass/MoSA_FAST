@@ -179,6 +179,125 @@ window.MOSA_LESSONS=[
  ]
 },
 {
+ id:"taxi-rideshare",title:"Taxi & Rideshare",arabic:"سَيَّارَاتُ الْأُجْرَةِ وَتَطْبِيقَاتُ النَّقْلِ",other:"Man",role:"Driver",partnerVoice:"male",
+ note:"Fares, distances, and journey times in these dialogues are fictional practice examples.",
+ sections:[
+ {...sub("Finding a taxi","الْبَحْثُ عَنْ سَيَّارَةِ أُجْرَةٍ",[
+  J("لَوْ سَمَحْتَ، أَيْنَ مَوْقِفُ سَيَّارَاتِ الْأُجْرَةِ؟","Excuse me, where is the taxi stand?"),
+  M("خَارِجَ الْمَطَارِ، بِالْقُرْبِ مِنَ الْمَدْخَلِ الرَّئِيسِيِّ.","Outside the airport, near the main entrance."),
+  J("هَلْ هُنَاكَ سَيَّارَاتُ أُجْرَةٍ مُتَاحَةٌ الْآنَ؟","Are there any taxis available now?"),
+  M("نَعَمْ، هُنَاكَ عِدَّةُ سَيَّارَاتٍ تَنْتَظِرُ فِي الْخَارِجِ.","Yes, several cars are waiting outside."),
+  J("شُكْرًا جَزِيلًا!","Thank you very much!")
+ ]),role:"Airport employee"},
+ {...sub("Negotiating the fare","التَّفَاوُضُ عَلَى الْأُجْرَةِ",[
+  J("كَمْ تُكَلِّفُ الرِّحْلَةُ إِلَى هَذَا الْفُنْدُقِ؟","How much does the ride to this hotel cost?"),
+  M("خَمْسَةَ عَشَرَ دِينَارًا.","Fifteen dinars."),
+  J("هَلْ يَعْمَلُ الْعَدَّادُ؟","Is the meter working?"),
+  M("نَعَمْ، لَكِنَّ الْأُجْرَةَ مِنَ الْمَطَارِ ثَابِتَةٌ.","Yes, but the fare from the airport is fixed."),
+  J("هَلْ يُمْكِنُكَ أَنْ تُخَفِّضَ السِّعْرَ قَلِيلًا؟","Can you lower the price a little?"),
+  M("لِلْأَسَفِ، لَا.","Unfortunately, no."),
+  J("هَلْ هُنَاكَ رُسُومٌ إِضَافِيَّةٌ؟","Are there any additional fees?"),
+  M("لَا، السِّعْرُ يَشْمَلُ كُلَّ شَيْءٍ.","No, the price includes everything."),
+  J("حَسَنًا، هَيَّا بِنَا.","Alright, let's go.")
+ ]),role:"Driver"},
+ {...sub("Using Uber","اِسْتِخْدَامُ تَطْبِيقِ أُوبَر",[
+  M("مَرْحَبًا، هَلْ أَنْتَ جِيمْس؟","Hello, are you James?"),
+  J("نَعَمْ، حَجَزْتُ رِحْلَةً عَبْرَ التَّطْبِيقِ.","Yes, I booked a ride through the app."),
+  M("أَيْنَ تَنْتَظِرُ الْآنَ؟","Where are you waiting now?"),
+  J("أَنَا عِنْدَ نُقْطَةِ الاِلْتِقَاءِ، بِالْقُرْبِ مِنَ الْبَوَّابَةِ الثَّالِثَةِ.","I'm at the meeting point, near gate three."),
+  M("حَسَنًا، سَأَصِلُ بَعْدَ دَقِيقَتَيْنِ.","Alright, I'll arrive in two minutes."),
+  J("مَا رَقْمُ لَوْحَةِ سَيَّارَتِكَ؟","What is your license plate number?"),
+  M("يُمْكِنُكَ التَّحَقُّقُ مِنَ الرَّقْمِ فِي التَّطْبِيقِ.","You can check the number in the app."),
+  J("حَسَنًا. هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي فِي حَمْلِ حَقَائِبِي؟","Alright. Can you help me carry my luggage?"),
+  M("طَبْعًا.","Of course.")
+ ]),role:"Driver"},
+ {...sub("Giving directions","إِعْطَاءُ التَّوْجِيهَاتِ",[
+  M("أَيْنَ الْفُنْدُقُ بِالضَّبْطِ؟","Where exactly is the hotel?"),
+  J("اِسْتَمِرَّ إِلَى الْأَمَامِ، ثُمَّ اِنْعَطِفْ يَمِينًا عِنْدَ التَّقَاطُعِ الْقَادِمِ.","Continue straight, then turn right at the next intersection."),
+  M("بَعْدَ إِشَارَةِ الْمُرُورِ؟","After the traffic light?"),
+  J("نَعَمْ، الْفُنْدُقُ عَلَى الْيَسَارِ، مُقَابِلَ الْبَنْكِ.","Yes, the hotel is on the left, opposite the bank."),
+  M("هَلْ أُوقِفُ السَّيَّارَةَ هُنَا؟","Should I stop the car here?"),
+  J("أَبْعَدَ قَلِيلًا، لَوْ سَمَحْتَ، أَمَامَ الْمَدْخَلِ الرَّئِيسِيِّ.","A little further, please, in front of the main entrance.")
+ ]),role:"Driver"},
+ {...sub("During the journey","أَثْنَاءَ الرِّحْلَةِ",[
+  J("كَمْ يَبْعُدُ الْفُنْدُقُ عَنِ الْمَطَارِ؟","How far is the hotel from the airport?"),
+  M("حَوَالَيْ عِشْرِينَ كِيلُومِتْرًا.","About twenty kilometers."),
+  J("كَمْ تَسْتَغْرِقُ الرِّحْلَةُ؟","How long does the journey take?"),
+  M("حَوَالَيْ ثَلَاثِينَ دَقِيقَةً، لَكِنْ هُنَاكَ ازْدِحَامٌ مُرُورِيٌّ شَدِيدٌ الْيَوْمَ.","About thirty minutes, but there is heavy traffic today."),
+  J("هَلْ هُنَاكَ طَرِيقٌ بَدِيلٌ؟","Is there an alternative route?"),
+  M("نَعَمْ، يُمْكِنُنَا أَنْ نَسْلُكَ الطَّرِيقَ السَّرِيعَ.","Yes, we can take the highway."),
+  J("هَلْ سَيَكُونُ ذَلِكَ أَسْرَعَ؟","Will that be faster?"),
+  M("نَعَمْ، أَظُنُّ ذَلِكَ.","Yes, I think so.")
+ ]),role:"Driver"},
+ {...sub("Arriving at the hotel","الْوُصُولُ إِلَى الْفُنْدُقِ",[
+  M("لَقَدْ وَصَلْنَا.","We have arrived."),
+  J("هَلْ يُمْكِنُنِي أَنْ أَدْفَعَ بِبِطَاقَةِ ائْتِمَانٍ؟","Can I pay by credit card?"),
+  M("لِلْأَسَفِ، لَا أَقْبَلُ إِلَّا النَّقْدَ.","Unfortunately, I only accept cash."),
+  J("مَعِي عِشْرُونَ دِينَارًا. هَلْ عِنْدَكَ الْبَاقِي؟","I have twenty dinars. Do you have the change?"),
+  M("نَعَمْ، طَبْعًا.","Yes, of course."),
+  J("هَلْ يُمْكِنُكَ أَنْ تُعْطِيَنِي إِيصَالًا، لَوْ سَمَحْتَ؟","Could you give me a receipt, please?"),
+  M("بِالتَّأْكِيدِ. سَأُخْرِجُ حَقَائِبَكَ مِنْ صُنْدُوقِ السَّيَّارَةِ.","Certainly. I'll take your luggage out of the trunk."),
+  J("شُكْرًا جَزِيلًا!","Thank you very much!")
+ ]),role:"Driver"}
+ ],
+ core:[
+ V("remaining-a1-taxi","سَيَّارَة أُجْرَة","taxi","sayyārat ujra","Remaining A1"),
+ V("remaining-a1-driver","سَائِق","driver","sāʾiq","Remaining A1"),
+ V("remaining-a2-available","مُتَاح","available","mutāḥ","Remaining A2"),
+ V("remaining-a1-main","رَئِيسِيّ","main","raʾīsiyy","Remaining A1"),
+ V("mango-c7-4","يُكَلِّفُ","costs","yukallifu","Mango MSA · Ch. 7"),
+ V("remaining-a2-reduce","أُقَلِّلُ / أُخَفِّضُ","I reduce","uqallilu / ukhaffiḍu","Remaining A2"),
+ V("ak2-c7-13","أَشْمَلُ","I include, encompass","ashmalu","Al-Kitaab Part 2 · Ch. 7"),
+ V("remaining-a2-app","تَطْبِيق","app","taṭbīq","Remaining A2"),
+ V("remaining-a1-wait","أَنْتَظِرُ","I wait","antaẓiru","Remaining A1"),
+ V("remaining-a1-check","أَتَحَقَّقُ مِنْ","I check","ataḥaqqaqu min","Remaining A1"),
+ V("remaining-a1-carry","أَحْمِلُ","I carry","aḥmilu","Remaining A1"),
+ V("remaining-a2-continue","أَسْتَمِرُّ","I continue","astamirru","Remaining A2"),
+ V("mango-c10-10","أَنْعَطِفُ","I turn","anʿaṭifu","Mango MSA · Ch. 10"),
+ V("mango-c10-22","تَقاطُع","intersection","taqāṭuʿ","Mango MSA · Ch. 10"),
+ V("remaining-a1-opposite","مُقَابِل","opposite","muqābil","Remaining A1"),
+ V("ak2-c6-28","أُوقِفُ","I stop something or someone","ūqifu","Al-Kitaab Part 2 · Ch. 6"),
+ V("mango-c10-23","كَمْ يَبْعُدُ؟","how far","kam yabʿudu?","Mango MSA · Ch. 10"),
+ V("remaining-a2-alternative","بَدِيل","alternative","badīl","Remaining A2"),
+ V("mango-c20-9","الطَّرِيق السَّرِيع","the highway","aṭ-ṭarīq as-sarīʿ","Mango MSA · Ch. 20"),
+ V("ak2-c3-39","أَقْبَلُ","I accept","aqbalu","Al-Kitaab Part 2 · Ch. 3"),
+ V("madina-book2-200","نَقْد","money, cash","naqd","Madina Book 2"),
+ V("madina-book1-5","مَطَار","airport","maṭār","Madina Book 1"),
+ V("ak-c11-22","فُنْدُق","hotel","funduq","Al-Kitaab Part 1 · Ch. 11"),
+ V("madina-book1-14","حَقِيبَة","bag, case","ḥaqība","Madina Book 1"),
+ V("mango-c13-19","رِحْلَة","trip","riḥla","Mango MSA · Ch. 13"),
+ V("remaining-a2-gate","بَوَّابَة","gate","bawwāba","Remaining A2"),
+ V("remaining-a2-forward","إِلَى الْأَمَام","forward","ilā l-amām","Remaining A2"),
+ V("mango-c3-3","أَظُنُّ","I think","aẓunnu","Mango MSA · Ch. 3"),
+ V("remaining-a1-box","صُنْدُوق","box","ṣundūq","Remaining A1")
+ ],
+ supplemental:[
+ S("مَوْقِف سَيَّارَات الْأُجْرَة","mawqif sayyārāt al-ujra","Taxi stand"),
+ S("مَدْخَل","madkhal","Entrance"),
+ S("أُجْرَة","ujra","Fare"),
+ S("عَدَّاد","ʿaddād","Meter (device)"),
+ S("ثَابِت","thābit","Fixed; stable"),
+ S("أُفَاوِضُ","ufāwiḍu","I negotiate"),
+ S("نُقْطَة الاِلْتِقَاء","nuqṭat al-iltiqāʾ","Meeting point"),
+ S("لَوْحَة السَّيَّارَة","lawḥat as-sayyāra","License plate"),
+ S("إِشَارَة الْمُرُور","ishārat al-murūr","Traffic light"),
+ S("اِزْدِحَام مُرُورِيّ","izdiḥām murūriyy","Traffic congestion"),
+ S("يَسْتَغْرِقُ","yastaghriqu","It takes (time)"),
+ S("أَسْلُكُ","asluku","I take; follow (a route)"),
+ S("أَدْفَعُ","adfaʿu","I pay"),
+ S("الْبَاقِي","al-bāqī","Change; the remainder"),
+ S("أُخْرِجُ","ukhriju","I take something out"),
+ S("صُنْدُوق السَّيَّارَة","ṣundūq as-sayyāra","Car trunk"),
+ {"ar":"أَحْجِزُ","tr":"aḥjizu","en":"I reserve; I book","source":"Supplementary · Introduced in Customs","id":"supp-customs-9","kind":"supplemental"},
+ {"ar":"بِطَاقَة ائْتِمَان","tr":"biṭāqat iʾtimān","en":"Credit card","source":"Supplementary · Introduced in Customs","id":"supp-credit-card","kind":"supplemental"},
+ {"ar":"أَمْتِعَة","tr":"amtiʿa","en":"Luggage","source":"Supplementary · Introduced in Customs","id":"supp-customs-20","kind":"supplemental"},
+ {"ar":"دِينَار","tr":"dīnār","en":"Dinar","source":"Supplementary · Introduced in Currency Exchange","id":"supp-exchange-6","kind":"supplemental"},
+ {"ar":"رَسْم","tr":"rasm","en":"Fee","source":"Supplementary · Introduced in Currency Exchange","id":"supp-exchange-9","kind":"supplemental"},
+ {"ar":"رُسُوم","tr":"rusūm","en":"Fees","source":"Supplementary · Introduced in Currency Exchange","id":"supp-exchange-10","kind":"supplemental"},
+ {"ar":"إِيصَال","tr":"īṣāl","en":"Receipt","source":"Supplementary · Introduced in Currency Exchange","id":"supp-exchange-18","kind":"supplemental"}
+ ]
+},
+{
  id:"exchange",title:"At the currency exchange",arabic:"عِنْدَ مَكْتَبِ الصِّرَافَةِ",other:"Woman",role:"Currency exchange clerk",partnerVoice:"female",
  core:window.MOSA_CORE[1],
  note:"The exchange rate and fees in this dialogue are fictional practice examples.",
@@ -260,5 +379,5 @@ window.MOSA_LESSONS=[
 ];
 window.MOSA_LESSONS.forEach(lesson=>{
   lesson.core=lesson.core.map((x,j)=>({...x,id:x.id??`core-${lesson.id}-${j}`,source:x.id?x.source:"MoSA FAST · "+lesson.title,kind:"core"}));
-  lesson.supplemental=lesson.supplemental.map((x,j)=>({...x,id:x.ar==="بِطَاقَة ائْتِمَان"?"supp-credit-card":`supp-${lesson.id}-${j}`,kind:"supplemental"}));
+  lesson.supplemental=lesson.supplemental.map((x,j)=>({...x,id:(lesson.id==="taxi-rideshare"&&x.id)||(x.ar==="بِطَاقَة ائْتِمَان"?"supp-credit-card":`supp-${lesson.id}-${j}`),kind:"supplemental"}));
 });

@@ -26,7 +26,7 @@ const sectionIndex=()=>Math.min(lesson().sections.length-1,Math.max(0,+state.sec
 const completionKey=(l,i)=>l.id+":"+i;
 const lessonDone=l=>l.sections.filter((s,i)=>state.completed[completionKey(l,i)]).length;
 const label=l=>l.id==="customs"?"Customs":l.id==="exchange"?"Currency exchange":l.title;
-const partner=l=>l.id==="exchange"?"Exchange clerk":l.role;
+const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
 const voiceFor=(l,m)=>m.speaker==="james"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
@@ -70,7 +70,7 @@ function renderLesson(){
  const l=lesson(),i=sectionIndex(),s=l.sections[i];
  main.innerHTML='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></header><div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat">'+s.lines.map((m,lineIndex)=>{
    const mine=m.speaker==="james";
-   return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
+   return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l,s)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
  }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div>';
  renderLessonFooter();
  updateLessonPlaybackUI();
