@@ -23,3 +23,6 @@ dialog{border:1px solid var(--line);background:white;color:var(--ink);border-rad
 .message.mine.playing .bubble{outline-color:#2864cc}
 @media(max-width:380px){.lesson-playback{padding:10px;gap:7px}.lesson-playback-button{padding:9px;font-size:12px}.lesson-playback-options select{font-size:13px;padding:8px}}
 .lesson-playback.is-playing{position:sticky;top:68px;z-index:3;box-shadow:0 4px 14px #172c4715}
+
+/* Standalone supplemental sentence exercises, without speaker labels or dialogue bubbles. */
+.sentence-list{padding:0;gap:0;overflow:hidden}.sentence-list .sentence{padding:14px;gap:8px;align-items:stretch}.sentence-list .sentence+.sentence{border-top:1px solid var(--line)}.sentence-list .bubble{max-width:none;width:100%;background:transparent;padding:0;border-radius:0}.sentence-list .message-en{color:var(--ink);opacity:.9}.sentence-list .bubble-tools{margin:0;justify-content:flex-end}.sentence-list .message.playing{background:#f4f8ff}.sentence-list .message.playing .bubble{outline:0}.sentence-list .message.playing .arabic-text{color:var(--blue-dark)}
