@@ -1,7 +1,7 @@
 "use strict";
 const PREFIX = "mosa-fast-pwa-";
-const CACHE = PREFIX + "elevenlabs-895b33e0b30f";
-const SHELL = ["./","./index.html","./styles.css?v=lesson-playback-v1","./app.js?v=taxi-rideshare-v1","./audio-map.js?v=audio-895b33e0b30f","./core.js?v=threads-v3","./course.js?v=chapters7-11-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
+const CACHE = PREFIX + "elevenlabs-a2c82266ea7c";
+const SHELL = ["./","./index.html","./styles.css?v=lesson-playback-v1","./app.js?v=taxi-rideshare-v1","./audio-map.js?v=audio-a2c82266ea7c","./core.js?v=threads-v3","./course.js?v=chapters7-11-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 const scoped = url => url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(asset=>new Request(new URL(asset,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting()));
