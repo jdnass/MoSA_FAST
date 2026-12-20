@@ -378,7 +378,7 @@ function closeSheet(){if(dialog.open)dialog.close();sheetType=""}
 function updateFilterCount(){const target=document.getElementById("filtered-count");if(target)target.textContent=deckWords().length}
 function render(){renderShell();if(state.view==="vocabulary")renderVocab();else renderLesson()}
 let talking=null,player=null,queue=[],queueIndex=0,queueTimer=null,lessonRun=null;
-function recordingPath(ar,voice){return window.MOSA_FAST_AUDIO?.[voice]?.[ar]||null}
+function recordingPath(ar,voice){return window.MOSA_FAST_AUDIO?.[voice]?.[ar]||(voice==="vocab"?window.MOSA_REUSED_VOCAB?.[ar]:null)||null}
 function stopAudio(lessonMessage="Playback stopped."){
  const wasLesson=!!lessonRun;lessonRun=null;
  clearTimeout(queueTimer);queueTimer=null;queue=[];queueIndex=0;

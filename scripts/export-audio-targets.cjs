@@ -12,6 +12,8 @@ require("../chapters-61-64.js");
 const scopes = new Set(["conversations","all","verify"]);
 const scope = process.argv[2] || "conversations";
 if (!scopes.has(scope)) throw new Error("Unknown generation scope");
+// These exact vocabulary matches already have immutable MoSA recordings; never bill for them again.
+if(scope==="all") require("../mosa-vocab-reuse.js");
 const targets = [];
 for(const l of MOSA_LESSONS) {
   for(const s of l.sections) {
@@ -23,7 +25,7 @@ for(const l of MOSA_LESSONS) {
     }
   }
   if(scope==="all"){
-    for(const w of [...l.core,...l.supplemental]) targets.push({role:"vocab",text:w.ar});
+    for(const w of [...l.core,...l.supplemental]) if(!global.MOSA_REUSED_VOCAB?.[w.ar]) targets.push({role:"vocab",text:w.ar});
   }
 }
 const unique=[...new Map(targets.map(t=>[JSON.stringify([t.role,t.text]),t])).values()];
