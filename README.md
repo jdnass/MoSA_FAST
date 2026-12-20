@@ -17,3 +17,6 @@ Chapters 32–60 alternate the partner voice (Salma, Faseeh, Salma, Faseeh, etc.
 
 ## Vocabulary coverage expansion — Chapters 1–10
 The append-only coverage file adds 20 sublessons (157 new lines) and 299 Standard card placements. Original lesson sections, text, roles, vocabulary cards and audio mappings are unchanged. Each new line records its intended original MoSA source IDs; additional contextual cards are from reviewed pre-existing sentences. The existing conversations-only audio exporter includes these new lines and leaves recordings already mapped to their original role/text keys intact.
+
+## Vocabulary coverage expansion — Chapters 11–30
+Adds 40 sublessons (226 lines) in the existing chapters, with 356 additional Standard card placements. Original sections, lesson voice settings and existing audio mappings are preserved. Each line records its intended original MoSA vocabulary IDs. The conversations-only audio exporter includes these lines and continues to reuse already mapped recordings.
