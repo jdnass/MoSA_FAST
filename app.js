@@ -59,10 +59,221 @@ function renderShell(){
 }
 const toggleButton=(name,label,on)=>'<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'">'+esc(label)+'</button>';
 function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play ElevenLabs audio">'+icon("volume")+'</button>'}
-const subjectIcons={"arabic-language":"🗣️","taxi-rideshare":"🚕","hotel":"🏨","restaurants-cafes":"🍽️","directions":"🧭","numbers-measurements":"🔢","time":"⏰","safety":"🛟","pharmacy":"💊","hospital":"🏥","police-lost-property":"👮","airport-flying":"✈️","train-station":"🚆","bus-station":"🚌","traffic-road-signs":"🚦","technology":"💻","phone-appointments":"📞","banking-personal-finances":"🏦","grocery-shopping":"🛒","clothing-shopping":"👕","souvenir-shopping":"🎁","tourism-travel":"🗺️","the-weather":"🌤️","city-activities":"🎭","nature-activities":"🏞️","barber":"💈","sending-package-mail":"📦","natural-disasters":"🌪️","small-talk":"💬"};
-const threadIcon=l=>l.id==="exchange"?icon("money"):l.id==="customs"?icon("passport"):l.icon||subjectIcons[l.id]?'<span class="subject-emoji" aria-hidden="true">'+esc(l.icon||subjectIcons[l.id])+'</span>':icon("book");
+// Matching line artwork and tinted tile for every lesson, including older chapters.
+const chapterIcons={
+  "arabic-language": [
+    "purple",
+    "<path d=\"M20 11.5a8 8 0 0 1-8 8H7l-4 2v-6a8 8 0 1 1 17-4Z\"/><path d=\"M9 14h4a2 2 0 0 0 2-2V8M9 10h.01\"/>"
+  ],
+  "customs": [
+    "blue",
+    "passport"
+  ],
+  "exchange": [
+    "green",
+    "money"
+  ],
+  "taxi-rideshare": [
+    "red",
+    "<path d=\"M5 11 7 6h10l2 5M9 6V3h6v3\"/><rect x=\"3\" y=\"11\" width=\"18\" height=\"7\" rx=\"2\"/><path d=\"M5 18v3m14-3v3M7 14h1m8 0h1\"/>"
+  ],
+  "hotel": [
+    "purple",
+    "<path d=\"M3 21V4h18v17M1 21h22M7 8h2m6 0h2M7 12h2m6 0h2M9 21v-5h6v5\"/>"
+  ],
+  "restaurants-cafes": [
+    "orange",
+    "<path d=\"M4 3v7a3 3 0 0 0 6 0V3M7 3v18M17 3c-3 3-4 6-4 10h4m0-10v18\"/>"
+  ],
+  "directions": [
+    "teal",
+    "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m16 8-2 6-6 2 2-6 6-2Z\"/>"
+  ],
+  "numbers-measurements": [
+    "indigo",
+    "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M7 7h10M7 11h2m3 0h2m3 0h.01M7 15h2m3 0h2m3 0h.01M7 18h2m3 0h2m3 0h.01\"/>"
+  ],
+  "time": [
+    "blue",
+    "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 6v6l4 2\"/>"
+  ],
+  "safety": [
+    "red",
+    "<path d=\"M12 2 4 5v6c0 5.2 3.1 8.6 8 11 4.9-2.4 8-5.8 8-11V5Z\"/><path d=\"m8.5 12 2.5 2.5 5-5\"/>"
+  ],
+  "pharmacy": [
+    "green",
+    "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M8 5V3h8v2m-7 8h6m-3-3v6\"/>"
+  ],
+  "hospital": [
+    "red",
+    "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M9 7h6m-3-3v6M7 14h2m6 0h2M10 21v-4h4v4\"/>"
+  ],
+  "police-lost-property": [
+    "blue",
+    "<path d=\"M12 3 4 6v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6Z\"/><path d=\"m12 7 1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4L9.4 15l.5-3-2.2-2.1 3-.4Z\"/>"
+  ],
+  "airport-flying": [
+    "indigo",
+    "<path d=\"m22 2-8 3-4 6-6-1-2 2 7 3 3 7 2-2-1-6 6-4 3-8Z\"/>"
+  ],
+  "train-station": [
+    "teal",
+    "<rect x=\"5\" y=\"3\" width=\"14\" height=\"16\" rx=\"4\"/><path d=\"M5 11h14M12 3v8M8 19l-3 3m11-3 3 3M8 15h.01m8 0h.01\"/>"
+  ],
+  "bus-station": [
+    "orange",
+    "<rect x=\"4\" y=\"3\" width=\"16\" height=\"16\" rx=\"3\"/><path d=\"M4 7h16M4 13h16M7 19v2m10-2v2M7 16h.01m10 0h.01\"/>"
+  ],
+  "traffic-road-signs": [
+    "red",
+    "<rect x=\"8\" y=\"2\" width=\"8\" height=\"20\" rx=\"3\"/><circle cx=\"12\" cy=\"6\" r=\"1.4\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\"/><circle cx=\"12\" cy=\"18\" r=\"1.4\"/>"
+  ],
+  "technology": [
+    "blue",
+    "<rect x=\"4\" y=\"3\" width=\"16\" height=\"13\" rx=\"2\"/><path d=\"m4 16-2 4h20l-2-4M9 20h6\"/>"
+  ],
+  "phone-appointments": [
+    "purple",
+    "<path d=\"M6 3 3 6c0 8 7 15 15 15l3-3-4-4-3 2a14 14 0 0 1-6-6l2-3Z\"/>"
+  ],
+  "banking-personal-finances": [
+    "green",
+    "<path d=\"m2 8 10-5 10 5H2Zm2 13h16M6 10v9m6-9v9m6-9v9\"/>"
+  ],
+  "grocery-shopping": [
+    "teal",
+    "<path d=\"M3 3h2l3 12h11l3-8H6\"/><circle cx=\"9\" cy=\"19\" r=\"1.5\"/><circle cx=\"18\" cy=\"19\" r=\"1.5\"/>"
+  ],
+  "clothing-shopping": [
+    "purple",
+    "<path d=\"m8 4-6 4 3 4 3-2v11h8V10l3 2 3-4-6-4a4 4 0 0 1-8 0Z\"/>"
+  ],
+  "souvenir-shopping": [
+    "pink",
+    "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 12v9h14v-9M12 8v13\"/><path d=\"M12 8C5 8 5 2 8 3c2 0 4 5 4 5Zm0 0c7 0 7-6 4-5-2 0-4 5-4 5Z\"/>"
+  ],
+  "tourism-travel": [
+    "blue",
+    "<path d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15\"/>"
+  ],
+  "the-weather": [
+    "orange",
+    "<path d=\"M6 14a5 5 0 1 1 7-7M6 2v1M2 7h1M13 3l1-1M3 14l-1 1\"/><path d=\"M9 19a4 4 0 0 1 0-8 5 5 0 0 1 9 1 3.5 3.5 0 1 1 1 7H9Z\"/>"
+  ],
+  "city-activities": [
+    "purple",
+    "<path d=\"M3 4h18v17H3zM3 9h18M7 4v5m10-5v5\"/><path d=\"m10 12 5 3-5 3z\"/>"
+  ],
+  "nature-activities": [
+    "green",
+    "<path d=\"m2 20 7-12 4 6 3-5 6 11ZM6 13l3-5 3 5\"/><circle cx=\"18\" cy=\"5\" r=\"2\"/>"
+  ],
+  "barber": [
+    "red",
+    "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"m8 8 13 13M8 16 21 3m-9 9 1 1\"/>"
+  ],
+  "sending-package-mail": [
+    "orange",
+    "<path d=\"m3 7 9-4 9 4v10l-9 4-9-4V7Zm0 0 9 4 9-4m-9 4v10M7 5l9 4\"/>"
+  ],
+  "natural-disasters": [
+    "indigo",
+    "<path d=\"M3 5h14a2 2 0 1 1 0 4M2 12h18a2 2 0 1 0-2-2M4 16h12a2 2 0 1 1-2 2M7 20h5\"/>"
+  ],
+  "small-talk": [
+    "teal",
+    "<path d=\"M3 4h14a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-7l-5 4v-4H3Z\"/><path d=\"M7 8h9m-9 3h5\"/>"
+  ],
+  "family-relationships": [
+    "pink",
+    "<circle cx=\"8\" cy=\"7\" r=\"3\"/><circle cx=\"17\" cy=\"8\" r=\"2.5\"/><path d=\"M3 20v-3a5 5 0 0 1 10 0v3Zm11 0h7v-3a4 4 0 0 0-7-2\"/>"
+  ],
+  "describing-people": [
+    "blue",
+    "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21v-2a8 8 0 0 1 16 0v2z\"/>"
+  ],
+  "hobbies-fitness": [
+    "orange",
+    "<path d=\"M7 8v8m10-8v8M3 10v4m18-4v4M7 12h10M3 12h4m10 0h4\"/><rect x=\"4\" y=\"7\" width=\"3\" height=\"10\" rx=\"1\"/><rect x=\"17\" y=\"7\" width=\"3\" height=\"10\" rx=\"1\"/>"
+  ],
+  "daily-routines-household-chores": [
+    "teal",
+    "<path d=\"M3 11 12 3l9 8M5 10v11h14V10\"/><path d=\"m9 15 2 2 4-4\"/>"
+  ],
+  "hygiene": [
+    "blue",
+    "<path d=\"M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11Z\"/><path d=\"M9 15a3 3 0 0 0 3 3M20 3v4m-2-2h4\"/>"
+  ],
+  "visiting-friends-hospitality": [
+    "orange",
+    "<path d=\"M3 11 12 3l9 8M5 10v11h14V10\"/><path d=\"M12 18l-3-3a2 2 0 0 1 3-3 2 2 0 0 1 3 3Z\"/>"
+  ],
+  "feelings-opinions-decisions": [
+    "pink",
+    "<path d=\"M12 21 4 13C-1 7 6 1 12 7c6-6 13 0 8 6z\"/><path d=\"m8 12 2 2 5-5\"/>"
+  ],
+  "holidays-celebrations": [
+    "purple",
+    "<path d=\"m3 21 5-14 9 9-14 5ZM10 10l3-6m2 9 6-3M18 3v4m-2-2h4M21 17h.01\"/>"
+  ],
+  "prayer-religion": [
+    "green",
+    "<path d=\"M3 21h18M6 21v-8a6 6 0 0 1 12 0v8M12 3v4M9 21v-4h6v4\"/>"
+  ],
+  "ambitions": [
+    "indigo",
+    "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"m12 12 8-8m-4 0h4v4\"/>"
+  ],
+  "cooking-kitchen": [
+    "orange",
+    "<path d=\"M3 11h18v5a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-5Zm-2 2h2m18 0h2M5 8h14M12 8V5m-2-2h4\"/>"
+  ],
+  "renting-apartment": [
+    "blue",
+    "<path d=\"M3 11 12 3l9 8M5 10v11h14V10\"/><circle cx=\"12\" cy=\"13\" r=\"2\"/><path d=\"M12 15v3h2\"/>"
+  ],
+  "furnishing-home": [
+    "purple",
+    "<path d=\"M5 12V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4\"/><path d=\"M3 12h2v4h14v-4h2v7H3zM5 19v2m14-2v2\"/>"
+  ],
+  "home-repairs": [
+    "red",
+    "<path d=\"M15 3a6 6 0 0 0-7 8L3 16a3 3 0 0 0 4 4l5-5a6 6 0 0 0 8-7l-4 4-4-4Z\"/>"
+  ],
+  "zoo-animals": [
+    "green",
+    "<ellipse cx=\"6\" cy=\"8\" rx=\"2\" ry=\"3\"/><ellipse cx=\"11\" cy=\"5\" rx=\"2\" ry=\"3\"/><ellipse cx=\"16\" cy=\"6\" rx=\"2\" ry=\"3\"/><ellipse cx=\"20\" cy=\"10\" rx=\"2\" ry=\"3\"/><path d=\"M6 18c0-3 3-6 6-6s6 3 6 6c0 4-4 2-6 2s-6 2-6-2Z\"/>"
+  ],
+  "classroom-school": [
+    "teal",
+    "<rect x=\"3\" y=\"3\" width=\"18\" height=\"13\" rx=\"1\"/><path d=\"M7 7h10m-10 4h7M8 16l-2 5m10-5 2 5M12 16v5\"/>"
+  ],
+  "university": [
+    "indigo",
+    "<path d=\"m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 4 9 4 12 0v-5m4-2v7\"/>"
+  ],
+  "professional-career": [
+    "blue",
+    "<rect x=\"3\" y=\"7\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M8 7V4h8v3M3 12h18m-11 0v3h4v-3\"/>"
+  ],
+  "describing-office": [
+    "purple",
+    "<path d=\"M3 13h18v3H3zM5 16v5m14-5v5M6 13V4h12v9M10 10h4\"/>"
+  ],
+  "business-economics-investing": [
+    "green",
+    "<path d=\"M3 3v18h18M6 15l5-5 4 3 6-7m-5 0h5v5\"/>"
+  ]
+};
+const threadTheme=l=>chapterIcons[l.id]?.[0]||"blue";
+const threadIcon=l=>{
+ const art=chapterIcons[l.id]?.[1];
+ if(!art||art==="passport"||art==="money")return icon(art||"book");
+ return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+art+'</svg>';
+};
 function renderInbox(){
- main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+(l.id==="exchange"?"exchange":"")+'">'+threadIcon(l)+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
+ main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+threadTheme(l)+'">'+threadIcon(l)+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
 }
 function lessonPlaybackControls(){
  return '<div class="lesson-playback"><div class="lesson-playback-options"><label class="playback-scope-label" for="lesson-playback-scope">Playback range</label><select id="lesson-playback-scope" data-select="lesson-playback-scope"><option value="sublesson" '+(state.lessonPlaybackScope==="sublesson"?'selected':'')+'>Current sublesson</option><option value="lesson" '+(state.lessonPlaybackScope==="lesson"?'selected':'')+'>Entire lesson</option></select></div><button id="lesson-playback-button" class="btn primary lesson-playback-button" data-action="lesson-playback" aria-pressed="false">'+icon("play")+' Play audio</button><div id="lesson-playback-status" class="lesson-playback-status" role="status" aria-live="polite"></div></div>';
@@ -238,3 +449,4 @@ document.addEventListener("change",ev=>{
 document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=ev.target.value;flashIndex=0;flipped=false;renderVocabBody();updateFilterCount()}});
 if(location.hash==="#vocabulary")state.view="vocabulary";
 render();
+

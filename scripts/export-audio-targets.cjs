@@ -3,6 +3,7 @@ global.window=global;
 require("../core.js");
 require("../course.js");
 require("../chapters-32-41.js");
+require("../chapters-42-51.js");
 const scopes = new Set(["conversations","all","verify"]);
 const scope = process.argv[2] || "conversations";
 if (!scopes.has(scope)) throw new Error("Unknown generation scope");
@@ -22,3 +23,4 @@ for(const l of MOSA_LESSONS) {
 }
 const unique=[...new Map(targets.map(t=>[JSON.stringify([t.role,t.text]),t])).values()];
 process.stdout.write(JSON.stringify({scope,entries:targets.length,targets:unique}));
+
