@@ -14,3 +14,6 @@ The manually triggered **Generate MoSA FAST ElevenLabs audio** workflow validate
 
 Chapters 32–60 alternate the partner voice (Salma, Faseeh, Salma, Faseeh, etc.) by chapter, including supplemental sentence narration. The learner keeps the same voice. Dialogue examples are fictional or generalized for practice. All chapter inbox icons now use a single outline color with a corresponding pale tint, preserving the Customs and Currency exchange designs.
 
+
+## Vocabulary coverage expansion — Chapters 1–10
+The append-only coverage file adds 20 sublessons (157 new lines) and 299 Standard card placements. Original lesson sections, text, roles, vocabulary cards and audio mappings are unchanged. Each new line records its intended original MoSA source IDs; additional contextual cards are from reviewed pre-existing sentences. The existing conversations-only audio exporter includes these new lines and leaves recordings already mapped to their original role/text keys intact.

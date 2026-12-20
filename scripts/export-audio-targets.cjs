@@ -5,6 +5,7 @@ require("../course.js");
 require("../chapters-32-41.js");
 require("../chapters-42-51.js");
 require("../chapters-52-60.js");
+require("../coverage-01-10.js");
 const scopes = new Set(["conversations","all","verify"]);
 const scope = process.argv[2] || "conversations";
 if (!scopes.has(scope)) throw new Error("Unknown generation scope");
