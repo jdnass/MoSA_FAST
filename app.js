@@ -300,7 +300,11 @@ const chapterIcons={
   "politics-war": [
     "blue",
     "<path d=\"M2 9l10-6 10 6H2Zm3 12h14M5 18h14M7 10v8m5-8v8m5-8v8\"/>"
-  ]
+  ],
+  "sports-competitions": ["green", "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m12 7 4 3-1.5 4.5h-5L8 10l4-3ZM12 7V3m4 7 4-1m-5.5 5.5L17 20m-7.5-5.5L7 20M8 10 4 9\"/>"],
+  "literature-translation": ["purple", "<path d=\"M12 6c-3-2-7-2-10-1v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14M5 9h4m-4 4h4m6-4h4m-4 4h4\"/>"],
+  "grammar-in-context": ["orange", "<path d=\"M3 3h18v18H3zM7 8h10M7 12h6M7 16h10\"/><path d=\"m15 14 2-2\"/>"],
+  "dialect-recognition": ["pink", "<path d=\"M3 5h13v10H8l-5 4V5Zm14 4h4v11l-4-3h-5\"/><path d=\"M7 9h6m-6 3h4\"/>"]
 };
 const threadTheme=l=>chapterIcons[l.id]?.[0]||"blue";
 const threadIcon=l=>{

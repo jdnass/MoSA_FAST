@@ -7,6 +7,8 @@ require("../chapters-42-51.js");
 require("../chapters-52-60.js");
 require("../coverage-01-10.js");
 require("../coverage-11-30.js");
+require("../coverage-31-60.js");
+require("../chapters-61-64.js");
 const scopes = new Set(["conversations","all","verify"]);
 const scope = process.argv[2] || "conversations";
 if (!scopes.has(scope)) throw new Error("Unknown generation scope");
