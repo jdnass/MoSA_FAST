@@ -1,7 +1,7 @@
 "use strict";
 const PREFIX = "mosa-fast-pwa-";
-const CACHE = PREFIX + "elevenlabs-2b607122ae9a";
-const SHELL = ["./","./index.html","./styles.css?v=chapters52-60-v1","./app.js?v=chapters52-60-v1","./audio-map.js?v=audio-2b607122ae9a","./core.js?v=threads-v3","./course.js?v=chapters52-60-v1","./chapters-32-41.js?v=chapters52-60-v1","./chapters-42-51.js?v=chapters52-60-v1","./chapters-52-60.js?v=chapters52-60-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
+const CACHE = PREFIX + "elevenlabs-5d5a27861553";
+const SHELL = ["./","./index.html","./styles.css?v=chapters52-60-v1","./app.js?v=chapters52-60-v1","./audio-map.js?v=audio-5d5a27861553","./core.js?v=threads-v3","./course.js?v=chapters52-60-v1","./chapters-32-41.js?v=chapters52-60-v1","./chapters-42-51.js?v=chapters52-60-v1","./chapters-52-60.js?v=chapters52-60-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 const scoped = url => url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(asset=>new Request(new URL(asset,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting()));
