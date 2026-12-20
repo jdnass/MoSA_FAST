@@ -5240,8 +5240,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "أَعْمَلُ مُحَلِّلًا فِي شَرِكَةٍ اسْتِثْمَارِيَّةٍ.",
-            "en": "I work as an analyst at an investment company."
+            "ar": "أَعْمَلُ مُحَلِّلًا فِي شَرِكَةٍ كَبِيرَةٍ.",
+            "en": "I work as an analyst at a large company."
           },
           {
             "speaker": "other",
@@ -6640,8 +6640,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "نَدْرُسُ الْبُنُوكَ الْخَاصَّةَ فِي الْوِلَايَاتِ الْمُتَّحِدَةِ.",
-            "en": "We study private banks in the United States."
+            "ar": "نَدْرُسُ شَرِكَاتٍ فِي قِطَاعَاتٍ مُخْتَلِفَةٍ.",
+            "en": "We study companies in different industries."
           },
           {
             "speaker": "other",
@@ -6650,13 +6650,13 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "مِنْهُمْ أَفْرَادٌ وَجَامِعَاتٌ وَمُسْتَشْفَيَاتٌ.",
-            "en": "They include individuals, universities and hospitals."
+            "ar": "مِنْهُمْ شَرِكَاتٌ صَغِيرَةٌ وَأُخْرَى كَبِيرَةٌ.",
+            "en": "They include small and large companies."
           },
           {
             "speaker": "other",
-            "ar": "هَلْ تَلْتَقُونَ بِإِدَارَةِ الْبَنْكِ؟",
-            "en": "Do you meet with the bank's management?"
+            "ar": "هَلْ تَجْتَمِعُ بِإِدَارَةِ الشَّرِكَةِ؟",
+            "en": "Do you meet with the company's management?"
           },
           {
             "speaker": "james",

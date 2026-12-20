@@ -35,7 +35,7 @@ window.MOSA_LESSONS=[
  M("مَا الْمَصَادِرُ الَّتِي تَسْتَخْدِمُهَا؟","What resources are you using?"),
  J("أَقْرَأُ كُتُبًا جَامِعِيَّةً فِي الْغَالِبِ، لَكِنَّنِي أُمَارِسُ اللُّغَةَ مَعَ مُدَرِّسٍ أَحْيَانًا.","I am mostly reading college books, although I practice with a teacher sometimes."),
  M("مِنْ أَيْنَ مُدَرِّسُكَ؟","Where is your teacher from?"),
- J("مُدَرِّسِي لُبْنَانِيٌّ. هُوَ مُتَرْجِمٌ يَعْمَلُ مَعَ الْأُمَمِ الْمُتَّحِدَةِ.","My teacher is Lebanese. He is a translator who works with the United Nations."),
+ J("مُدَرِّسِي لُبْنَانِيٌّ، وَهُوَ يَعْمَلُ مُتَرْجِمًا أَيْضًا.","My teacher is Lebanese, and he also works as a translator."),
  M("كَيْفَ تُمَارِسُ الْعَرَبِيَّةَ؟","How do you practice Arabic?"),
  J("أُذَاكِرُ دُرُوسِي كُلَّ يَوْمٍ تَقْرِيبًا. أَحْفَظُ الْمُفْرَدَاتِ، وَأُشَاهِدُ مُسَلْسَلَاتٍ بِالْعَرَبِيَّةِ.","I review lessons almost every day. I memorize vocabulary words. I watch TV series in Arabic."),
  M("هَلْ تَسْتَطِيعُ أَنْ تَقْرَأَ بِالْعَرَبِيَّةِ؟","Can you read in Arabic?"),
@@ -45,10 +45,10 @@ window.MOSA_LESSONS=[
  ]),
  sub("Family origin","أَصْلُ الْعَائِلَةِ",[
  M("لِمَاذَا تَهْتَمُّ بِالْعَرَبِيَّةِ؟","Why are you interested in Arabic?"),
- J("أَنَا أَمْرِيكِيٌّ، لَكِنَّنِي مِنْ أَصْلٍ فِلَسْطِينِيٍّ. كَانَ جَدِّي مُهَاجِرًا فِلَسْطِينِيًّا.","I am American, but I am of Palestinian descent. My grandfather was a Palestinian immigrant."),
- M("مِنْ أَيْنَ فِي فِلَسْطِينَ؟","Where was he from in Palestine?"),
- J("سَكَنَ جَدِّي قَرِيبًا مِنْ مَدِينَةِ عَكَّا. وَفِيمَا بَعْدُ، دَرَسَ فِي الْجَامِعَةِ الْأَمْرِيكِيَّةِ فِي بَيْرُوتَ.","My grandfather lived near the city of Akka. Later, he studied at the American University of Beirut."),
- M("مَتَى هَاجَرَ إِلَى الْوِلَايَاتِ الْمُتَّحِدَةِ؟ إِلَى أَيِّ وِلَايَةٍ؟","When did he immigrate to the United States? Which state?"),
+ J("أَنَا أَمْرِيكِيٌّ، وَأَهْتَمُّ بِتَعَلُّمِ اللُّغَاتِ وَتَارِيخِ الْبُلْدَانِ.","I am American, and I am interested in learning languages and the history of countries."),
+ M("هَلْ وُلِدَ جَدُّكَ فِي الْوِلَايَاتِ الْمُتَّحِدَةِ؟","Was your grandfather born in the United States?"),
+ J("لَا، وُلِدَ فِي قَرْيَةٍ صَغِيرَةٍ، ثُمَّ هَاجَرَ إِلَى أَمْرِيكَا.","No, he was born in a small village, then immigrated to America."),
+ M("مَتَى هَاجَرَ إِلَى أَمْرِيكَا؟","When did he immigrate to America?"),
  J("فِي الْحَقِيقَةِ، لَا أَدْرِي.","I don’t know, actually.")
  ])
  ],
@@ -130,7 +130,7 @@ window.MOSA_LESSONS=[
  ]),
  sub("Finances and employment","الْمَالُ وَالْعَمَلُ",[
  M("مَا عَمَلُكَ؟","What do you do for work?"),J("أَعْمَلُ فِي شَرِكَةٍ.","I work at a company."),
- M("مَاذَا تَفْعَلُ الشَّرِكَةُ؟","What does the company do?"),J("نَشْتَرِي الْبُنُوكَ.","We buy banks."),
+ M("مَاذَا تَفْعَلُ الشَّرِكَةُ؟","What does the company do?"),J("نُقَدِّمُ خَدَمَاتٍ لِلشَّرِكَاتِ.","We provide services to companies."),
  M("هَلْ تَنْوِي أَنْ تَعْمَلَ هُنَا؟","Do you intend to work here?"),J("لَا، أَنَا هُنَا لِلسِّيَاحَةِ فَقَطْ.","No, I am here only for tourism."),
  M("كَمْ مَعَكَ مِنَ الْمَالِ؟","How much money do you have with you?"),J("مَعِي خَمْسُمِئَةِ دُولَارٍ نَقْدًا.","I have 500 dollars in cash.")
  ]),
@@ -280,7 +280,7 @@ window.MOSA_LESSONS=[
   J("حَسَنًا، هَيَّا بِنَا.","Alright, let's go.")
  ]),role:"Driver"},
  {...sub("Using Uber","اِسْتِخْدَامُ تَطْبِيقِ أُوبَر",[
-  M("مَرْحَبًا، هَلْ أَنْتَ جِيمْس؟","Hello, are you James?"),
+  M("مَرْحَبًا، هَلْ أَنْتَ الرَّاكِبُ؟","Hello, are you the passenger?"),
   J("نَعَمْ، حَجَزْتُ رِحْلَةً عَبْرَ التَّطْبِيقِ.","Yes, I booked a ride through the app."),
   M("أَيْنَ تَنْتَظِرُ الْآنَ؟","Where are you waiting now?"),
   J("أَنَا عِنْدَ نُقْطَةِ الاِلْتِقَاءِ، بِالْقُرْبِ مِنَ الْبَوَّابَةِ الثَّالِثَةِ.","I'm at the meeting point, near gate three."),
@@ -384,7 +384,7 @@ window.MOSA_LESSONS=[
   M("مَسَاءُ الْخَيْرِ. هَلْ لَدَيْكَ حَجْزٌ؟","Good evening. Do you have a reservation?"),
   J("نَعَمْ، حَجَزْتُ عَبْرَ الْإِنْتَرْنِتِ.","Yes, I made a reservation online."),
   M("بِاسْمِ مَنْ؟","Under what name?"),
-  J("جِيمْس نَسَّاب.","James Nassab."),
+  J("أَحْمَد عَلِيّ.","Ahmad Ali."),
   M("هَلْ يُمْكِنُنِي أَنْ أَرَى جَوَازَ سَفَرِكَ؟","May I see your passport?"),
   J("طَبْعًا. حَجَزْتُ غُرْفَةً مُزْدَوَجَةً لِمُدَّةِ خَمْسِ لَيَالٍ.","Of course. I reserved a double room for five nights."),
   M("هَذَا صَحِيحٌ. وَجْبَةُ الْفُطُورِ مَشْمُولَةٌ فِي الْحَجْزِ.","That's correct. Breakfast is included in your reservation.")
@@ -3936,8 +3936,8 @@ window.MOSA_LESSONS=[
         },
         {
           "speaker": "james",
-          "ar": "الْيَوْمُ الثَّلَاثَاءُ، السَّادِسُ عَشَرَ مِنْ يُونْيُو.",
-          "en": "Today is Tuesday, the sixteenth of June."
+          "ar": "الْيَوْمَ الثُّلَاثَاءُ، الْخَامِسَ عَشَرَ مِنْ يُونْيُو.",
+          "en": "Today is Tuesday, the fifteenth of June."
         },
         {
           "speaker": "other",
@@ -3946,8 +3946,8 @@ window.MOSA_LESSONS=[
         },
         {
           "speaker": "james",
-          "ar": "نَعَمْ، وُلِدْتُ فِي سَنَةِ أَلْفٍ وَتِسْعِمِئَةٍ وَثَمَانِيَةٍ وَتِسْعِينَ.",
-          "en": "Yes, I was born in 1998."
+          "ar": "نَعَمْ، وُلِدْتُ عَامَ أَلْفَيْنِ.",
+          "en": "Yes, I was born in 2000."
         },
         {
           "speaker": "other",
@@ -14877,8 +14877,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "مَعَكِ جَيْمْس. أَتَّصِلُ بِشَأْنِ مَوْعِدِي.",
-            "en": "This is James. I am calling regarding my appointment."
+            "ar": "أَنَا آدَم. أَتَّصِلُ بِخُصُوصِ مَوْعِدِي.",
+            "en": "This is Adam. I am calling regarding my appointment."
           },
           {
             "speaker": "other",
@@ -25708,13 +25708,13 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "الْحَمْدُ لِلَّهِ، أَنَا بِخَيْرٍ. اسْمِي جَيْمْس.",
-            "en": "Thank God, I am fine. My name is James."
+            "ar": "الْحَمْدُ لِلَّهِ، أَنَا بِخَيْرٍ. اِسْمِي آدَم.",
+            "en": "Thank God, I am fine. My name is Adam."
           },
           {
             "speaker": "other",
-            "ar": "أَهْلًا يَا جَيْمْس! اسْمِي أَحْمَدُ.",
-            "en": "Hello, James! My name is Ahmad."
+            "ar": "أَهْلًا يَا آدَم! اِسْمِي أَحْمَد.",
+            "en": "Hello, Adam! My name is Ahmad."
           },
           {
             "speaker": "james",
@@ -25745,8 +25745,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "أَنَا أَمْرِيكِيٌّ. وُلِدْتُ فِي هُونُولُولُو.",
-            "en": "I'm American. I was born in Honolulu."
+            "ar": "أَنَا أَمْرِيكِيٌّ. وُلِدْتُ فِي مَدِينَةٍ صَغِيرَةٍ.",
+            "en": "I'm American. I was born in a small city."
           },
           {
             "speaker": "other",
@@ -25755,8 +25755,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "لَا، نَشَأْتُ فِي كَانْسَاس سِيتِي، وَأَعِيشُ الْآنَ فِي مِيَامِي.",
-            "en": "No, I grew up in Kansas City and now live in Miami."
+            "ar": "لَا، نَشَأْتُ هُنَاكَ، وَلَكِنَّنِي أَسْكُنُ الْآنَ فِي مَدِينَةٍ أُخْرَى.",
+            "en": "No, I grew up there, but I now live in another city."
           },
           {
             "speaker": "other",
@@ -25782,8 +25782,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "أَنَا مُسْتَثْمِرٌ، وَأَعْمَلُ فِي مَجَالِ الْمَصَارِفِ.",
-            "en": "I am an investor, and I work in banking."
+            "ar": "أَعْمَلُ فِي شَرِكَةٍ تِجَارِيَّةٍ.",
+            "en": "I work at a commercial company."
           },
           {
             "speaker": "other",
@@ -25866,8 +25866,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "عِنْدِي أَخٌ وَاحِدٌ. اسْمُهُ أَنْدْرُو.",
-            "en": "I have one brother. His name is Andrew."
+            "ar": "لِي أَخٌ وَأُخْتٌ.",
+            "en": "I have a brother and a sister."
           },
           {
             "speaker": "other",
@@ -25945,8 +25945,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "narrator",
-            "ar": "مَسْقَطُ رَأْسِي هُونُولُولُو.",
-            "en": "My birthplace is Honolulu."
+            "ar": "مَسْقَطُ رَأْسِي مَدِينَةٌ صَغِيرَةٌ.",
+            "en": "My birthplace is a small city."
           },
           {
             "speaker": "narrator",

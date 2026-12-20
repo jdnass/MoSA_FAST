@@ -20,18 +20,18 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "لَا، عِنْدِي أَخٌ وَاحِدٌ، وَلَيْسَتْ عِنْدِي أُخْتٌ.",
-            "en": "No, I have one brother and no sister."
+            "ar": "لَا، لِي أَخٌ وَأُخْتٌ.",
+            "en": "No, I have a brother and a sister."
           },
           {
             "speaker": "other",
-            "ar": "مَا أَسْمَاءُ وَالِدَيْكَ؟",
-            "en": "What are your parents' names?"
+            "ar": "أَيْنَ يَسْكُنُ وَالِدَاكَ؟",
+            "en": "Where do your parents live?"
           },
           {
             "speaker": "james",
-            "ar": "اسْمُ أَبِي بُول، وَاسْمُ أُمِّي كَارِن.",
-            "en": "My father's name is Paul and my mother's name is Karen."
+            "ar": "يَسْكُنُ أَبِي وَأُمِّي فِي مَدِينَةٍ أُخْرَى.",
+            "en": "My father and mother live in another city."
           },
           {
             "speaker": "other",
@@ -57,8 +57,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "لَا، أَنَا مَخْطُوبٌ. اسْمُ خَطِيبَتِي مِيلَانِي.",
-            "en": "No, I am engaged. My fiancée's name is Melanie."
+            "ar": "لَا، أَنَا مَخْطُوبٌ.",
+            "en": "No, I am engaged."
           },
           {
             "speaker": "other",
@@ -3787,8 +3787,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "james",
-            "ar": "أَتَمَنَّى أَنْ تَزُورَنِي فِي مِيَامِي.",
-            "en": "I hope you'll visit me in Miami."
+            "ar": "أَتَمَنَّى أَنْ تَزُورَنِي فِي مَدِينَتِي.",
+            "en": "I hope you'll visit me in my city."
           },
           {
             "speaker": "other",
@@ -5285,8 +5285,8 @@ window.MOSA_LESSONS.push(...[
           },
           {
             "speaker": "narrator",
-            "ar": "عِيدُ مِيلَادِي فِي شَهْرِ يُونْيُو.",
-            "en": "My birthday is in June."
+            "ar": "عِيدُ مِيلَادِي فِي شَهْرِ أَغُسْطُسَ.",
+            "en": "My birthday is in August."
           },
           {
             "speaker": "narrator",
@@ -5703,22 +5703,22 @@ window.MOSA_LESSONS.push(...[
         "lines": [
           {
             "speaker": "other",
-            "ar": "هَلْ تَتَّبِعُ دِينًا مُعَيَّنًا؟",
-            "en": "Do you follow a particular religion?"
+            "ar": "هَلْ تَهْتَمُّ بِدِرَاسَةِ الْأَدْيَانِ؟",
+            "en": "Are you interested in studying religions?"
           },
           {
             "speaker": "james",
-            "ar": "أَنَا مَسِيحِيٌّ، وَلَكِنِّي لَا أُمَارِسُ دِينِي بِانْتِظَامٍ.",
-            "en": "I am Christian, but I do not practice my religion regularly."
+            "ar": "نَعَمْ، أُرِيدُ أَنْ أَتَعَرَّفَ عَلَى مُخْتَلِفِ الْأَدْيَانِ.",
+            "en": "Yes, I want to learn about different religions."
           },
           {
             "speaker": "other",
-            "ar": "أَنَا مُسْلِمَةٌ. هَلْ تَهْتَمُّ بِالتَّعَرُّفِ عَلَى دِيَانَاتٍ أُخْرَى؟",
-            "en": "I am Muslim. Are you interested in learning about other religions?"
+            "ar": "هَلْ زُرْتَ مَسْجِدًا أَوْ كَنِيسَةً مِنْ قَبْلُ؟",
+            "en": "Have you visited a mosque or a church before?"
           },
           {
             "speaker": "james",
-            "ar": "نَعَمْ، أُحِبُّ أَنْ أَتَعَلَّمَ عَنْ ثَقَافَاتِ النَّاسِ وَمُعْتَقَدَاتِهِمْ.",
+            "ar": "نَعَمْ، أُحِبُّ التَّعَرُّفَ عَلَى ثَقَافَاتِ النَّاسِ وَمُعْتَقَدَاتِهِمْ.",
             "en": "Yes, I like learning about people's cultures and beliefs."
           },
           {

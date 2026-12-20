@@ -264,6 +264,42 @@ const chapterIcons={
   "business-economics-investing": [
     "green",
     "<path d=\"M3 3v18h18M6 15l5-5 4 3 6-7m-5 0h5v5\"/>"
+  ],
+  "geography": [
+    "teal",
+    "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c-3 4-3 14 0 18m0-18c3 4 3 14 0 18M5 7h14M5 17h14\"/>"
+  ],
+  "history": [
+    "orange",
+    "<path d=\"M3 9l9-5 9 5H3Zm1 11h16M6 10v7m6-7v7m6-7v7M3 17h18\"/>"
+  ],
+  "society": [
+    "purple",
+    "<circle cx=\"12\" cy=\"7\" r=\"3\"/><circle cx=\"5\" cy=\"10\" r=\"2\"/><circle cx=\"19\" cy=\"10\" r=\"2\"/><path d=\"M7 20v-3a5 5 0 0 1 10 0v3M2 20v-3a3 3 0 0 1 4-3m16 6v-3a3 3 0 0 0-4-3\"/>"
+  ],
+  "immigration": [
+    "blue",
+    "<rect x=\"4\" y=\"3\" width=\"12\" height=\"18\" rx=\"2\"/><circle cx=\"10\" cy=\"10\" r=\"3\"/><path d=\"M7 10h6M10 7v6m-3 4h6m4-5h5m-2-2 2 2-2 2\"/>"
+  ],
+  "government-services-legal": [
+    "indigo",
+    "<path d=\"M12 3v18M6 21h12M4 7h16M6 7l-4 7h8L6 7Zm12 0-4 7h8l-4-7Z\"/>"
+  ],
+  "environment": [
+    "green",
+    "<path d=\"M20 4C9 4 4 8 4 15a5 5 0 0 0 5 5c7 0 11-5 11-16ZM4 20 15 9\"/>"
+  ],
+  "science-research": [
+    "pink",
+    "<path d=\"M10 3h4m-3 0v7l-6 9a1 1 0 0 0 1 2h12a1 1 0 0 0 1-2l-6-9V3M8 15h8\"/><circle cx=\"11\" cy=\"18\" r=\".6\"/><circle cx=\"14.5\" cy=\"17\" r=\".5\"/>"
+  ],
+  "protests-media": [
+    "red",
+    "<path d=\"M3 10v4h4l11 5V5L7 10H3Zm4 4 2 6h3l-2-5M21 9l1-2m-1 8 1 2\"/>"
+  ],
+  "politics-war": [
+    "blue",
+    "<path d=\"M2 9l10-6 10 6H2Zm3 12h14M5 18h14M7 10v8m5-8v8m5-8v8\"/>"
   ]
 };
 const threadTheme=l=>chapterIcons[l.id]?.[0]||"blue";
