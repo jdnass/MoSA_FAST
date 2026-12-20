@@ -1,5 +1,7 @@
 """Recover an explicitly bounded batch from ElevenLabs history. Never generate speech."""
 import datetime as dt
+from collections import Counter
+import unicodedata
 import json
 import os
 import subprocess
@@ -33,6 +35,12 @@ def history_get(path, *, audio=False):
         raise RuntimeError("Could not reach ElevenLabs history; no speech was generated.") from None
 
 
+def text_key(value):
+    # Match only canonically equivalent Unicode and whitespace. Do not remove
+    # vowels, case endings, punctuation or other distinguishable course text.
+    return " ".join(unicodedata.normalize("NFC", value).split()) if isinstance(value, str) else ""
+
+
 def main():
     if not g.KEY or not g.ME:
         raise RuntimeError("Missing required ElevenLabs secrets; no speech was generated.")
@@ -52,26 +60,52 @@ def main():
         role, text = target["role"], target["text"]
         voice = voices[role]
         rel = f"audio/elevenlabs/{g.signature(voice, text)}.mp3"
-        missing.setdefault((voice, text), []).append((role, rel))
+        missing.setdefault((voice, text_key(text)), []).append((role, rel, text))
 
-    # History reads only. Limit scope by model, source and timestamp; never print
-    # private voice IDs, non-course history text, request URLs or credentials.
-    params = {"source": "TTS", "model_id": g.MODEL, "date_after_unix": after,
-              "date_before_unix": before, "page_size": 1000, "sort_direction": "desc"}
+    # Do not filter by source/model in the history request: provider metadata
+    # may use different identifiers for already-generated items. Inspect only
+    # the bounded time window, and count why records were excluded.
+    params = {"date_after_unix": after, "date_before_unix": before,
+              "page_size": 1000, "sort_direction": "desc"}
+    counts = Counter()
     seen, recovered, reused, matched = set(), 0, 0, 0
+    valid_voices = set(voices.values())
     while True:
         page = history_get("/v1/history?" + urllib.parse.urlencode(params))
         for item in page.get("history", []):
-            key = (item.get("voice_id"), item.get("text"))
-            if key not in missing or key in seen or item.get("source") != "TTS" or item.get("model_id") != g.MODEL:
-                continue
+            counts["items returned"] += 1
             seconds = item.get("date_unix")
             if not isinstance(seconds, int) or not after <= seconds < before:
+                counts["outside requested time window"] += 1
                 continue
-            if item.get("content_type") != "audio/mpeg":
+            if item.get("voice_id") not in valid_voices:
+                counts["other voice"] += 1
+                continue
+            key = (item.get("voice_id"), text_key(item.get("text")))
+            if key not in missing:
+                counts["not course text for that voice"] += 1
+                continue
+            if key in seen:
+                counts["duplicate history item"] += 1
+                continue
+            counts["matching course voice and text"] += 1
+            source, model = item.get("source"), item.get("model_id")
+            # History metadata can be omitted, but explicit model/source
+            # mismatches are not relabeled as this course model.
+            if source not in (None, "", "TTS"):
+                counts["different source"] += 1
+                continue
+            if model not in (None, "", g.MODEL):
+                counts["different reported model"] += 1
+                continue
+            if item.get("content_type") not in (None, "", "audio/mpeg", "audio/mp3"):
+                counts["non-MP3 content type"] += 1
                 continue
             settings = item.get("settings") or {}
-            if any(name in settings and settings[name] != value for name, value in g.SETTINGS.items()):
+            if any(name in settings and settings[name] is not None and
+                   abs(float(settings[name]) - value) > 1e-5
+                   for name, value in g.SETTINGS.items()):
+                counts["different voice settings"] += 1
                 continue
             history_id = item.get("history_item_id")
             if not history_id:
@@ -90,14 +124,20 @@ def main():
                     continue
                 recovered += 1
                 print(f"Recovered {recovered} validated history recordings.", flush=True)
-            for role, rel in assignments:
-                records.setdefault(role, {})[key[1]] = rel
+            # Keep the exact course strings and canonical target paths, even
+            # if the history's Unicode formatting differed.
+            for role, rel, original_text in assignments:
+                target_path = g.ROOT / rel
+                if target_path != dest and not g.validate(target_path):
+                    g.atomic(target_path, dest.read_bytes())
+                records.setdefault(role, {})[original_text] = rel
             g.save(records)
             seen.add(key)
         next_id = page.get("last_history_item_id")
         if not page.get("has_more") or not next_id or next_id == params.get("start_after_history_item_id"):
             break
         params["start_after_history_item_id"] = next_id
+    print("History diagnostics: " + "; ".join(f"{k}: {v}" for k, v in sorted(counts.items())) if counts else "History diagnostics: no items returned in the selected window.")
     print(f"History recovery finished: {matched} exact matching items, {recovered} downloaded, {reused} reused. No speech generation requests made.")
 
 

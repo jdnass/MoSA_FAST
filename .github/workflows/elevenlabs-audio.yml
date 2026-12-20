@@ -16,11 +16,11 @@ on:
       recovery_after:
         description: 'UTC start for history recovery only (ISO 8601)'
         required: false
-        default: '2026-12-20T01:00:45Z'
+        default: '2026-12-20T00:58:00Z'
       recovery_before:
         description: 'UTC end for history recovery only (ISO 8601)'
         required: false
-        default: '2026-12-20T01:05:20Z'
+        default: '2026-12-20T01:08:00Z'
 
 permissions:
   contents: write
