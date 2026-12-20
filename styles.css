@@ -26,3 +26,6 @@ dialog{border:1px solid var(--line);background:white;color:var(--ink);border-rad
 
 /* Standalone supplemental sentence exercises, without speaker labels or dialogue bubbles. */
 .sentence-list{padding:0;gap:0;overflow:hidden}.sentence-list .sentence{padding:14px;gap:8px;align-items:stretch}.sentence-list .sentence+.sentence{border-top:1px solid var(--line)}.sentence-list .bubble{max-width:none;width:100%;background:transparent;padding:0;border-radius:0}.sentence-list .message-en{color:var(--ink);opacity:.9}.sentence-list .bubble-tools{margin:0;justify-content:flex-end}.sentence-list .message.playing{background:#f4f8ff}.sentence-list .message.playing .bubble{outline:0}.sentence-list .message.playing .arabic-text{color:var(--blue-dark)}
+
+/* Chapter-specific symbols keep the existing lesson inbox layout. */
+.thread-icon .subject-emoji{font-size:24px;line-height:1;display:block;text-align:center;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}

@@ -27,7 +27,7 @@ const completionKey=(l,i)=>l.id+":"+i;
 const lessonDone=l=>l.sections.filter((s,i)=>state.completed[completionKey(l,i)]).length;
 const label=l=>l.id==="customs"?"Customs":l.id==="exchange"?"Currency exchange":l.title;
 const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
-const voiceFor=(l,m)=>m.speaker==="narrator"?"vocab":m.speaker==="james"?"me":l.partnerVoice;
+const voiceFor=(l,m)=>m.speaker==="narrator"?(l.narratorVoice||"vocab"):m.speaker==="james"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
 function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;flashIndex=0;flipped=false;persist();render();scrollTop()}
@@ -59,8 +59,10 @@ function renderShell(){
 }
 const toggleButton=(name,label,on)=>'<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'">'+esc(label)+'</button>';
 function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play ElevenLabs audio">'+icon("volume")+'</button>'}
+const subjectIcons={"arabic-language":"🗣️","taxi-rideshare":"🚕","hotel":"🏨","restaurants-cafes":"🍽️","directions":"🧭","numbers-measurements":"🔢","time":"⏰","safety":"🛟","pharmacy":"💊","hospital":"🏥","police-lost-property":"👮","airport-flying":"✈️","train-station":"🚆","bus-station":"🚌","traffic-road-signs":"🚦","technology":"💻","phone-appointments":"📞","banking-personal-finances":"🏦","grocery-shopping":"🛒","clothing-shopping":"👕","souvenir-shopping":"🎁","tourism-travel":"🗺️","the-weather":"🌤️","city-activities":"🎭","nature-activities":"🏞️","barber":"💈","sending-package-mail":"📦","natural-disasters":"🌪️","small-talk":"💬"};
+const threadIcon=l=>l.id==="exchange"?icon("money"):l.id==="customs"?icon("passport"):l.icon||subjectIcons[l.id]?'<span class="subject-emoji" aria-hidden="true">'+esc(l.icon||subjectIcons[l.id])+'</span>':icon("book");
 function renderInbox(){
- main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+(l.id==="exchange"?"exchange":"")+'">'+icon(l.id==="exchange"?"money":l.id==="customs"?"passport":"book")+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
+ main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+(l.id==="exchange"?"exchange":"")+'">'+threadIcon(l)+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
 }
 function lessonPlaybackControls(){
  return '<div class="lesson-playback"><div class="lesson-playback-options"><label class="playback-scope-label" for="lesson-playback-scope">Playback range</label><select id="lesson-playback-scope" data-select="lesson-playback-scope"><option value="sublesson" '+(state.lessonPlaybackScope==="sublesson"?'selected':'')+'>Current sublesson</option><option value="lesson" '+(state.lessonPlaybackScope==="lesson"?'selected':'')+'>Entire lesson</option></select></div><button id="lesson-playback-button" class="btn primary lesson-playback-button" data-action="lesson-playback" aria-pressed="false">'+icon("play")+' Play audio</button><div id="lesson-playback-status" class="lesson-playback-status" role="status" aria-live="polite"></div></div>';

@@ -2,6 +2,7 @@
 global.window=global;
 require("../core.js");
 require("../course.js");
+require("../chapters-32-41.js");
 const scopes = new Set(["conversations","all","verify"]);
 const scope = process.argv[2] || "conversations";
 if (!scopes.has(scope)) throw new Error("Unknown generation scope");
@@ -10,7 +11,7 @@ for(const l of MOSA_LESSONS) {
   for(const s of l.sections) {
     for(const m of s.lines) {
       if(s.kind==="sentences" ? m.speaker!=="narrator" : !["james","other"].includes(m.speaker)) throw new Error("Unknown speaker");
-      const voice = m.speaker === "narrator" ? "vocab" : m.speaker === "james" ? "me" : l.partnerVoice;
+      const voice = m.speaker === "narrator" ? (l.narratorVoice || "vocab") : m.speaker === "james" ? "me" : l.partnerVoice;
       if(!voice) throw new Error("Assign a voice to this conversation partner");
       targets.push({role:voice,text:m.ar});
     }
