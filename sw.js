@@ -1,7 +1,7 @@
 "use strict";
 const PREFIX = "mosa-fast-pwa-";
-const CACHE = PREFIX + "chapters32-41-v1-95d473db80e3";
-const SHELL = ["./","./index.html","./styles.css?v=chapters32-41-v1","./app.js?v=chapters32-41-v1","./audio-map.js?v=audio-95d473db80e3","./core.js?v=threads-v3","./course.js?v=chapters22-31-v1","./chapters-32-41.js?v=chapters32-41-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
+const CACHE = PREFIX + "elevenlabs-7f577b716c3f";
+const SHELL = ["./","./index.html","./styles.css?v=chapters32-41-v1","./app.js?v=chapters32-41-v1","./audio-map.js?v=audio-7f577b716c3f","./core.js?v=threads-v3","./course.js?v=chapters22-31-v1","./chapters-32-41.js?v=chapters32-41-v1","./pwa.js?v=threads-v3","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 const scoped = url => url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(asset=>new Request(new URL(asset,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting()));
