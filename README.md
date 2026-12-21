@@ -38,3 +38,6 @@ Select `english-chapters-17-31` to generate the English recordings for Traffic /
 
 ### English audio — chapters 32–47
 Select `english-chapters-32-47` to generate only the English dialogue and supplemental recordings for Family & Relationships through Classroom / School. Use the 50,000-character limit to cover 810 lines (809 new role/text recordings expected, 1 reused from earlier chapters) in one run if the provider permits. Existing Arabic, vocabulary, and English audio are preserved.
+
+### English audio — chapters 48–64
+Select `english-chapters-48-64` to generate only the final 17 chapters' English dialogue and supplemental recordings (University through Everyday Colloquial Arabic). The 50,000-character limit is sufficient for the planned 703 lines (703 new role/text recordings expected, 0 reused from previous chapters) if the provider permits. All prior English, Arabic and vocabulary recordings are retained. Once this scope is complete, all 64 chapters support English-first playback.
