@@ -11,7 +11,8 @@ require("../coverage-31-60.js");
 require("../chapters-61-64.js");
 const englishScopes = new Map([
   ["english-unit-1",new Set(["arabic-language"])],
-  ["english-chapters-2-16",new Set(["customs","exchange","taxi-rideshare","hotel","restaurants-cafes","directions","numbers-measurements","time","safety","pharmacy","hospital","police-lost-property","airport-flying","train-station","bus-station"])]
+  ["english-chapters-2-16",new Set(["customs","exchange","taxi-rideshare","hotel","restaurants-cafes","directions","numbers-measurements","time","safety","pharmacy","hospital","police-lost-property","airport-flying","train-station","bus-station"])],
+  ["english-chapters-17-31",new Set(["traffic-road-signs","technology","phone-appointments","banking-personal-finances","grocery-shopping","clothing-shopping","souvenir-shopping","tourism-travel","the-weather","city-activities","nature-activities","barber","sending-package-mail","natural-disasters","small-talk"])]
 ]);
 const scopes = new Set(["conversations","all","verify",...englishScopes.keys()]);
 const scope = process.argv[2] || "conversations";

@@ -32,3 +32,6 @@ The `english-chapters-2-16` scope generates only the English texts in Customs th
 
 ### Configurable generation limit
 New manual runs offer a `batch_limit` of 8,000, 20,000 or 50,000 input characters, defaulting to 50,000. This is a local per-run safety guard, not a guarantee of credit use, and ElevenLabs account restrictions still apply. Legacy reruns without that input and direct script calls retain the old 8,000 guard; history recovery is unchanged. Generation has a 75-minute step timeout and the job has a 90-minute timeout to allow checkpointing and publication. Already validated recordings are reused and the existing per-clip save and recovery checkpoint behavior is unchanged.
+
+### English audio — chapters 17–31
+Select `english-chapters-17-31` to generate the English recordings for Traffic / Road Signs through Small Talk. Use the default 50,000-character limit to cover the planned 802 lines (up to 800 new recordings with matching role/text recordings reused) in one run if quota and provider availability permit. Original Arabic, vocabulary and earlier English audio are preserved.
