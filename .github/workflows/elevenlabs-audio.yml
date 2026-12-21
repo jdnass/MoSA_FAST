@@ -14,6 +14,7 @@ on:
           - english-unit-1
           - english-chapters-2-16
           - english-chapters-17-31
+          - english-chapters-32-47
           - verify
           - recover
       batch_limit:

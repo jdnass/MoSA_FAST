@@ -35,3 +35,6 @@ New manual runs offer a `batch_limit` of 8,000, 20,000 or 50,000 input character
 
 ### English audio — chapters 17–31
 Select `english-chapters-17-31` to generate the English recordings for Traffic / Road Signs through Small Talk. Use the default 50,000-character limit to cover the planned 802 lines (up to 800 new recordings with matching role/text recordings reused) in one run if quota and provider availability permit. Original Arabic, vocabulary and earlier English audio are preserved.
+
+### English audio — chapters 32–47
+Select `english-chapters-32-47` to generate only the English dialogue and supplemental recordings for Family & Relationships through Classroom / School. Use the 50,000-character limit to cover 810 lines (809 new role/text recordings expected, 1 reused from earlier chapters) in one run if the provider permits. Existing Arabic, vocabulary, and English audio are preserved.

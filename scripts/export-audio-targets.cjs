@@ -12,7 +12,8 @@ require("../chapters-61-64.js");
 const englishScopes = new Map([
   ["english-unit-1",new Set(["arabic-language"])],
   ["english-chapters-2-16",new Set(["customs","exchange","taxi-rideshare","hotel","restaurants-cafes","directions","numbers-measurements","time","safety","pharmacy","hospital","police-lost-property","airport-flying","train-station","bus-station"])],
-  ["english-chapters-17-31",new Set(["traffic-road-signs","technology","phone-appointments","banking-personal-finances","grocery-shopping","clothing-shopping","souvenir-shopping","tourism-travel","the-weather","city-activities","nature-activities","barber","sending-package-mail","natural-disasters","small-talk"])]
+  ["english-chapters-17-31",new Set(["traffic-road-signs","technology","phone-appointments","banking-personal-finances","grocery-shopping","clothing-shopping","souvenir-shopping","tourism-travel","the-weather","city-activities","nature-activities","barber","sending-package-mail","natural-disasters","small-talk"])],
+  ["english-chapters-32-47",new Set(["family-relationships","describing-people","hobbies-fitness","daily-routines-household-chores","hygiene","visiting-friends-hospitality","feelings-opinions-decisions","holidays-celebrations","prayer-religion","ambitions","cooking-kitchen","renting-apartment","furnishing-home","home-repairs","zoo-animals","classroom-school"])]
 ]);
 const scopes = new Set(["conversations","all","verify",...englishScopes.keys()]);
 const scope = process.argv[2] || "conversations";
