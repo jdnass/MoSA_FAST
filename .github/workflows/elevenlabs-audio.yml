@@ -15,6 +15,15 @@ on:
           - english-chapters-2-16
           - verify
           - recover
+      batch_limit:
+        description: 'Maximum new input characters per generation run'
+        type: choice
+        required: true
+        default: '50000'
+        options:
+          - '8000'
+          - '20000'
+          - '50000'
       recovery_after:
         description: 'UTC start for history recovery only (ISO 8601)'
         required: false
@@ -35,7 +44,7 @@ jobs:
   audio:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,12 +55,14 @@ jobs:
           python3 -m py_compile scripts/generate-elevenlabs.py scripts/publish-audio-checkpoint.py scripts/recover-elevenlabs-history.py
           node --check scripts/export-audio-targets.cjs
       - name: Verify voices and generate selected lesson recordings
+        timeout-minutes: 75
         if: ${{ inputs.scope != 'recover' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_ME_VOICE_ID: ${{ secrets.ELEVENLABS_ME_VOICE_ID }}
           ELEVENLABS_SALMA_VOICE_ID: ${{ secrets.ELEVENLABS_SALMA_VOICE_ID }}
           AUDIO_SCOPE: ${{ inputs.scope }}
+          AUDIO_BATCH_LIMIT: ${{ inputs.batch_limit || '8000' }}
         run: python3 scripts/generate-elevenlabs.py
       - name: Recover previously generated recordings from ElevenLabs history
         if: ${{ inputs.scope == 'recover' }}

@@ -22,7 +22,14 @@ KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 ME = os.environ.get("ELEVENLABS_ME_VOICE_ID", "").strip()
 SALMA = os.environ.get("ELEVENLABS_SALMA_VOICE_ID", "").strip()
 SCOPE = os.environ.get("AUDIO_SCOPE", "conversations")
-CAP = 8000  # Conservative local character/credit guard, not an ElevenLabs billing guarantee.
+CAP = 8000  # Legacy direct-invocation and history-recovery guard.
+BATCH_CAPS = {8000, 20000, 50000}  # Local input/credit guard; not an ElevenLabs billing guarantee.
+
+def batch_cap():
+    raw=os.environ.get("AUDIO_BATCH_LIMIT", str(CAP)).strip()
+    if raw not in {str(n) for n in BATCH_CAPS}:
+        raise RuntimeError("Invalid audio batch limit. Choose 8000, 20000, or 50000.")
+    return int(raw)
 
 def request(path, data=None):
     headers={"xi-api-key": KEY, "accept": "application/json" if data is None else "audio/mpeg"}
@@ -106,6 +113,8 @@ def signature(voice,text,language="ar"):
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 
 def main():
+    cap=batch_cap()
+    print(f"Per-run character/credit guard: {cap} input units.")
     if not KEY or not ME:
         raise RuntimeError("Missing ELEVENLABS_API_KEY or ELEVENLABS_ME_VOICE_ID repository secret. Add both, then rerun.")
     salma=lookup_salma()
@@ -140,14 +149,14 @@ def main():
     # earlier recordings. Do not request oversized individual clips.
     total_pending=len(pending)
     total_chars=sum(len(text) for _,text,_ in pending)
-    if any(len(text)>CAP for _,text,_ in pending):
+    if any(len(text)>cap for _,text,_ in pending):
         raise RuntimeError("Safety guard: an individual clip exceeds the character budget. No speech was generated.")
-    if total_chars>CAP:
+    if total_chars>cap:
         batch=[]
         planned=0
         for item in pending:
             length=len(item[1])
-            if planned+length>CAP:
+            if planned+length>cap:
                 break
             batch.append(item)
             planned+=length
@@ -159,7 +168,7 @@ def main():
     spent=0
     save(records)
     for i,(role,text,rel) in enumerate(pending,1):
-        if spent+len(text)>CAP:
+        if spent+len(text)>cap:
             print(f"Character/credit guard reached: {i-1} clips saved this run; {total_pending-(i-1)} still pending. Rerun the workflow to resume.")
             return
         raw,headers=request("/v1/text-to-speech/"+urllib.parse.quote(voices[role],safe="")+"?output_format=mp3_44100_128",
