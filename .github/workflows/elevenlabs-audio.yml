@@ -12,6 +12,7 @@ on:
           - all
           - conversations
           - english-unit-1
+          - english-chapters-2-16
           - verify
           - recover
       recovery_after:
