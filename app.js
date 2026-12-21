@@ -3,7 +3,7 @@ const lessons=window.MOSA_LESSONS;
 const main=document.getElementById("main-area");
 const dialog=document.getElementById("study-dialog");
 const KEY="mosa-fast-study-v1";
-const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{}};
+const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{}};
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let state={...defaults,...saved,sections:{...defaults.sections,...saved.sections},completed:{...saved.completed},ratings:{...saved.ratings}};
 if(!saved.collections && saved.collection)state.collections=saved.collection==="all"?["standard","extended"]:saved.collection==="supplemental"?["extended"]:["standard"];
@@ -15,6 +15,7 @@ state.lesson=Math.max(0,lessons.findIndex(l=>l.id===savedLessonId));
 if(!["lessons","vocabulary"].includes(state.view))state.view="lessons";
 if(!["list","flashcards"].includes(state.vocabMode))state.vocabMode="list";
 if(!["sublesson","lesson"].includes(state.lessonPlaybackScope))state.lessonPlaybackScope="sublesson";
+if(!["ar","en-ar"].includes(state.lessonPlaybackLanguage))state.lessonPlaybackLanguage="ar";
 let openThread=false,flashIndex=0,flipped=false,search="",sheetType="",toastTimer;
 const esc=x=>String(x??"").replace(/[&<>"']/g,z=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[z]));
 const bare=x=>String(x).replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]/g,"");
@@ -316,7 +317,8 @@ function renderInbox(){
  main.innerHTML='<header class="page-header"><h1>Lessons</h1></header><div class="thread-list">'+lessons.map((l,i)=>'<button class="thread" data-lesson="'+i+'"><span class="thread-icon '+threadTheme(l)+'">'+threadIcon(l)+'</span><span>'+esc(label(l))+'</span><span class="thread-chevron">'+icon("right")+'</span></button>').join("")+'</div>';
 }
 function lessonPlaybackControls(){
- return '<div class="lesson-playback"><div class="lesson-playback-options"><label class="playback-scope-label" for="lesson-playback-scope">Playback range</label><select id="lesson-playback-scope" data-select="lesson-playback-scope"><option value="sublesson" '+(state.lessonPlaybackScope==="sublesson"?'selected':'')+'>Current sublesson</option><option value="lesson" '+(state.lessonPlaybackScope==="lesson"?'selected':'')+'>Entire lesson</option></select></div><button id="lesson-playback-button" class="btn primary lesson-playback-button" data-action="lesson-playback" aria-pressed="false">'+icon("play")+' Play audio</button><div id="lesson-playback-status" class="lesson-playback-status" role="status" aria-live="polite"></div></div>';
+ const ready=englishPlaybackReady(lesson(),state.lessonPlaybackScope,sectionIndex()),language=ready?state.lessonPlaybackLanguage:"ar";
+ return '<div class="lesson-playback"><div class="lesson-playback-options"><label class="playback-scope-label" for="lesson-playback-scope">Playback range</label><select id="lesson-playback-scope" data-select="lesson-playback-scope"><option value="sublesson" '+(state.lessonPlaybackScope==="sublesson"?'selected':'')+'>Current sublesson</option><option value="lesson" '+(state.lessonPlaybackScope==="lesson"?'selected':'')+'>Entire lesson</option></select><label class="playback-scope-label" for="lesson-playback-language">Audio language</label><select id="lesson-playback-language" data-select="lesson-playback-language"><option value="ar" '+(language==="ar"?'selected':'')+'>Arabic only</option><option value="en-ar" '+(language==="en-ar"?'selected':'')+' '+(!ready?'disabled':'')+'>English → Arabic'+(!ready?' (unavailable)':'')+'</option></select></div><button id="lesson-playback-button" class="btn primary lesson-playback-button" data-action="lesson-playback" aria-pressed="false">'+icon("play")+' Play audio</button><div id="lesson-playback-status" class="lesson-playback-status" role="status" aria-live="polite"></div></div>';
 }
 function renderLesson(){
  if(!openThread){renderInbox();return}
@@ -396,22 +398,39 @@ function speak(ar,voice,button){
  audio.onerror=()=>{if(player===audio){stopAudio();notify("Could not load this recording. Check your connection.")}};
  audio.play().catch(()=>{if(player===audio){stopAudio();notify("Could not play this recording.")}});
 }
-function conversationPlaylist(l,scope,currentIndex){
+function conversationPlaylist(l,scope,currentIndex,language="ar"){
  const selected=scope==="lesson"?l.sections.map((_,i)=>i):[currentIndex];
- return selected.flatMap(section=>l.sections[section].lines.map((m,line)=>({section,line,ar:m.ar,voice:voiceFor(l,m),path:recordingPath(m.ar,voiceFor(l,m))})));
+ return selected.flatMap(section=>l.sections[section].lines.flatMap((m,line)=>{
+  const voice=voiceFor(l,m);
+  const arabic={section,line,language:"Arabic",path:recordingPath(m.ar,voice)};
+  return language==="en-ar"?[{section,line,language:"English",path:recordingPath(m.en,"en-"+voice)},arabic]:[arabic];
+ }));
+}
+function englishPlaybackReady(l,scope,currentIndex){
+ const items=conversationPlaylist(l,scope,currentIndex,"en-ar");
+ return items.length>0&&items.filter(item=>item.language==="English").every(item=>!!item.path);
+}
+function refreshPlaybackLanguage(){
+ const select=document.getElementById("lesson-playback-language");
+ if(!select)return;
+ const ready=englishPlaybackReady(lesson(),state.lessonPlaybackScope,sectionIndex());
+ const opt=select.querySelector('option[value="en-ar"]');
+ opt.disabled=!ready;
+ opt.textContent="English → Arabic"+(!ready?" (unavailable)":"");
+ select.value=ready?state.lessonPlaybackLanguage:"ar";
 }
 function updateLessonPlaybackUI(){
- const button=document.getElementById("lesson-playback-button"),select=document.getElementById("lesson-playback-scope"),status=document.getElementById("lesson-playback-status");
+ const button=document.getElementById("lesson-playback-button"),select=document.getElementById("lesson-playback-scope"),languageSelect=document.getElementById("lesson-playback-language"),status=document.getElementById("lesson-playback-status");
  if(!button||!select||!status)return;
  const active=lessonRun&&lessonRun.lessonId===lesson().id;
  button.innerHTML=active?icon("stop")+" Stop audio":icon("play")+" Play audio";
- button.setAttribute("aria-pressed",String(!!active));select.disabled=!!active;
+ button.setAttribute("aria-pressed",String(!!active));select.disabled=!!active;if(languageSelect)languageSelect.disabled=!!active;
  button.closest(".lesson-playback")?.classList.toggle("is-playing",!!active);
  main.querySelectorAll(".message.playing").forEach(el=>el.classList.remove("playing"));
  if(!active){status.textContent="";return}
  const item=lessonRun.items[lessonRun.index];
  if(!item){status.textContent="";return}
- status.textContent=lesson().sections[item.section].title+" · "+(lessonRun.index+1)+" / "+lessonRun.items.length;
+ status.textContent=lesson().sections[item.section].title+" · "+item.language+" · "+(lessonRun.index+1)+" / "+lessonRun.items.length;
  const row=main.querySelector('[data-line-index="'+item.line+'"]');
  if(row&&item.section===sectionIndex())row.classList.add("playing");
 }
@@ -419,7 +438,7 @@ function startLessonPlayback(){
  if(lessonRun){stopAudio();return}
  if(state.view!=="lessons"||!openThread)return;
  stopAudio();
- const l=lesson(),scope=state.lessonPlaybackScope,items=conversationPlaylist(l,scope,sectionIndex());
+ const l=lesson(),scope=state.lessonPlaybackScope,language=englishPlaybackReady(l,scope,sectionIndex())?state.lessonPlaybackLanguage:"ar",items=conversationPlaylist(l,scope,sectionIndex(),language);
  if(!items.length){notify("There are no recordings in this selection.");return}
  const missing=items.filter(item=>!item.path).length;
  if(missing){notify(missing+" lesson recording"+(missing===1?" is":"s are")+" unavailable.");return}
@@ -484,7 +503,13 @@ dialog.addEventListener("close",()=>{sheetType=""});
 dialog.addEventListener("click",ev=>{if(ev.target===dialog){const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)closeSheet()}});
 document.addEventListener("change",ev=>{
  if(ev.target.dataset.select==="section")selectSection(Number(ev.target.value));
- if(ev.target.dataset.select==="lesson-playback-scope"&&["sublesson","lesson"].includes(ev.target.value)&&!lessonRun){state.lessonPlaybackScope=ev.target.value;persist();const status=document.getElementById("lesson-playback-status");if(status)status.textContent=""}
+ if(ev.target.dataset.select==="lesson-playback-scope"&&["sublesson","lesson"].includes(ev.target.value)&&!lessonRun){state.lessonPlaybackScope=ev.target.value;persist();refreshPlaybackLanguage();const status=document.getElementById("lesson-playback-status");if(status)status.textContent=""}
+});
+document.addEventListener("change",ev=>{
+ if(ev.target.dataset.select==="lesson-playback-language"&&!lessonRun&&["ar","en-ar"].includes(ev.target.value)){
+  state.lessonPlaybackLanguage=ev.target.value;persist();
+  const status=document.getElementById("lesson-playback-status");if(status)status.textContent="";
+ }
 });
 document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=ev.target.value;flashIndex=0;flipped=false;renderVocabBody();updateFilterCount()}});
 if(location.hash==="#vocabulary")state.view="vocabulary";

@@ -11,6 +11,7 @@ on:
         options:
           - all
           - conversations
+          - english-unit-1
           - verify
           - recover
       recovery_after:
@@ -43,7 +44,7 @@ jobs:
           command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           python3 -m py_compile scripts/generate-elevenlabs.py scripts/publish-audio-checkpoint.py scripts/recover-elevenlabs-history.py
           node --check scripts/export-audio-targets.cjs
-      - name: Verify voices and generate selected Arabic recordings
+      - name: Verify voices and generate selected lesson recordings
         if: ${{ inputs.scope != 'recover' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

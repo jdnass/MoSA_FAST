@@ -92,21 +92,25 @@ def atomic(path, contents):
     temp.replace(path)
 
 def save(records):
-    # Only role, actual Arabic, and MP3 file path are public. IDs and credentials never enter the manifest.
+    # Only role, lesson text, and MP3 file path are public. IDs and credentials never enter the manifest.
     data={}
     for role, group in records.items():
         data[role]={text:path for text,path in group.items() if (ROOT/path).is_file()}
     atomic(MANIFEST,(json.dumps(data,ensure_ascii=False,indent=2)+"\n").encode("utf-8"))
     atomic(MAP,("window.MOSA_FAST_AUDIO = "+json.dumps(data,ensure_ascii=False,separators=(",",":"))+";\n").encode("utf-8"))
 
-def signature(voice,text):
-    return hashlib.sha256(json.dumps([voice,MODEL,SETTINGS,text,"mp3_44100_128"],ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+def signature(voice,text,language="ar"):
+    # Preserve every existing Arabic filename; distinguish English even if text/voice match.
+    fields=[voice,MODEL,SETTINGS,text,"mp3_44100_128"]
+    if language!="ar": fields.append(language)
+    return hashlib.sha256(json.dumps(fields,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 
 def main():
     if not KEY or not ME:
         raise RuntimeError("Missing ELEVENLABS_API_KEY or ELEVENLABS_ME_VOICE_ID repository secret. Add both, then rerun.")
     salma=lookup_salma()
     voices={"me":ME,"male":FASEEH,"female":salma,"vocab":FASEEH}
+    voices.update({"en-"+role:voice for role,voice in list(voices.items())})
     if len({ME,FASEEH,salma})!=3:
         raise RuntimeError("The three conversation voices must be distinct.")
     for role in ("me","male","female"):
@@ -123,7 +127,8 @@ def main():
     pending=[]
     for t in targets:
         role,text=t["role"],t["text"]
-        rel=f"audio/elevenlabs/{signature(voices[role], text)}.mp3"
+        language="en" if role.startswith("en-") else "ar"
+        rel=f"audio/elevenlabs/{signature(voices[role], text, language)}.mp3"
         file=ROOT/rel
         if validate(file):
             records.setdefault(role,{})[text]=rel
@@ -158,7 +163,7 @@ def main():
             print(f"Character/credit guard reached: {i-1} clips saved this run; {total_pending-(i-1)} still pending. Rerun the workflow to resume.")
             return
         raw,headers=request("/v1/text-to-speech/"+urllib.parse.quote(voices[role],safe="")+"?output_format=mp3_44100_128",
-                      {"text":text,"model_id":MODEL,"language_code":"ar","voice_settings":SETTINGS})
+                      {"text":text,"model_id":MODEL,"language_code":"en" if role.startswith("en-") else "ar","voice_settings":SETTINGS})
         file=ROOT/rel
         atomic(file,raw)
         if not validate(file):

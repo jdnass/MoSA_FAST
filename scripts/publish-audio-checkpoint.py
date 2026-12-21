@@ -11,7 +11,7 @@ ROOT = Path.cwd()
 MANIFEST = Path("audio/elevenlabs/manifest.json")
 MAP = Path("audio-map.js")
 VALID_MP3 = re.compile(r"audio/elevenlabs/[0-9a-f]{64}\.mp3\Z")
-ROLES = {"me", "male", "female", "vocab"}
+ROLES = {"me", "male", "female", "vocab", "en-me", "en-male", "en-female", "en-vocab"}
 
 
 def git(*args, check=True):
