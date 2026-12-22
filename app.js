@@ -3,10 +3,12 @@ const lessons=window.MOSA_LESSONS;
 const main=document.getElementById("main-area");
 const dialog=document.getElementById("study-dialog");
 const KEY="mosa-fast-study-v1";
-const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{},reviewStars:[]};
+const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{},reviewStars:[],vocabStars:[],favoritesOnly:false};
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let state={...defaults,...saved,sections:{...defaults.sections,...saved.sections},completed:{...saved.completed},ratings:{...saved.ratings}};
 state.reviewStars=Array.isArray(state.reviewStars)?[...new Set(state.reviewStars.filter(key=>typeof key==="string"))]:[];
+state.vocabStars=Array.isArray(state.vocabStars)?[...new Set(state.vocabStars.filter(key=>typeof key==="string"))]:[];
+state.favoritesOnly=state.favoritesOnly===true;
 if(!saved.collections && saved.collection)state.collections=saved.collection==="all"?["standard","extended"]:saved.collection==="supplemental"?["extended"]:["standard"];
 state.collections=Array.isArray(state.collections)?state.collections.filter(c=>["standard","extended"].includes(c)):["standard"];
 state.lessonFilters=Array.isArray(state.lessonFilters)?state.lessonFilters.filter(id=>lessons.some(l=>l.id===id)):[];
@@ -396,40 +398,69 @@ function renderLesson(){
 function renderLessonFooter(){const f=document.getElementById("lesson-footer");if(!f)return;const l=lesson(),i=sectionIndex(),done=!!state.completed[completionKey(l,i)],first=state.lesson===0&&i===0,last=state.lesson===lessons.length-1&&i===l.sections.length-1;
  f.innerHTML='<button class="btn" data-action="previous" '+(first?'disabled':'')+'>Previous</button><span class="footer-index">'+(i+1)+' / '+l.sections.length+'</span><div class="footer-right"><button class="btn '+(done?'complete':'')+'" data-action="complete" aria-pressed="'+done+'">'+(done?'✓ Completed':'Mark complete')+'</button><button class="btn primary" data-action="'+(last?'to-vocab':'next')+'">'+(last?'Vocabulary':'Next')+'</button></div>';
 }
+// Use the same identity as the deduplicated vocabulary deck, independent of lesson.
+const vocabKey=w=>JSON.stringify([w.kind,norm(w.ar),norm(w.en)]);
 function deckWords(){
- const collections=state.collections.length?state.collections:["standard","extended"],seen=new Set(),words=[];
+ const collections=state.collections.length?state.collections:["standard","extended"],seen=new Set(),stars=new Set(state.vocabStars),words=[];
  for(const l of lessons){
   if(state.lessonFilters.length&&!state.lessonFilters.includes(l.id))continue;
   const candidates=[...(collections.includes("standard")?l.core:[]),...(collections.includes("extended")?l.supplemental:[])];
   for(const w of candidates){
-   const key=w.kind+"|"+norm(w.ar)+"|"+norm(w.en);
+   const key=vocabKey(w);
    if(seen.has(key))continue;seen.add(key);words.push(w);
   }
  }
- return words.filter(w=>(!state.strengthFilters.length||state.strengthFilters.includes(state.ratings[w.id]||"Unrated"))&&(!search.trim()||norm(w.ar+" "+w.en+" "+w.tr).includes(norm(search.trim()))));
+ return words.filter(w=>(!state.favoritesOnly||stars.has(vocabKey(w)))&&(!state.strengthFilters.length||state.strengthFilters.includes(state.ratings[w.id]||"Unrated"))&&(!search.trim()||norm(w.ar+" "+w.en+" "+w.tr).includes(norm(search.trim()))));
 }
-function ratings(w){return '<div class="rating" aria-label="Confidence for '+esc(w.en)+'">'+["Strong","Medium","Weak"].map(r=>'<button class="'+r.toLowerCase()+' '+(state.ratings[w.id]===r?'selected':'')+'" data-rating="'+r+'" data-word="'+esc(w.id)+'" aria-pressed="'+(state.ratings[w.id]===r)+'">'+r+'</button>').join("")+'</div>'}
+function vocabStarButton(w){
+ const key=vocabKey(w),active=state.vocabStars.includes(key),title=active?"Remove from favorites":"Add to favorites";
+ return '<button class="vocab-star'+(active?' active':'')+'" data-vocab-star="'+esc(key)+'" aria-pressed="'+active+'" aria-label="'+title+'" title="'+title+'">'+icon("star")+'</button>';
+}
+function toggleVocabStar(key,button){
+ if(state.view!=="vocabulary"||state.vocabMode!=="flashcards"||!deckWords().some(w=>vocabKey(w)===key))return;
+ const active=state.vocabStars.includes(key);
+ state.vocabStars=active?state.vocabStars.filter(x=>x!==key):[...state.vocabStars,key];persist();
+ if(state.favoritesOnly){
+  stopAudio();flipped=false;renderVocabBody();return;
+ }
+ // Keep the current card face, position and audio intact.
+ button.classList.toggle("active",!active);button.setAttribute("aria-pressed",String(!active));
+ const title=active?"Add to favorites":"Remove from favorites";button.setAttribute("aria-label",title);button.title=title;
+}
+function moveVocabCard(delta){
+ if(state.view!=="vocabulary"||state.vocabMode!=="flashcards")return;
+ const words=deckWords(),next=flashIndex+delta;
+ if(next<0||next>=words.length)return;
+ flashIndex=next;flipped=false;stopAudio();renderVocabBody();
+}
+function openVocabCard(key){
+ if(state.view!=="vocabulary"||state.vocabMode!=="list"||dialog.open)return;
+ const index=deckWords().findIndex(w=>vocabKey(w)===key);
+ if(index<0)return;
+ stopAudio();state.vocabMode="flashcards";flashIndex=index;flipped=false;persist();renderVocab();scrollTop();
+}
+function ratings(w){return '<div class="rating" aria-label="Confidence for '+esc(w.en)+'">'+["Weak","Medium","Strong"].map(r=>'<button class="'+r.toLowerCase()+' '+(state.ratings[w.id]===r?'selected':'')+'" data-rating="'+r+'" data-word="'+esc(w.id)+'" aria-pressed="'+(state.ratings[w.id]===r)+'">'+r+'</button>').join("")+'</div>'}
 function toolbarButton(action,ico,title,extra=""){return '<button class="toolbar-button" data-action="'+action+'" aria-label="'+esc(title)+'" title="'+esc(title)+'">'+icon(ico)+extra+'</button>'}
 function renderVocab(){
- const count=state.collections.length+state.lessonFilters.length+state.strengthFilters.length;
+ const count=state.collections.length+state.lessonFilters.length+state.strengthFilters.length+Number(state.favoritesOnly);
  main.innerHTML='<header class="page-header vocab-heading"><h1>Vocabulary</h1><div class="toolbar" aria-label="Vocabulary controls">'+toolbarButton("filter","filter","Filter vocabulary",count?'<span class="filter-badge">'+count+'</span>':'')+toolbarButton("audio-sheet","audio","Vocabulary audio")+toolbarButton("mode",state.vocabMode==="list"?"card":"list",state.vocabMode==="list"?"Switch to card view":"Switch to list view")+toolbarButton("settings","gear","Vocabulary settings")+'</div></header><div id="vocab-body"></div>';
  renderVocabBody();
 }
 function renderVocabBody(){
  const host=document.getElementById("vocab-body");if(!host)return;const words=deckWords();
- if(!words.length){host.innerHTML='<div class="empty">No matching words.<button class="btn" data-action="filter">Change filters</button></div>';return}
+ if(!words.length){host.innerHTML='<div class="empty">'+(state.favoritesOnly?'No favorite words match your filters.':'No matching words.')+'<button class="btn" data-action="filter">Change filters</button></div>';return}
  if(state.vocabMode==="list"){
-  host.innerHTML='<section class="vocab-list" aria-label="Vocabulary list">'+words.map(w=>'<button class="vocab-list-row" data-speak="'+esc(w.ar)+'" data-voice="vocab" aria-label="Listen to '+esc(w.en)+'"><span class="list-en">'+(state.vocabEnglish?esc(w.en):'')+'</span><span class="list-ar" lang="ar" dir="rtl">'+(state.vocabArabic?showAr(w.ar):'')+'</span><span class="list-tr">'+(state.vocabTranslit?esc(w.tr):'')+'</span></button>').join("")+'</section>';
+  host.innerHTML='<section class="vocab-list" aria-label="Vocabulary list">'+words.map(w=>'<button class="vocab-list-row" data-vocab-key="'+esc(vocabKey(w))+'" title="Tap to listen · Hold to open card (Shift+Enter)" data-speak="'+esc(w.ar)+'" data-voice="vocab" aria-label="Listen to '+esc(w.en)+'; hold or press Shift+Enter to open card"><span class="list-en">'+(state.vocabEnglish?esc(w.en):'')+'</span><span class="list-ar" lang="ar" dir="rtl">'+(state.vocabArabic?showAr(w.ar):'')+'</span><span class="list-tr">'+(state.vocabTranslit?esc(w.tr):'')+'</span></button>').join("")+'</section>';
   return;
  }
  flashIndex=Math.max(0,Math.min(words.length-1,flashIndex));const w=words[flashIndex],arFront=state.front==="ar",useAr=flipped?!arFront:arFront;
- host.innerHTML='<div class="flash-wrap"><div class="flash-top"><span>Card '+(flashIndex+1)+' of '+words.length+'</span><span class="collection-label">'+(w.kind==="supplemental"?"Extended":"Standard")+'</span></div><button class="flash" data-action="flip" aria-label="Flip vocabulary card">'+(useAr?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'<div class="word-en">'+esc(w.en)+'</div>')+(flipped&&state.vocabTranslit?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'<span class="flash-hint">'+(flipped?'Tap to see front':'Tap to reveal')+'</span></button><div class="flash-controls"><button class="btn" data-action="card-prev" '+(!flashIndex?'disabled':'')+'>Previous</button>'+audioButton(w.ar)+'<button class="btn primary" data-action="card-next" '+(flashIndex===words.length-1?'disabled':'')+'>Next</button></div><div class="flash-rating"><span>How well do you know this word?</span>'+ratings(w)+'</div></div>';
+ host.innerHTML='<div class="flash-wrap"><div class="flash-top"><span>Card '+(flashIndex+1)+' of '+words.length+'</span><span class="collection-label">'+(w.kind==="supplemental"?"Extended":"Standard")+'</span></div><button class="flash vocab-flash" data-action="flip" aria-label="Flip vocabulary card">'+(useAr?'<div class="word-ar" lang="ar" dir="rtl">'+showAr(w.ar)+'</div>':'<div class="word-en">'+esc(w.en)+'</div>')+(useAr&&state.vocabTranslit&&w.tr?'<div class="word-tr">'+esc(w.tr)+'</div>':'')+'<span class="flash-hint">'+(flipped?'Tap to see front':'Tap to reveal')+'</span></button><div class="flash-controls"><button class="btn" data-action="card-prev" '+(!flashIndex?'disabled':'')+'>Previous</button><div class="vocab-card-tools">'+audioButton(w.ar)+vocabStarButton(w)+'</div><button class="btn primary" data-action="card-next" '+(flashIndex===words.length-1?'disabled':'')+'>Next</button></div><div class="flash-rating"><span>How well do you know this word?</span>'+ratings(w)+'</div></div>';
 }
 const chip=(group,value,title,selected)=>'<button class="chip '+(selected?'active':'')+'" data-filter="'+esc(group)+'" data-value="'+esc(value)+'" aria-pressed="'+selected+'">'+esc(title)+'</button>';
 function renderSheet(){
  const header=title=>'<header class="sheet-head"><h2>'+title+'</h2><button class="toolbar-button" data-action="close-sheet" aria-label="Close">'+icon("close")+'</button></header>';
  if(sheetType==="filter"){
-   dialog.innerHTML=header("Filter vocabulary")+'<div class="sheet-content"><label class="search-label" for="word-search">Search</label><input id="word-search" type="search" placeholder="Search English or Arabic" value="'+esc(search)+'"><h3>Collections</h3><div class="chips">'+[["standard","Standard"],["extended","Extended"]].map(([v,t])=>chip("collections",v,t,state.collections.includes(v))).join("")+'</div><h3>Lessons</h3><div class="chips">'+lessons.map(l=>chip("lessonFilters",l.id,label(l),state.lessonFilters.includes(l.id))).join("")+'</div><h3>Word strength</h3><div class="chips">'+["Strong","Medium","Weak","Unrated"].map(r=>chip("strengthFilters",r,r,state.strengthFilters.includes(r))).join("")+'</div></div><footer class="sheet-footer"><button class="btn" data-action="clear-filters">Clear all</button><button class="btn primary" data-action="close-sheet">Done · <span id="filtered-count">'+deckWords().length+'</span> words</button></footer>';
+   dialog.innerHTML=header("Filter vocabulary")+'<div class="sheet-content"><label class="search-label" for="word-search">Search</label><input id="word-search" type="search" placeholder="Search English or Arabic" value="'+esc(search)+'"><h3>Collections</h3><div class="chips">'+[["standard","Standard"],["extended","Extended"]].map(([v,t])=>chip("collections",v,t,state.collections.includes(v))).join("")+'</div><h3>Favorites</h3><div class="chips">'+chip("favoritesOnly","true","Favorites only",state.favoritesOnly)+'</div><h3>Lessons</h3><div class="chips">'+lessons.map(l=>chip("lessonFilters",l.id,label(l),state.lessonFilters.includes(l.id))).join("")+'</div><h3>Word strength</h3><div class="chips">'+["Strong","Medium","Weak","Unrated"].map(r=>chip("strengthFilters",r,r,state.strengthFilters.includes(r))).join("")+'</div></div><footer class="sheet-footer"><button class="btn" data-action="clear-filters">Clear all</button><button class="btn primary" data-action="close-sheet">Done · <span id="filtered-count">'+deckWords().length+'</span> words</button></footer>';
  }else if(sheetType==="settings"){
    dialog.innerHTML=header("Study options")+'<div class="sheet-content"><h3>Show in list</h3><div class="chips">'+toggleButton("vocabEnglish","English",state.vocabEnglish)+toggleButton("vocabArabic","Arabic",state.vocabArabic)+toggleButton("vocabTranslit","Transliteration",state.vocabTranslit)+'</div><h3>Arabic</h3><div class="chips">'+toggleButton("harakat","Harakat",state.harakat)+'</div><h3>Flashcard front</h3><div class="chips">'+chip("front","ar","Arabic",state.front==="ar")+chip("front","en","English",state.front==="en")+'</div></div><footer class="sheet-footer"><button class="btn primary" data-action="close-sheet">Done</button></footer>';
  }else if(sheetType==="audio"){
@@ -541,11 +572,13 @@ document.addEventListener("click",ev=>{
  }
  if(d.filter){
   if(d.filter==="front")state.front=d.value;
+  else if(d.filter==="favoritesOnly")state.favoritesOnly=!state.favoritesOnly;
   else if(["collections","lessonFilters","strengthFilters"].includes(d.filter)){const values=state[d.filter];state[d.filter]=values.includes(d.value)?values.filter(v=>v!==d.value):[...values,d.value]}
   else return;
   flashIndex=0;flipped=false;persist();renderVocab();renderSheet();return
  }
  if(d.reviewStar){toggleReviewStar(d.reviewStar,b);return}
+ if(d.vocabStar){toggleVocabStar(d.vocabStar,b);return}
  if(d.speak){speak(d.speak,d.voice||"vocab",b);return}
  if(d.rating){state.ratings[d.word]=state.ratings[d.word]===d.rating?undefined:d.rating;persist();renderVocabBody();return}
  switch(d.action){
@@ -558,14 +591,61 @@ document.addEventListener("click",ev=>{
  case "previous":prevNext(-1);break;case "next":prevNext(1);break;case "complete":toggleComplete();break;case "to-vocab":selectView("vocabulary");break;
  case "filter":openSheet("filter");break;case "settings":openSheet("settings");break;case "audio-sheet":openSheet("audio");break;
  case "close-sheet":closeSheet();break;
- case "clear-filters":state.collections=[];state.lessonFilters=[];state.strengthFilters=[];search="";flashIndex=0;flipped=false;persist();renderVocab();renderSheet();break;
+ case "clear-filters":state.collections=[];state.lessonFilters=[];state.strengthFilters=[];state.favoritesOnly=false;search="";flashIndex=0;flipped=false;persist();renderVocab();renderSheet();break;
  case "mode":stopAudio();state.vocabMode=state.vocabMode==="list"?"flashcards":"list";flashIndex=0;flipped=false;persist();renderVocab();break;
  case "flip":flipped=!flipped;renderVocabBody();break;
- case "card-prev":flashIndex--;flipped=false;stopAudio();renderVocabBody();break;
- case "card-next":flashIndex++;flipped=false;stopAudio();renderVocabBody();break;
+ case "card-prev":moveVocabCard(-1);break;
+ case "card-next":moveVocabCard(1);break;
  case "start-queue":startQueue();break;case "stop-queue":stopAudio();break;
  case "lesson-playback":startLessonPlayback();break;
  }
+});
+// Long presses open the selected card on release; short presses still play audio.
+let vocabPress=null,vocabSwipe=null,suppressVocabClick=false;
+document.addEventListener("pointerdown",ev=>{
+ suppressVocabClick=false;
+ if(!ev.isPrimary||ev.button!==0){vocabPress=null;vocabSwipe=null;return}
+ const row=ev.target.closest?.(".vocab-list-row");
+ vocabPress=row?{id:ev.pointerId,key:row.dataset.vocabKey,row,x:ev.clientX,y:ev.clientY,start:performance.now()}:null;
+ const card=ev.target.closest?.(".vocab-flash");
+ vocabSwipe=card?{id:ev.pointerId,card,x:ev.clientX,y:ev.clientY}:null;
+ if(card){try{card.setPointerCapture(ev.pointerId)}catch{}}
+});
+document.addEventListener("pointermove",ev=>{
+ if(vocabPress&&vocabPress.id===ev.pointerId&&Math.hypot(ev.clientX-vocabPress.x,ev.clientY-vocabPress.y)>10)vocabPress=null;
+});
+document.addEventListener("pointercancel",ev=>{
+ if(vocabPress?.id===ev.pointerId)vocabPress=null;
+ if(vocabSwipe?.id===ev.pointerId)vocabSwipe=null;
+});
+window.addEventListener("scroll",()=>{vocabPress=null},{capture:true,passive:true});
+window.addEventListener("blur",()=>{vocabPress=null;vocabSwipe=null});
+document.addEventListener("pointerup",ev=>{
+ if(vocabSwipe?.id===ev.pointerId){
+  const swipe=vocabSwipe;vocabSwipe=null;
+  const dx=ev.clientX-swipe.x,dy=ev.clientY-swipe.y;
+  if(swipe.card.isConnected&&Math.abs(dx)>=45&&Math.abs(dx)>Math.abs(dy)*1.2){
+   suppressVocabClick=true;moveVocabCard(dx>0?1:-1);
+  }
+  return;
+ }
+ const press=vocabPress;if(!press||press.id!==ev.pointerId)return;
+ vocabPress=null;
+ if(performance.now()-press.start<500||Math.hypot(ev.clientX-press.x,ev.clientY-press.y)>10||
+    !press.row.isConnected||!press.row.contains(ev.target))return;
+ suppressVocabClick=true;openVocabCard(press.key);
+});
+document.addEventListener("click",ev=>{
+ // A long press or swipe must not also play audio or flip the newly rendered card.
+ if(!suppressVocabClick||ev.detail===0)return;
+ suppressVocabClick=false;ev.preventDefault();ev.stopImmediatePropagation();
+},true);
+main.addEventListener("contextmenu",ev=>{if(ev.target.closest?.(".vocab-list-row"))ev.preventDefault()});
+main.addEventListener("keydown",ev=>{
+ const row=ev.target.closest?.(".vocab-list-row");
+ if(row&&ev.key==="Enter"&&ev.shiftKey){ev.preventDefault();openVocabCard(row.dataset.vocabKey)}
+ const card=ev.target.closest?.(".vocab-flash");
+ if(card&&!dialog.open&&["ArrowLeft","ArrowRight"].includes(ev.key)){ev.preventDefault();moveVocabCard(ev.key==="ArrowRight"?1:-1);document.querySelector(".vocab-flash")?.focus({preventScroll:true})}
 });
 // Swipes only affect the review card; vertical scrolling remains native.
 main.addEventListener("pointerdown",ev=>{
@@ -602,4 +682,5 @@ document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=e
 if(location.hash==="#vocabulary")state.view="vocabulary";
 if(location.hash==="#grammar")state.view="grammar";
 render();
+
 
