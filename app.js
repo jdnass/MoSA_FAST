@@ -3,9 +3,10 @@ const lessons=window.MOSA_LESSONS;
 const main=document.getElementById("main-area");
 const dialog=document.getElementById("study-dialog");
 const KEY="mosa-fast-study-v1";
-const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{}};
+const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{},reviewStars:[]};
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let state={...defaults,...saved,sections:{...defaults.sections,...saved.sections},completed:{...saved.completed},ratings:{...saved.ratings}};
+state.reviewStars=Array.isArray(state.reviewStars)?[...new Set(state.reviewStars.filter(key=>typeof key==="string"))]:[];
 if(!saved.collections && saved.collection)state.collections=saved.collection==="all"?["standard","extended"]:saved.collection==="supplemental"?["extended"]:["standard"];
 state.collections=Array.isArray(state.collections)?state.collections.filter(c=>["standard","extended"].includes(c)):["standard"];
 state.lessonFilters=Array.isArray(state.lessonFilters)?state.lessonFilters.filter(id=>lessons.some(l=>l.id===id)):[];
@@ -16,7 +17,7 @@ if(!["lessons","vocabulary"].includes(state.view))state.view="lessons";
 if(!["list","flashcards"].includes(state.vocabMode))state.vocabMode="list";
 if(!["sublesson","lesson"].includes(state.lessonPlaybackScope))state.lessonPlaybackScope="sublesson";
 if(!["ar","en-ar"].includes(state.lessonPlaybackLanguage))state.lessonPlaybackLanguage="ar";
-let openThread=false,flashIndex=0,flipped=false,search="",sheetType="",toastTimer;
+let openThread=false,lessonTab="conversation",reviewStep=0,reviewPointer=null,ignoreReviewClick=false,flashIndex=0,flipped=false,search="",sheetType="",toastTimer;
 const esc=x=>String(x??"").replace(/[&<>"']/g,z=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[z]));
 const bare=x=>String(x).replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]/g,"");
 const norm=x=>bare(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[أإآ]/g,"ا").replace(/ـ/g,"");
@@ -31,8 +32,8 @@ const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
 const voiceFor=(l,m)=>m.speaker==="narrator"?(l.narratorVoice||"vocab"):m.speaker==="james"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
-function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;flashIndex=0;flipped=false;persist();render();scrollTop()}
-function selectLesson(i){if(!lessons[i])return;stopAudio();state.lesson=i;state.view="lessons";openThread=true;persist();render();scrollTop()}
+function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;lessonTab="conversation";reviewStep=0;flashIndex=0;flipped=false;persist();render();scrollTop()}
+function selectLesson(i){if(!lessons[i])return;stopAudio();state.lesson=i;state.view="lessons";openThread=true;lessonTab="conversation";reviewStep=0;persist();render();scrollTop()}
 function selectSection(i){const l=lesson();if(!l.sections[i])return;stopAudio();state.sections[l.id]=i;persist();render();scrollTop()}
 function prevNext(delta){const l=lesson(),i=sectionIndex()+delta;if(i>=0&&i<l.sections.length)selectSection(i);else if(lessons[state.lesson+delta]){state.lesson+=delta;selectSection(delta===1?0:lesson().sections.length-1)}}
 function toggleComplete(){const key=completionKey(lesson(),sectionIndex());state.completed[key]=!state.completed[key];persist();renderLessonFooter()}
@@ -49,6 +50,7 @@ const icon=(name)=>{
   messages:'<path d="M21 11.5a8 8 0 0 1-8 8H7l-4 2v-6a8 8 0 0 1 8-12h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/>',
   book:'<path d="M12 5v16M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
   volume:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/>',
+  star:'<path d="m12 3 2.8 5.7 6.3.9-4.55 4.45 1.08 6.25L12 17.35 6.37 20.3l1.08-6.25L2.9 9.6l6.3-.9L12 3Z"/>',
   play:'<path d="m8 5 12 7-12 7z" fill="currentColor" stroke="none"/>',
   stop:'<rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor" stroke="none"/>',
   close:'<path d="m6 6 12 12M18 6 6 18"/>'
@@ -59,7 +61,7 @@ function renderShell(){
  document.querySelectorAll("[data-view]").forEach(el=>{if(el.classList.contains("brand"))return;const active=el.dataset.view===state.view;el.classList.toggle("active",active);el.setAttribute("aria-current",active?"page":"false")});
 }
 const toggleButton=(name,label,on)=>'<button class="setting '+(on?'active':'')+'" data-toggle="'+name+'" aria-pressed="'+on+'">'+esc(label)+'</button>';
-function audioButton(ar,voice="vocab"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to Arabic" title="Play ElevenLabs audio">'+icon("volume")+'</button>'}
+function audioButton(ar,voice="vocab",language="Arabic"){return '<button class="audio-btn" data-speak="'+esc(ar)+'" data-voice="'+esc(voice)+'" aria-label="Listen to '+esc(language)+'" title="Play '+esc(language)+' audio">'+icon("volume")+'</button>'}
 // Matching line artwork and tinted tile for every lesson, including older chapters.
 const chapterIcons={
   "arabic-language": [
@@ -320,13 +322,73 @@ function lessonPlaybackControls(){
  const ready=englishPlaybackReady(lesson(),state.lessonPlaybackScope,sectionIndex()),language=ready?state.lessonPlaybackLanguage:"ar";
  return '<div class="lesson-playback"><div class="lesson-playback-options"><label class="playback-scope-label" for="lesson-playback-scope">Playback range</label><select id="lesson-playback-scope" data-select="lesson-playback-scope"><option value="sublesson" '+(state.lessonPlaybackScope==="sublesson"?'selected':'')+'>Current sublesson</option><option value="lesson" '+(state.lessonPlaybackScope==="lesson"?'selected':'')+'>Entire lesson</option></select><label class="playback-scope-label" for="lesson-playback-language">Audio language</label><select id="lesson-playback-language" data-select="lesson-playback-language"><option value="ar" '+(language==="ar"?'selected':'')+'>Arabic only</option><option value="en-ar" '+(language==="en-ar"?'selected':'')+' '+(!ready?'disabled':'')+'>English → Arabic'+(!ready?' (unavailable)':'')+'</option></select></div><button id="lesson-playback-button" class="btn primary lesson-playback-button" data-action="lesson-playback" aria-pressed="false">'+icon("play")+' Play audio</button><div id="lesson-playback-status" class="lesson-playback-status" role="status" aria-live="polite"></div></div>';
 }
+// Preserve stars across insertions by using content-based sentence identities.
+function reviewEntries(l){
+ const sectionCounts=new Map();
+ return l.sections.flatMap((s,section)=>{
+  const sectionOccurrence=sectionCounts.get(s.title)||0;sectionCounts.set(s.title,sectionOccurrence+1);
+  const seen=new Map();
+  return s.lines.map((m,line)=>{
+   const signature=JSON.stringify([m.speaker,m.ar,m.en]),occurrence=seen.get(signature)||0;
+   seen.set(signature,occurrence+1);
+   return {message:m,section,line,key:JSON.stringify([l.id,s.title,sectionOccurrence,signature,occurrence])};
+  });
+ });
+}
+function reviewDeck(l=lesson()){
+ const stars=new Set(state.reviewStars);
+ return reviewEntries(l).filter(entry=>stars.has(entry.key));
+}
+function starButton(key){
+ const active=state.reviewStars.includes(key),title=active?"Remove from review":"Add to review";
+ return '<button class="review-star'+(active?' active':'')+'" data-review-star="'+esc(key)+'" aria-pressed="'+active+'" aria-label="'+title+'" title="'+title+'">'+icon("star")+'</button>';
+}
+function lessonTabs(l){
+ return '<div class="lesson-tabs" role="group" aria-label="Lesson mode"><button class="lesson-tab'+(lessonTab==="conversation"?' active':'')+'" data-action="lesson-conversation" aria-pressed="'+(lessonTab==="conversation")+'">Conversation</button><button class="lesson-tab'+(lessonTab==="review"?' active':'')+'" data-action="lesson-review" aria-pressed="'+(lessonTab==="review")+'">Review <span id="review-count" class="review-count">'+reviewDeck(l).length+'</span></button></div>';
+}
+function selectLessonTab(tab){
+ if(lessonTab===tab)return;
+ stopAudio();lessonTab=tab;reviewStep=0;reviewPointer=null;ignoreReviewClick=false;renderLesson();scrollTop();
+}
+function toggleReviewStar(key,button){
+ if(!openThread||state.view!=="lessons"||!reviewEntries(lesson()).some(entry=>entry.key===key))return;
+ const active=state.reviewStars.includes(key);
+ state.reviewStars=active?state.reviewStars.filter(x=>x!==key):[...state.reviewStars,key];persist();
+ if(lessonTab==="review"){
+  stopAudio();const count=reviewDeck().length;
+  reviewStep=Math.max(0,Math.min(Math.floor(reviewStep/2),count-1))*2;
+  renderLesson();return;
+ }
+ button.classList.toggle("active",!active);
+ button.setAttribute("aria-pressed",String(!active));
+ const title=active?"Add to review":"Remove from review";
+ button.setAttribute("aria-label",title);button.title=title;
+ const count=document.getElementById("review-count");if(count)count.textContent=reviewDeck().length;
+}
+function renderReview(l){
+ const deck=reviewDeck(l),host=document.getElementById("lesson-review");
+ if(!host)return;
+ if(!deck.length){host.innerHTML='<div class="empty review-empty">'+icon("star")+'<strong>No starred sentences yet</strong><span>Star any sentence in this lesson to practice it here.</span><button class="btn" data-action="lesson-conversation">Return to conversation</button></div>';return}
+ reviewStep=Math.max(0,Math.min(deck.length*2-1,reviewStep));
+ const i=Math.floor(reviewStep/2),isAr=reviewStep%2===1,{message:m,key}=deck[i],voice=voiceFor(l,m);
+ host.innerHTML='<div class="review-top"><span>Starred sentences</span><span>Sentence '+(i+1)+' of '+deck.length+'</span></div><button class="flash review-flash" data-action="review-flip" aria-label="'+(isAr?'Show English':'Reveal Arabic')+'"><span class="review-face">'+(isAr?'Arabic':'English')+'</span>'+(isAr?'<span class="review-ar" lang="ar" dir="rtl">'+showAr(m.ar)+'</span>':'<span class="review-en" lang="en">'+esc(m.en)+'</span>')+'<span class="flash-hint">'+(isAr?'Tap to show English':'Tap to reveal Arabic')+'</span></button><div class="review-controls"><button class="btn review-arrow" data-action="review-prev" aria-label="Previous step" '+(reviewStep===0?'disabled':'')+'>'+icon("left")+'</button><div class="review-card-tools">'+audioButton(isAr?m.ar:m.en,isAr?voice:"en-"+voice,isAr?"Arabic":"English")+starButton(key)+'</div><button class="btn primary review-arrow" data-action="review-next" aria-label="Next step" '+(reviewStep===deck.length*2-1?'disabled':'')+'>'+icon("right")+'</button></div><div class="review-swipe-hint">Swipe right for next sentence · Left to go back</div>';
+}
+function moveReview(delta,skipSentence=false){
+ const deck=reviewDeck();if(!deck.length)return;
+ const next=skipSentence?(Math.floor(reviewStep/2)+1)*2:reviewStep+delta;
+ if(next<0||next>=deck.length*2)return;
+ stopAudio();reviewStep=next;renderReview(lesson());
+}
 function renderLesson(){
  if(!openThread){renderInbox();return}
  const l=lesson(),i=sectionIndex(),s=l.sections[i];
- main.innerHTML='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+toggleButton("dialogueEnglish","English",state.dialogueEnglish)+toggleButton("harakat","Harakat",state.harakat)+'</div></header><div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat'+(s.kind==="sentences"?' sentence-list':'')+'"'+(s.kind==="sentences"?' aria-label="Supplemental sentences"':'')+'>'+s.lines.map((m,lineIndex)=>{
-   if(s.kind==="sentences")return '<article class="message sentence" data-line-index="'+lineIndex+'"><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
+ const heading='<button class="back" data-action="back">'+icon("left")+' Lessons</button><header class="page-header conversation-heading"><h1>'+esc(label(l))+'</h1><div class="settings">'+(lessonTab==="conversation"?toggleButton("dialogueEnglish","English",state.dialogueEnglish):'')+toggleButton("harakat","Harakat",state.harakat)+'</div></header>'+lessonTabs(l);
+ if(lessonTab==="review"){main.innerHTML=heading+'<section class="flash-wrap lesson-review" id="lesson-review" aria-label="Review starred sentences"></section>';renderReview(l);return}
+ const entries=reviewEntries(l).filter(entry=>entry.section===i);
+ main.innerHTML=heading+'<div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat'+(s.kind==="sentences"?' sentence-list':'')+'"'+(s.kind==="sentences"?' aria-label="Supplemental sentences"':'')+'>'+s.lines.map((m,lineIndex)=>{
+   if(s.kind==="sentences")return '<article class="message sentence" data-line-index="'+lineIndex+'"><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+starButton(entries[lineIndex].key)+'</div></article>';
    const mine=m.speaker==="james";
-   return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l,s)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+'</div></article>';
+   return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l,s)))+'</span><div class="bubble"><div class="arabic-text" lang="ar" dir="rtl">'+showAr(m.ar)+'</div>'+(state.dialogueEnglish?'<div class="message-en">'+esc(m.en)+'</div>':'')+'</div><div class="bubble-tools">'+audioButton(m.ar,voiceFor(l,m))+starButton(entries[lineIndex].key)+'</div></article>';
  }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div>';
  renderLessonFooter();
  updateLessonPlaybackUI();
@@ -436,7 +498,7 @@ function updateLessonPlaybackUI(){
 }
 function startLessonPlayback(){
  if(lessonRun){stopAudio();return}
- if(state.view!=="lessons"||!openThread)return;
+ if(state.view!=="lessons"||!openThread||lessonTab!=="conversation")return;
  stopAudio();
  const l=lesson(),scope=state.lessonPlaybackScope,language=englishPlaybackReady(l,scope,sectionIndex())?state.lessonPlaybackLanguage:"ar",items=conversationPlaylist(l,scope,sectionIndex(),language);
  if(!items.length){notify("There are no recordings in this selection.");return}
@@ -475,7 +537,7 @@ document.addEventListener("click",ev=>{
  if(d.lesson!==undefined){selectLesson(Number(d.lesson));return}
  if(d.toggle){const k=d.toggle;if(!Object.prototype.hasOwnProperty.call(defaults,k))return;
   if(["vocabArabic","vocabEnglish","vocabTranslit"].includes(k)&&state[k]&&["vocabArabic","vocabEnglish","vocabTranslit"].filter(x=>state[x]).length===1){notify("Keep at least one vocabulary field visible.");return}
-  state[k]=!state[k];persist();render();if(sheetType)renderSheet();return
+  if(state.view==="lessons"&&lessonTab==="review")stopAudio();state[k]=!state[k];persist();render();if(sheetType)renderSheet();return
  }
  if(d.filter){
   if(d.filter==="front")state.front=d.value;
@@ -483,10 +545,16 @@ document.addEventListener("click",ev=>{
   else return;
   flashIndex=0;flipped=false;persist();renderVocab();renderSheet();return
  }
+ if(d.reviewStar){toggleReviewStar(d.reviewStar,b);return}
  if(d.speak){speak(d.speak,d.voice||"vocab",b);return}
  if(d.rating){state.ratings[d.word]=state.ratings[d.word]===d.rating?undefined:d.rating;persist();renderVocabBody();return}
  switch(d.action){
- case "back":stopAudio();openThread=false;renderInbox();scrollTop();break;
+ case "back":stopAudio();openThread=false;lessonTab="conversation";reviewStep=0;renderInbox();scrollTop();break;
+ case "lesson-conversation":selectLessonTab("conversation");break;
+ case "lesson-review":selectLessonTab("review");break;
+ case "review-flip":if(ignoreReviewClick){ignoreReviewClick=false;break}moveReview(reviewStep%2?-1:1);break;
+ case "review-prev":moveReview(-1);break;
+ case "review-next":moveReview(1);break;
  case "previous":prevNext(-1);break;case "next":prevNext(1);break;case "complete":toggleComplete();break;case "to-vocab":selectView("vocabulary");break;
  case "filter":openSheet("filter");break;case "settings":openSheet("settings");break;case "audio-sheet":openSheet("audio");break;
  case "close-sheet":closeSheet();break;
@@ -498,6 +566,25 @@ document.addEventListener("click",ev=>{
  case "start-queue":startQueue();break;case "stop-queue":stopAudio();break;
  case "lesson-playback":startLessonPlayback();break;
  }
+});
+// Swipes only affect the review card; vertical scrolling remains native.
+main.addEventListener("pointerdown",ev=>{
+ const card=ev.target.closest(".review-flash");
+ if(!card||!ev.isPrimary||ev.button!==0)return;
+ ignoreReviewClick=false;reviewPointer={id:ev.pointerId,x:ev.clientX,y:ev.clientY};
+ try{card.setPointerCapture(ev.pointerId)}catch{}
+});
+main.addEventListener("pointerup",ev=>{
+ if(!reviewPointer||reviewPointer.id!==ev.pointerId)return;
+ const dx=ev.clientX-reviewPointer.x,dy=ev.clientY-reviewPointer.y;reviewPointer=null;
+ if(Math.abs(dx)<45||Math.abs(dx)<=Math.abs(dy)*1.2)return;
+ ignoreReviewClick=true;moveReview(dx>0?1:-1,dx>0);
+});
+main.addEventListener("pointercancel",()=>{reviewPointer=null;ignoreReviewClick=false});
+document.addEventListener("keydown",ev=>{
+ if(state.view!=="lessons"||!openThread||lessonTab!=="review"||dialog.open||!["ArrowLeft","ArrowRight"].includes(ev.key))return;
+ if(ev.target.closest?.("input,select,textarea,[contenteditable]"))return;
+ ev.preventDefault();moveReview(ev.key==="ArrowRight"?1:-1);
 });
 dialog.addEventListener("close",()=>{sheetType=""});
 dialog.addEventListener("click",ev=>{if(ev.target===dialog){const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)closeSheet()}});
