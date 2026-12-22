@@ -66,7 +66,7 @@ dialog{border:1px solid var(--line);background:white;color:var(--ink);border-rad
 @media(max-width:700px){.mobile-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.grammar-section{padding:14px}.grammar-table th,.grammar-table td{padding:8px;min-width:64px}.grammar-table-ar{font-size:18px}.grammar-context-actions{flex-wrap:wrap}.grammar-heading .grammar-subtitle{font-size:13px}.grammar-part-row{grid-template-columns:42px minmax(0,1fr) 18px;gap:11px;padding:14px 12px}.grammar-part-row .thread-icon{width:42px;height:42px}.grammar-chapter-row{padding:12px}.grammar-settings .setting{padding:7px 9px;font-size:12px}}
 
 
-/* Vocabulary card favorites and scroll-safe press-and-hold. */
+/* Vocabulary card favorites and double-tap navigation. */
 .vocab-list-row{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .vocab-card-tools{display:flex;align-items:center;gap:6px}
 .vocab-card-tools .audio-btn,.vocab-star{min-width:44px;min-height:44px}
@@ -76,3 +76,24 @@ dialog{border:1px solid var(--line);background:white;color:var(--ink);border-rad
 .vocab-star.active .icon{fill:currentColor}
 @media(max-width:380px){.flash-controls{gap:7px}.flash-controls .btn{padding-inline:10px}.vocab-card-tools{gap:5px}}
 .vocab-flash{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:24px 24px 42px;overflow-wrap:anywhere}
+
+
+
+/* Independent text scales and optional sentence-level display widgets. */
+.chat .arabic-text,.lesson-size-preview .arabic-text{font-size:calc(clamp(22px,4.8vw,27px) * var(--lesson-text-scale,1))}
+.chat .message-en,.lesson-size-preview .message-en{font-size:calc(13px * var(--lesson-text-scale,1))}
+.message-en[hidden]{display:none}
+.sentence-widget{display:inline-flex;justify-content:center;align-items:center;min-width:44px;min-height:44px;background:#eef3fa;color:var(--blue-dark);border-radius:9px;padding:8px;font-size:13px;font-weight:750}
+.sentence-widget.active{background:#dceaff;color:var(--blue-dark);box-shadow:inset 0 0 0 1px #accaff}
+.harakat-symbol{font-family:var(--arabic);font-size:23px;line-height:1.1}
+.bubble-tools{flex-wrap:wrap;max-width:100%}
+.vocab-flash .word-ar,.vocab-size-preview .word-ar{font-size:calc(clamp(29px,7vw,40px) * var(--vocab-text-scale,1));max-width:100%;overflow-wrap:anywhere}
+.vocab-flash .word-en,.vocab-size-preview .word-en{font-size:calc(23px * var(--vocab-text-scale,1));max-width:100%;overflow-wrap:anywhere}
+.vocab-flash .word-tr,.vocab-size-preview .word-tr{font-size:calc(16px * var(--vocab-text-scale,1));max-width:100%;overflow-wrap:anywhere;text-align:center}
+.text-size-control{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px}
+.text-size-control label,.text-size-control output{font-size:13px;font-weight:650;color:var(--muted)}
+.sheet-content .text-size-control input[type=range]{grid-column:1/-1;width:100%;padding:0;margin:3px 0 0;accent-color:var(--blue);background:transparent;border:0;min-height:34px}
+.text-size-ends{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}
+.text-size-ends span:last-child{font-size:20px}
+.lesson-size-preview,.vocab-size-preview{margin-top:10px;padding:12px 14px;background:#f4f6fa;border:1px solid var(--line);border-radius:12px}
+.vocab-size-preview{display:flex;flex-direction:column;align-items:center;gap:3px;touch-action:auto}
