@@ -4,6 +4,9 @@ Standalone conversational Modern Standard Arabic course, separate from MoSA.
 ## Use
 The app includes 64 chapters and lesson-specific Standard and Extended vocabulary. Dialogues show grammatical case endings (iʿrāb) and verb endings in context. Vocabulary entries remain in the saved glossary's citation forms. Lessons open from a title-only thread inbox and include a sublesson picker. Vocabulary uses the original MoSA-style toolbar, with Standard and Extended collections, lesson and confidence filters, list and card modes, audio listening, and display settings. Progress and confidence ratings are device-local. Audio uses saved ElevenLabs recordings, with no device-generated speech fallback. Missing recordings are identified in the app.
 
+## Grammar textbook
+A separate Grammar tab contains 56 chapters in eight progressive parts, with worked Arabic examples, transliteration, reference tables, interactive knowledge checks, sentence reconstruction, translation reveal, bookmarks and device-local completion. Each chapter links to a relevant existing FAST conversation; its speaker button uses the exact existing recording when available. No grammar audio is generated. The final-vowel display option is a reading aid rather than a syntactic case-ending filter; knowledge checks preserve the fully vocalized examples. Run `node scripts/test-grammar.cjs` to validate chapter coverage, contextual links, existing recording mappings, study controls and navigation.
+
 ## GitHub Pages
 Publish the main branch from its root directory. All app and service-worker URLs are relative to the project path. HTTPS is needed for progressive web app installation and offline caching. Open the served page on Safari and choose Share → Add to Home Screen to install on iPhone, or use your browser's install option. The site can be used without a network connection after the initial successful load and cache installation; individual MP3 recordings may require internet access.
 

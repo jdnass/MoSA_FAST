@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="./icons/icon-180.png">
 <meta name="description" content="Study Modern Standard Arabic through practical conversations and lesson-specific vocabulary.">
 <title>MoSA FAST</title>
-<link rel="stylesheet" href="styles.css?v=lesson-review-v1">
+<link rel="stylesheet" href="styles.css?v=grammar-v1">
 <script defer src="core.js?v=threads-v3"></script>
 <script defer src="course.js?v=chapters52-60-v1"></script>
 <script defer src="chapters-32-41.js?v=chapters52-60-v1"></script>
@@ -25,7 +25,9 @@
 <script defer src="chapters-61-64.js?v=coverage-final-v1"></script>
 <script defer src="audio-map.js?v=audio-93dfc4077178"></script>
 <script defer src="mosa-vocab-reuse.js?v=reuse-v1"></script>
-<script defer src="app.js?v=lesson-review-v1"></script>
+<script defer src="grammar-data.js?v=grammar-v1"></script>
+<script defer src="grammar.js?v=grammar-v1"></script>
+<script defer src="app.js?v=grammar-v1"></script>
 <script defer src="pwa.js?v=threads-v3"></script>
 </head>
 <body>
@@ -35,6 +37,7 @@
     <nav class="top-tabs" aria-label="Main navigation">
       <button data-view="lessons" class="top-tab">Lessons</button>
       <button data-view="vocabulary" class="top-tab">Vocabulary</button>
+      <button data-view="grammar" class="top-tab">Grammar</button>
     </nav>
   </div>
 </header>
@@ -42,6 +45,7 @@
 <nav class="mobile-nav" aria-label="Main navigation">
   <button data-view="lessons"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8 8 0 0 1-8 8H7l-4 2v-6a8 8 0 0 1 8-12h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/></svg>Lessons</button>
   <button data-view="vocabulary"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></svg>Vocabulary</button>
+  <button data-view="grammar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3zM12 8v13M6 9h3M15 9h3M6 13h3M15 13h3"/></svg>Grammar</button>
 </nav>
 <dialog id="study-dialog" aria-label="Study options"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>

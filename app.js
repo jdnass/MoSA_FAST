@@ -13,7 +13,7 @@ state.lessonFilters=Array.isArray(state.lessonFilters)?state.lessonFilters.filte
 state.strengthFilters=Array.isArray(state.strengthFilters)?state.strengthFilters.filter(s=>["Strong","Medium","Weak","Unrated"].includes(s)):[];
 const savedLessonId=typeof saved.lesson==="number"?["customs","exchange"][saved.lesson]:saved.lesson;
 state.lesson=Math.max(0,lessons.findIndex(l=>l.id===savedLessonId));
-if(!["lessons","vocabulary"].includes(state.view))state.view="lessons";
+if(!["lessons","vocabulary","grammar"].includes(state.view))state.view="lessons";
 if(!["list","flashcards"].includes(state.vocabMode))state.vocabMode="list";
 if(!["sublesson","lesson"].includes(state.lessonPlaybackScope))state.lessonPlaybackScope="sublesson";
 if(!["ar","en-ar"].includes(state.lessonPlaybackLanguage))state.lessonPlaybackLanguage="ar";
@@ -32,7 +32,7 @@ const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
 const voiceFor=(l,m)=>m.speaker==="narrator"?(l.narratorVoice||"vocab"):m.speaker==="james"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
-function selectView(v){if(!["lessons","vocabulary"].includes(v))return;stopAudio();closeSheet();state.view=v;openThread=false;lessonTab="conversation";reviewStep=0;flashIndex=0;flipped=false;persist();render();scrollTop()}
+function selectView(v){if(!["lessons","vocabulary","grammar"].includes(v))return;stopAudio();closeSheet();state.view=v;if(v==="grammar")grammarReset();openThread=false;lessonTab="conversation";reviewStep=0;flashIndex=0;flipped=false;persist();render();scrollTop()}
 function selectLesson(i){if(!lessons[i])return;stopAudio();state.lesson=i;state.view="lessons";openThread=true;lessonTab="conversation";reviewStep=0;persist();render();scrollTop()}
 function selectSection(i){const l=lesson();if(!l.sections[i])return;stopAudio();state.sections[l.id]=i;persist();render();scrollTop()}
 function prevNext(delta){const l=lesson(),i=sectionIndex()+delta;if(i>=0&&i<l.sections.length)selectSection(i);else if(lessons[state.lesson+delta]){state.lesson+=delta;selectSection(delta===1?0:lesson().sections.length-1)}}
@@ -440,7 +440,7 @@ function renderSheet(){
 function openSheet(type){sheetType=type;renderSheet();if(!dialog.open)dialog.showModal()}
 function closeSheet(){if(dialog.open)dialog.close();sheetType=""}
 function updateFilterCount(){const target=document.getElementById("filtered-count");if(target)target.textContent=deckWords().length}
-function render(){renderShell();if(state.view==="vocabulary")renderVocab();else renderLesson()}
+function render(){renderShell();if(state.view==="vocabulary")renderVocab();else if(state.view==="grammar")renderGrammar();else renderLesson()}
 let talking=null,player=null,queue=[],queueIndex=0,queueTimer=null,lessonRun=null;
 function recordingPath(ar,voice){return window.MOSA_FAST_AUDIO?.[voice]?.[ar]||(voice==="vocab"?window.MOSA_REUSED_VOCAB?.[ar]:null)||null}
 function stopAudio(lessonMessage="Playback stopped."){
@@ -600,5 +600,6 @@ document.addEventListener("change",ev=>{
 });
 document.addEventListener("input",ev=>{if(ev.target.id==="word-search"){search=ev.target.value;flashIndex=0;flipped=false;renderVocabBody();updateFilterCount()}});
 if(location.hash==="#vocabulary")state.view="vocabulary";
+if(location.hash==="#grammar")state.view="grammar";
 render();
 
