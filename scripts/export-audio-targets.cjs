@@ -28,8 +28,8 @@ for(const l of MOSA_LESSONS) {
   if(englishLessons&&!englishLessons.has(l.id))continue;
   for(const s of l.sections) {
     for(const m of s.lines) {
-      if(s.kind==="sentences" ? m.speaker!=="narrator" : !["james","other"].includes(m.speaker)) throw new Error("Unknown speaker");
-      const voice = m.speaker === "narrator" ? (l.narratorVoice || "vocab") : m.speaker === "james" ? "me" : l.partnerVoice;
+      if(s.kind==="sentences" ? m.speaker!=="narrator" : !["learner","other"].includes(m.speaker)) throw new Error("Unknown speaker");
+      const voice = m.speaker === "narrator" ? (l.narratorVoice || "vocab") : m.speaker === "learner" ? "me" : l.partnerVoice;
       if(!voice) throw new Error("Assign a voice to this conversation partner");
       if(englishLessons){
         if(typeof m.en!=="string"||!m.en.trim())throw new Error("Missing English translation in "+l.id);

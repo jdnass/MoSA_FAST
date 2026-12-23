@@ -14,7 +14,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "فِي الِاسْتَادِ الرِّيَاضِيِّ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُفَضِّلِينَ التِّنِسَ أَمْ كُرَةَ الْيَدِ؟",
             "en": "Do you prefer tennis or handball?",
             "sourceIds": [
@@ -31,7 +31,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَنْتِ رِيَاضِيَّةٌ أَمْ مُشَجِّعَةٌ فَقَطْ؟",
             "en": "Are you an athlete or just a fan?",
             "sourceIds": [
@@ -50,7 +50,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا نَتِيجَةُ الْمُبَارَاةِ؟ مَنِ الْفَائِزُ؟",
             "en": "What is the score of the match? Who is the winner?",
             "sourceIds": [
@@ -73,7 +73,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "اخْتِيَارُ رِيَاضَةٍ وَالتَّدَرُّبُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُجَرِّبَ كُرَةَ الْقَاعِدَةِ وَالْهُوكِيَ وَالْغُولْفَ.",
             "en": "I want to try baseball, hockey and golf.",
             "sourceIds": [
@@ -93,7 +93,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَصْبَحْتِ أَسْرَعَ؟",
             "en": "Have you become faster?",
             "sourceIds": []
@@ -360,7 +360,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "مُنَاقَشَةُ الْكُتُبِ وَالشِّعْرِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُحِبُّ الْأَدَبَ، وَقَرَأْتُ الْكَثِيرَ مِنَ الرِّوَايَاتِ وَالشِّعْرِ.",
             "en": "I love literature and have read a lot of novels and poetry.",
             "sourceIds": [
@@ -378,7 +378,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَفِي قِصَّةٍ قَرَأْتُهَا يَقُولُ الْبَطَلُ: «رَأَيْتُ صَدِيقًا فِي الْمَنَامِ فَأَخْبَرَنِي بِسِرٍّ».",
             "en": "Yes, and in a story I read, the hero says, “I saw a friend in a dream and he told me a secret.”",
             "sourceIds": [
@@ -401,7 +401,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "التَّرْجَمَةُ وَالْمَعَاجِمُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُتَرْجِمُ نُصُوصًا مِنَ الْعَرَبِيَّةِ إِلَى الْإِنْكِلِيزِيَّةِ.",
             "en": "I translate texts from Arabic into English.",
             "sourceIds": [
@@ -419,7 +419,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدَمَا أَكْتُبُ بِاللُّغَةِ الْعَرَبِيَّةِ، تُتَرْجَمُ أَعْمَالِي إِلَى لُغَاتٍ أُخْرَى؛ فَأَنَا كَاتِبٌ تُتَرْجَمُ نُصُوصُهُ.",
             "en": "When I write in Arabic, my works are translated into other languages; I am a writer whose texts are translated.",
             "sourceIds": [
@@ -623,7 +623,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "ضَمَائِرُ الْمِلْكِيَّةِ وَالْمَفْعُولِ بِهِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذَا كِتَابِي، وَهَذَا كِتَابُكِ. هَلْ تَرَيْنَ كِتَابَهَا وَكِتَابَهُ؟",
             "en": "This is my book, and this is your book. Do you see her book and his book?",
             "sourceIds": [
@@ -644,7 +644,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأُسَاعِدُهُ وَأُسَاعِدُهَا، وَهُمَا سَيُسَاعِدَانِنِي.",
             "en": "I will help him and help her, and they will help me.",
             "sourceIds": [
@@ -664,7 +664,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هُوَ أَعَدَّ الطَّعَامَ بِنَفْسِهِ، وَهِيَ حَضَّرَتِ الْقَهْوَةَ بِنَفْسِهَا.",
             "en": "He prepared the food himself, and she prepared the coffee herself.",
             "sourceIds": [
@@ -678,7 +678,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "رَبْطُ الْأَفْكَارِ وَالْبَدَائِلِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "إِمَّا أَنْ نَذْهَبَ بِالْحَافِلَةِ أَوْ بِالْقِطَارِ لِنَصِلَ مُبَكِّرًا.",
             "en": "Either we go by bus or by train in order to arrive early.",
             "sourceIds": [
@@ -698,7 +698,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كُنْتُمْ فِي الْمَكْتَبِ أَمْ فِي الْمَدْرَسَةِ؟ كَانُوا يَنْتَظِرُونَكُمْ فِي الْمَحَطَّةِ.",
             "en": "Were you all at the office or at school? They were waiting for you at the station.",
             "sourceIds": [
@@ -715,7 +715,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَيْسَ ذَلِكَ مُشْكِلَةً. لَيْسَ لَنَا أَنْ نَذْهَبَ حَتَّى يَحِينَ الْمَوْعِدُ.",
             "en": "That's no problem. We're not to leave until it is time for the appointment.",
             "sourceIds": [
@@ -1075,7 +1075,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "التَّعَرُّفُ عَلَى تَعْبِيرَاتٍ عَامِّيَّةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَسْمَعُ فِي الْحَدِيثِ غَيْرِ الرَّسْمِيِّ كَلِمَةَ «كُوَيِّس». مَا مَعْنَاهَا؟",
             "en": "In informal conversation I hear “kwayyis.” What does it mean?",
             "sourceIds": [
@@ -1093,7 +1093,7 @@ window.MOSA_LESSONS.push(...[
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَمَا الْفَرْقُ بَيْنَ «غَضْبَان» وَ«زَعْلَان»؟",
             "en": "What is the difference between “ghadban” and “za'lan”?",
             "sourceIds": [
@@ -1108,7 +1108,7 @@ window.MOSA_LESSONS.push(...[
             "sourceIds": []
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ «تَعْبَان» وَ«عَطْشَان» تَعْنِيَانِ الشُّعُورَ بِالتَّعَبِ وَالْعَطَشِ؟",
             "en": "Do “ta'ban” and “atshan” mean feeling tired and thirsty?",
             "sourceIds": [
@@ -1129,7 +1129,7 @@ window.MOSA_LESSONS.push(...[
         "arabic": "عِبَارَاتٌ عَامِّيَّةٌ وَمُقَابِلُهَا فِي الْفُصْحَى",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَمِعْتُ عِبَارَةَ «عِنْدِي صُدَاع» وَعِبَارَةَ «عِنْدِي بَرْد» فِي مِصْرَ.",
             "en": "I heard the expressions “I've got a headache” and “I've got a cold” in Egypt.",
             "sourceIds": [
@@ -1144,7 +1144,7 @@ window.MOSA_LESSONS.push(...[
             "sourceIds": []
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَهَلْ كَلِمَةُ «فُلُوس» تَعْنِي الْمَالَ؟",
             "en": "And does “fulus” mean money?",
             "sourceIds": [

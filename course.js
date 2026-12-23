@@ -2,7 +2,7 @@ const line=(speaker,ar,en)=>({speaker,ar,en});
 const sub=(title,arabic,lines)=>({title,arabic,lines});
 const S=(ar,tr,en)=>({ar,tr,en,source:"MoSA FAST supplementary"});
 const V=(id,ar,en,tr,source)=>({id,ar,en,tr,source});
-const M=(ar,en)=>line("other",ar,en), J=(ar,en)=>line("james",ar,en);
+const M=(ar,en)=>line("other",ar,en), J=(ar,en)=>line("learner",ar,en);
 window.MOSA_LESSONS=[
 {
  id:"arabic-language",title:"Arabic Language",arabic:"اللُّغَةُ الْعَرَبِيَّةُ",other:"Man",role:"Man",partnerVoice:"male",
@@ -554,7 +554,7 @@ window.MOSA_LESSONS=[
           "en": "Hello! What would you like to drink?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ قَهْوَةٌ عَرَبِيَّةٌ؟",
           "en": "Do you have Arabic coffee?"
         },
@@ -564,7 +564,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, we also have Turkish coffee and mint tea."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ كَابُوتْشِينُو أَوْ إِسْبْرِيسُو؟",
           "en": "Do you have cappuccino or espresso?"
         },
@@ -574,7 +574,7 @@ window.MOSA_LESSONS=[
           "en": "Yes. Would you like a hot or cold drink?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ فِنْجَانًا مِنَ الْقَهْوَةِ السَّاخِنَةِ مَعَ قَلِيلٍ مِنَ الْحَلِيبِ، مِنْ فَضْلِكَ.",
           "en": "I'd like a cup of hot coffee with a little milk, please."
         },
@@ -584,7 +584,7 @@ window.MOSA_LESSONS=[
           "en": "With or without sugar?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ. وَأُرِيدُ أَيْضًا كُوبًا مِنْ عَصِيرِ الْبُرْتُقَالِ.",
           "en": "Without sugar, please. I'd also like a glass of orange juice."
         },
@@ -594,7 +594,7 @@ window.MOSA_LESSONS=[
           "en": "Would you like ice in the juice?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، مِنْ فَضْلِكَ.",
           "en": "Yes, please."
         },
@@ -604,7 +604,7 @@ window.MOSA_LESSONS=[
           "en": "Will you drink here or would you like your order to go?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لِلْخَارِجِ، شُكْرًا.",
           "en": "To go, thank you."
         }
@@ -621,7 +621,7 @@ window.MOSA_LESSONS=[
           "en": "Good morning. Are you ready to order?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "صَبَاحُ النُّورِ. مَاذَا تُقَدِّمُونَ لِلْفُطُورِ؟",
           "en": "Good morning. What do you serve for breakfast?"
         },
@@ -631,7 +631,7 @@ window.MOSA_LESSONS=[
           "en": "We have eggs, foul medames, labneh and cheese."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ فُطُورٌ غَرْبِيٌّ أَيْضًا؟",
           "en": "Do you also have a Western breakfast?"
         },
@@ -641,7 +641,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, we have pancakes, toast and croissants."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ بَيْضًا وَخُبْزًا عَرَبِيًّا وَزَيْتُونًا، مِنْ فَضْلِكَ.",
           "en": "I'd like eggs, Arabic bread and olives, please."
         },
@@ -651,7 +651,7 @@ window.MOSA_LESSONS=[
           "en": "How would you like the eggs? Boiled or fried?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَقْلِيًّا، مِنْ فَضْلِكَ. وَهَلْ يُمْكِنُنِي أَنْ أَطْلُبَ مَنَاقِيشَ بِالزَّعْتَرِ؟",
           "en": "Fried, please. And can I order manakish with za'atar?"
         },
@@ -661,7 +661,7 @@ window.MOSA_LESSONS=[
           "en": "Of course. Would you like butter and jam as well?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَا، شُكْرًا. وَلَكِنْ أُرِيدُ كُوبًا مِنَ الشَّايِ.",
           "en": "No, thank you. But I'd like a cup of tea."
         }
@@ -673,7 +673,7 @@ window.MOSA_LESSONS=[
       "role": "Waiter",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَرْحَبًا، أُرِيدُ طَاوِلَةً لِشَخْصَيْنِ، مِنْ فَضْلِكَ.",
           "en": "Hello, a table for two, please."
         },
@@ -683,7 +683,7 @@ window.MOSA_LESSONS=[
           "en": "Welcome! Would you prefer a table inside or outside?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "فِي الْخَارِجِ، مِنْ فَضْلِكَ. هَلْ يُمْكِنُنَا أَنْ نَرَى قَائِمَةَ الطَّعَامِ؟",
           "en": "Outside, please. May we see the menu?"
         },
@@ -693,7 +693,7 @@ window.MOSA_LESSONS=[
           "en": "Of course, here you go."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "بِمَاذَا تَنْصَحُنَا؟",
           "en": "What do you recommend?"
         },
@@ -703,7 +703,7 @@ window.MOSA_LESSONS=[
           "en": "I recommend the shawarma or falafel. We also have hamburgers and chicken sandwiches."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ شَطِيرَةَ فَلَافِلَ وَطَبَقًا مِنَ الْحُمُّصِ. وَمَا أَنْوَاعُ السَّلَطَةِ عِنْدَكُمْ؟",
           "en": "I'd like a falafel sandwich and a plate of hummus. And what kinds of salad do you have?"
         },
@@ -713,7 +713,7 @@ window.MOSA_LESSONS=[
           "en": "We have Caesar salad, fattoush and tabbouleh."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "سَآخُذُ التَّبُّولَةَ. وَهَلْ تَشْمَلُ الشَّطِيرَةُ الْبَطَاطَا الْمَقْلِيَّةَ؟",
           "en": "I'll have the tabbouleh. Does the sandwich include French fries?"
         },
@@ -723,7 +723,7 @@ window.MOSA_LESSONS=[
           "en": "Yes. Would you like anything else?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "زُجَاجَةَ مَاءٍ غَازِيٍّ، مِنْ فَضْلِكَ.",
           "en": "A bottle of sparkling water, please."
         },
@@ -740,7 +740,7 @@ window.MOSA_LESSONS=[
       "role": "Waiter",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَسَاءُ الْخَيْرِ. لَدَيْنَا حَجْزٌ لِشَخْصَيْنِ فِي السَّاعَةِ الثَّامِنَةِ.",
           "en": "Good evening. We have a reservation for two at eight o'clock."
         },
@@ -750,7 +750,7 @@ window.MOSA_LESSONS=[
           "en": "Welcome. What would you like for appetizers?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "حُمُّصًا وَوَرَقَ عِنَبٍ مَحْشُوًّا، مِنْ فَضْلِكَ.",
           "en": "Hummus and stuffed grape leaves, please."
         },
@@ -760,7 +760,7 @@ window.MOSA_LESSONS=[
           "en": "And what would you like for a main course? We have mansaf, maqluba and kebab."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ أَطْبَاقٌ تَخْلُو مِنَ اللَّحْمِ، مِثْلُ الْمُجَدَّرَةِ أَوِ الْمَعْكَرُونَةِ بِالْخُضَارِ؟",
           "en": "Do you have dishes without meat, such as mujaddara or pasta with vegetables?"
         },
@@ -770,7 +770,7 @@ window.MOSA_LESSONS=[
           "en": "Yes. We also have grilled fish and vegetable pizza."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ السَّمَكَ الْمَشْوِيَّ مَعَ الْأَرُزِّ وَالْخُضَارِ. وَمَا الصَّلْصَةُ الَّتِي تُقَدَّمُ مَعَهُ؟",
           "en": "I'd like grilled fish with rice and vegetables. What sauce is served with it?"
         },
@@ -780,7 +780,7 @@ window.MOSA_LESSONS=[
           "en": "Lemon sauce. Would you like a side dish of mashed potatoes?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، شُكْرًا. وَمَاذَا عِنْدَكُمْ لِلتَّحْلِيَةِ؟",
           "en": "Yes, thank you. And what do you have for dessert?"
         },
@@ -790,7 +790,7 @@ window.MOSA_LESSONS=[
           "en": "We have kunafa, baklava, ice cream and cake."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "سَآخُذُ قِطْعَةً مِنَ الْكُنَافَةِ وَفِنْجَانًا مِنَ الْقَهْوَةِ الْعَرَبِيَّةِ.",
           "en": "I'll have a piece of kunafa and a cup of Arabic coffee."
         },
@@ -807,7 +807,7 @@ window.MOSA_LESSONS=[
       "role": "Waiter",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَوْ سَمَحْتَ، لَا آكُلُ اللَّحْمَ. هَلْ عِنْدَكُمْ أَطْبَاقٌ نَبَاتِيَّةٌ؟",
           "en": "Excuse me, I don't eat meat. Do you have vegetarian dishes?"
         },
@@ -817,7 +817,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, we have many dishes made with vegetables and lentils."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يَحْتَوِي هَذَا الطَّبَقُ عَلَى مَرَقِ الدَّجَاجِ؟",
           "en": "Does this dish contain chicken broth?"
         },
@@ -827,7 +827,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, but we can prepare it with vegetable broth."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مُمْتَازٌ. هَلْ هَذَا الطَّبَقُ حَارٌّ جِدًّا؟",
           "en": "Excellent. Is this dish very spicy?"
         },
@@ -837,7 +837,7 @@ window.MOSA_LESSONS=[
           "en": "A little. Would you like it without hot pepper?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ. وَهَلْ يُمْكِنُكَ أَنْ تَطْلُبَ مِنَ الطَّبَّاخِ أَنْ يُحَضِّرَهُ بِدُونِ بَصَلٍ؟",
           "en": "Yes. Could you ask the cook to prepare it without onions?"
         },
@@ -847,7 +847,7 @@ window.MOSA_LESSONS=[
           "en": "Certainly. Do you have any food allergies?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، لَدَيَّ حَسَاسِيَّةٌ مِنَ الْمُكَسَّرَاتِ. هَلْ يُمْكِنُكَ أَنْ تَتَأَكَّدَ مِنَ الْمُكَوِّنَاتِ؟",
           "en": "Yes, I am allergic to nuts. Could you check the ingredients?"
         },
@@ -869,7 +869,7 @@ window.MOSA_LESSONS=[
           "en": "How was the food?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَانَ كُلُّ شَيْءٍ لَذِيذًا، شُكْرًا. هَلْ يُمْكِنُكَ أَنْ تُحْضِرَ لِي الْحِسَابَ؟",
           "en": "Everything was delicious, thanks. Could you bring me the bill?"
         },
@@ -879,7 +879,7 @@ window.MOSA_LESSONS=[
           "en": "With pleasure. Here you go."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلِ الْخِدْمَةُ وَالضَّرِيبَةُ مَشْمُولَتَانِ فِي السِّعْرِ؟",
           "en": "Are service and tax included in the price?"
         },
@@ -889,7 +889,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, the total is thirty-five dinars."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُنَا أَنْ نَقْسِمَ الْحِسَابَ؟",
           "en": "Can we split the bill?"
         },
@@ -899,7 +899,7 @@ window.MOSA_LESSONS=[
           "en": "Of course. Will you pay in cash or by card?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "بِالْبِطَاقَةِ، مِنْ فَضْلِكَ. هَلْ يُمْكِنُنِي أَنْ أُضِيفَ إِكْرَامِيَّةً؟",
           "en": "By card, please. May I add a tip?"
         },
@@ -909,7 +909,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, thank you very much. Would you like a receipt?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، مِنْ فَضْلِكَ. شُكْرًا عَلَى الْخِدْمَةِ. أَتَمَنَّى لَكَ مَسَاءً سَعِيدًا!",
           "en": "Yes, please. Thanks for the service. Have a nice evening!"
         },
@@ -1989,7 +1989,7 @@ window.MOSA_LESSONS=[
       "role": "Pedestrian",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَوْ سَمَحْتَ، أَيْنَ أَقْرَبُ صَيْدَلِيَّةٍ؟",
           "en": "Excuse me, where is the nearest pharmacy?"
         },
@@ -1999,7 +1999,7 @@ window.MOSA_LESSONS=[
           "en": "There is a pharmacy on this street."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْبَنْكِ؟",
           "en": "Is it near the bank?"
         },
@@ -2009,7 +2009,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, and there is a restaurant beside it."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُكَ أَنْ تُرِيَنِي الطَّرِيقَ؟",
           "en": "Could you show me the way?"
         },
@@ -2026,7 +2026,7 @@ window.MOSA_LESSONS=[
       "role": "Pedestrian",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَيْفَ أَصِلُ إِلَى الْمَتْحَفِ؟",
           "en": "How do I get to the museum?"
         },
@@ -2036,7 +2036,7 @@ window.MOSA_LESSONS=[
           "en": "Walk straight until the intersection."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ أَنْعَطِفُ يَمِينًا أَمْ يَسَارًا؟",
           "en": "Do I turn right or left?"
         },
@@ -2046,7 +2046,7 @@ window.MOSA_LESSONS=[
           "en": "Turn left at the traffic light."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ أَعْبُرُ الشَّارِعَ؟",
           "en": "Do I cross the street?"
         },
@@ -2063,7 +2063,7 @@ window.MOSA_LESSONS=[
       "role": "Pedestrian",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَيْنَ مَكْتَبُ الْبَرِيدِ بِالضَّبْطِ؟",
           "en": "Where exactly is the post office?"
         },
@@ -2073,7 +2073,7 @@ window.MOSA_LESSONS=[
           "en": "It is between the bank and the library."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُوَ أَمَامَ الْمَسْجِدِ أَمْ خَلْفَهُ؟",
           "en": "Is it in front of the mosque or behind it?"
         },
@@ -2083,7 +2083,7 @@ window.MOSA_LESSONS=[
           "en": "It is opposite the mosque, on the other side of the street."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ تُوجَدُ لَافِتَةٌ فَوْقَ الْمَدْخَلِ؟",
           "en": "Is there a sign above the entrance?"
         },
@@ -2100,7 +2100,7 @@ window.MOSA_LESSONS=[
       "role": "Pedestrian",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَمْ تَبْعُدُ مَحَطَّةُ الْقِطَارِ مِنْ هُنَا؟",
           "en": "How far is the train station from here?"
         },
@@ -2110,7 +2110,7 @@ window.MOSA_LESSONS=[
           "en": "It's about two kilometers away."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُنِي أَنْ أَذْهَبَ إِلَيْهَا مَشْيًا؟",
           "en": "Can I go there on foot?"
         },
@@ -2120,7 +2120,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, walking takes about half an hour."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُنَاكَ طَرِيقٌ أَقْصَرُ؟",
           "en": "Is there a shorter route?"
         },
@@ -2137,7 +2137,7 @@ window.MOSA_LESSONS=[
       "role": "Information desk clerk",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "فِي أَيِّ طَابِقٍ يَقَعُ مَكْتَبُ الْمَعْلُومَاتِ؟",
           "en": "Which floor is the information desk on?"
         },
@@ -2147,7 +2147,7 @@ window.MOSA_LESSONS=[
           "en": "On the second floor, at the end of the corridor."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَيْنَ الْمِصْعَدُ؟",
           "en": "Where is the elevator?"
         },
@@ -2157,7 +2157,7 @@ window.MOSA_LESSONS=[
           "en": "Enter through this door, then go up in the elevator."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَأَيْنَ الدَّرَجُ لِلنُّزُولِ؟",
           "en": "And where are the stairs to go down?"
         },
@@ -2174,7 +2174,7 @@ window.MOSA_LESSONS=[
       "role": "Pedestrian",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "آسِف، لَقَدْ ضَلَلْتُ الطَّرِيقَ. أَيْنَ نَحْنُ الْآنَ؟",
           "en": "Sorry, I've lost my way. Where are we now?"
         },
@@ -2184,7 +2184,7 @@ window.MOSA_LESSONS=[
           "en": "We are in the city center."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُكَ أَنْ تُرِيَنِي مَوْقِعَنَا عَلَى الْخَرِيطَةِ؟",
           "en": "Could you show me our location on the map?"
         },
@@ -2194,7 +2194,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, we're here near the square."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَيْفَ أَعُودُ إِلَى الْفُنْدُقِ؟",
           "en": "How do I get back to the hotel?"
         },
@@ -2826,7 +2826,7 @@ window.MOSA_LESSONS=[
           "en": "How many apples would you like?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "سَبْعَ تُفَّاحَاتٍ وَثَلَاثَ بُرْتُقَالَاتٍ، مِنْ فَضْلِكَ.",
           "en": "Seven apples and three oranges, please."
         },
@@ -2836,7 +2836,7 @@ window.MOSA_LESSONS=[
           "en": "Ten pieces in total."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَمْ ثَمَنُهَا؟",
           "en": "How much are they?"
         },
@@ -2846,7 +2846,7 @@ window.MOSA_LESSONS=[
           "en": "Twelve dinars."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "تَفَضَّلْ، خَمْسَةَ عَشَرَ دِينَارًا.",
           "en": "Here you go, fifteen dinars."
         },
@@ -2856,7 +2856,7 @@ window.MOSA_LESSONS=[
           "en": "And here's your change: three dinars."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "شُكْرًا. مَا رَقْمُ الْمَحَلِّ؟",
           "en": "Thanks. What is the shop number?"
         },
@@ -2866,7 +2866,7 @@ window.MOSA_LESSONS=[
           "en": "It's shop number one hundred and twenty-three."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُكَ أَنْ تَقُولَ رَقْمَ الْهَاتِفِ رَقْمًا رَقْمًا؟",
           "en": "Could you say the telephone number digit by digit?"
         },
@@ -2883,7 +2883,7 @@ window.MOSA_LESSONS=[
       "role": "Station clerk",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هَذِهِ الْبَوَّابَةُ الْأُولَى؟",
           "en": "Is this the first gate?"
         },
@@ -2893,7 +2893,7 @@ window.MOSA_LESSONS=[
           "en": "No, this is the second gate."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَيْنَ الْبَوَّابَةُ الثَّالِثَةُ؟",
           "en": "Where is the third gate?"
         },
@@ -2903,7 +2903,7 @@ window.MOSA_LESSONS=[
           "en": "After the second gate, before the fourth."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلِ الْبَوَّابَةُ الْخَامِسَةُ هِيَ الْأَخِيرَةُ؟",
           "en": "Is the fifth gate the last one?"
         },
@@ -2920,7 +2920,7 @@ window.MOSA_LESSONS=[
       "role": "Market vendor",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ كِيلُوغْرَامًا مِنَ الْبَنَادُورَةِ.",
           "en": "I'd like one kilogram of tomatoes."
         },
@@ -2930,7 +2930,7 @@ window.MOSA_LESSONS=[
           "en": "Would you also like half a kilogram of cucumbers?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، وَمِئَتَيْ غِرَامٍ مِنَ الْجُبْنِ.",
           "en": "Yes, and two hundred grams of cheese."
         },
@@ -2940,7 +2940,7 @@ window.MOSA_LESSONS=[
           "en": "Do you need anything else?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لِتْرَيْنِ مِنَ الْمَاءِ وَخَمْسَمِئَةِ مِلِّيلِتْرٍ مِنَ الْعَصِيرِ.",
           "en": "Two liters of water and five hundred milliliters of juice."
         },
@@ -2957,7 +2957,7 @@ window.MOSA_LESSONS=[
       "role": "Furniture salesperson",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَمْ طُولُ هَذِهِ الطَّاوِلَةِ؟",
           "en": "How long is this table?"
         },
@@ -2967,7 +2967,7 @@ window.MOSA_LESSONS=[
           "en": "It's one and a half meters long and eighty centimeters wide."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَكَمِ ارْتِفَاعُهَا؟",
           "en": "And how high is it?"
         },
@@ -2977,7 +2977,7 @@ window.MOSA_LESSONS=[
           "en": "Its height is seventy-five centimeters."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ خِزَانَةٌ عُمْقُهَا سِتُّونَ سَنْتِيمِتْرًا؟",
           "en": "Do you have a cupboard sixty centimeters deep?"
         },
@@ -2994,7 +2994,7 @@ window.MOSA_LESSONS=[
       "role": "Shopkeeper",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُنَاكَ خَصْمٌ عَلَى هَذِهِ السَّاعَةِ؟",
           "en": "Is there a discount on this watch?"
         },
@@ -3004,7 +3004,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, ten percent."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَانَ سِعْرُهَا مِئَةَ دِينَارٍ. كَمْ سِعْرُهَا الْآنَ؟",
           "en": "It was a hundred dinars. How much is it now?"
         },
@@ -3014,7 +3014,7 @@ window.MOSA_LESSONS=[
           "en": "Ninety dinars."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَهَذَا الْقَمِيصُ؟",
           "en": "And this shirt?"
         },
@@ -3024,7 +3024,7 @@ window.MOSA_LESSONS=[
           "en": "Its price is half the original price."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُكَ أَنْ تُخَفِّضَ السِّعْرَ رُبْعَهُ؟",
           "en": "Could you reduce the price by a quarter?"
         },
@@ -3041,7 +3041,7 @@ window.MOSA_LESSONS=[
       "role": "Salesperson",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ صُنْدُوقٌ أَكْبَرُ مِنْ هَذَا؟",
           "en": "Do you have a box bigger than this one?"
         },
@@ -3051,7 +3051,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, we have a square box and another that is rectangular."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُفَضِّلُ الشَّكْلَ الْمُسْتَطِيلَ. مِمَّ صُنِعَ؟",
           "en": "I prefer the rectangular shape. What is it made of?"
         },
@@ -3061,7 +3061,7 @@ window.MOSA_LESSONS=[
           "en": "Of wood. This round box is made of metal."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَيُّهُمَا أَخَفُّ وَأَيُّهُمَا أَثْقَلُ؟",
           "en": "Which is lighter and which is heavier?"
         },
@@ -3856,7 +3856,7 @@ window.MOSA_LESSONS=[
       "role": "Passerby",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَوْ سَمَحْتَ، كَمِ السَّاعَةُ الْآنَ؟",
           "en": "Excuse me, what time is it now?"
         },
@@ -3866,7 +3866,7 @@ window.MOSA_LESSONS=[
           "en": "It's quarter past nine."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَتَى يَبْدَأُ الدَّرْسُ؟",
           "en": "When does the lesson start?"
         },
@@ -3876,7 +3876,7 @@ window.MOSA_LESSONS=[
           "en": "At half past nine."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَمَتَى يَنْتَهِي؟",
           "en": "And when does it end?"
         },
@@ -3893,7 +3893,7 @@ window.MOSA_LESSONS=[
       "role": "Hotel employee",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يَفْتَحُ الْمَطْعَمُ فِي الصَّبَاحِ؟",
           "en": "Does the restaurant open in the morning?"
         },
@@ -3903,7 +3903,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, after sunrise."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ تُقَدِّمُونَ الْغَدَاءَ عِنْدَ الظُّهْرِ؟",
           "en": "Do you serve lunch at noon?"
         },
@@ -3913,7 +3913,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, and dinner in the evening."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلِ الْمَقْهَى مَفْتُوحٌ بَعْدَ غُرُوبِ الشَّمْسِ؟",
           "en": "Is the café open after sunset?"
         },
@@ -3935,7 +3935,7 @@ window.MOSA_LESSONS=[
           "en": "What's today's date?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "الْيَوْمَ الثُّلَاثَاءُ، الْخَامِسَ عَشَرَ مِنْ يُونْيُو.",
           "en": "Today is Tuesday, the fifteenth of June."
         },
@@ -3945,7 +3945,7 @@ window.MOSA_LESSONS=[
           "en": "Is that your birthday?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، وُلِدْتُ عَامَ أَلْفَيْنِ.",
           "en": "Yes, I was born in 2000."
         },
@@ -3955,7 +3955,7 @@ window.MOSA_LESSONS=[
           "en": "When will you celebrate your birthday?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "يَوْمَ السَّبْتِ الْقَادِمِ، مَعَ عَائِلَتِي.",
           "en": "Next Saturday, with my family."
         },
@@ -3965,7 +3965,7 @@ window.MOSA_LESSONS=[
           "en": "Here we call the month of June Ḥazīrān."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَهَلْ تُسَمُّونَ شَهْرَ يُولْيُو تَمُّوزَ؟",
           "en": "And do you call the month of July Tammūz?"
         },
@@ -3982,7 +3982,7 @@ window.MOSA_LESSONS=[
       "role": "Museum employee",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَتَى يَفْتَحُ الْمَتْحَفُ؟",
           "en": "When does the museum open?"
         },
@@ -3992,7 +3992,7 @@ window.MOSA_LESSONS=[
           "en": "It opens at nine in the morning."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَمَتَى يُغْلِقُ؟",
           "en": "And when does it close?"
         },
@@ -4002,7 +4002,7 @@ window.MOSA_LESSONS=[
           "en": "At five in the evening."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُوَ مَفْتُوحٌ كُلَّ يَوْمٍ؟",
           "en": "Is it open every day?"
         },
@@ -4019,7 +4019,7 @@ window.MOSA_LESSONS=[
       "role": "Hotel receptionist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مُنْذُ مَتَى تَعْمَلُ هُنَا؟",
           "en": "How long have you worked here?"
         },
@@ -4029,7 +4029,7 @@ window.MOSA_LESSONS=[
           "en": "I've worked here for three years."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "كَمْ سَيَسْتَغْرِقُ وُصُولُ سَيَّارَةِ الْأُجْرَةِ؟",
           "en": "How long will it take for the taxi to arrive?"
         },
@@ -4039,7 +4039,7 @@ window.MOSA_LESSONS=[
           "en": "It will arrive in twenty minutes."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "عِنْدِي مَوْعِدٌ، وَلَا أُرِيدُ أَنْ أَتَأَخَّرَ.",
           "en": "I have an appointment and don't want to be late."
         },
@@ -4061,7 +4061,7 @@ window.MOSA_LESSONS=[
           "en": "How many times do you travel per year?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "عَادَةً مَرَّتَيْنِ أَوْ ثَلَاثَ مَرَّاتٍ.",
           "en": "Usually two or three times."
         },
@@ -4071,7 +4071,7 @@ window.MOSA_LESSONS=[
           "en": "Did you travel here last year?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَا، وَصَلْتُ أَمْسِ، وَسَأُغَادِرُ الْأُسْبُوعَ الْقَادِمَ.",
           "en": "No, I arrived yesterday and will leave next week."
         },
@@ -4081,7 +4081,7 @@ window.MOSA_LESSONS=[
           "en": "Do you often visit museums?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، وَأَحْيَانًا أَذْهَبُ إِلَى الْمَسْرَحِ أَيْضًا.",
           "en": "Yes, and sometimes I also go to the theater."
         }
@@ -4794,7 +4794,7 @@ window.MOSA_LESSONS=[
       "role": "Local resident",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هَذِهِ الْمِنْطَقَةُ آمِنَةٌ؟",
           "en": "Is this area safe?"
         },
@@ -4804,7 +4804,7 @@ window.MOSA_LESSONS=[
           "en": "This street is busy during the day."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَهَلْ يُوجَدُ نَاسٌ هُنَا فِي اللَّيْلِ؟",
           "en": "And are there people here at night?"
         },
@@ -4814,7 +4814,7 @@ window.MOSA_LESSONS=[
           "en": "Many shops close in the evening."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُمْكِنُكَ أَنْ تَدُلَّنِي عَلَى شَارِعٍ مُضَاءٍ؟",
           "en": "Could you direct me to a well-lit street?"
         },
@@ -4831,7 +4831,7 @@ window.MOSA_LESSONS=[
       "role": "Security employee",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَا مَعْنَى هَذِهِ اللَّافِتَةِ؟",
           "en": "What does this sign mean?"
         },
@@ -4841,7 +4841,7 @@ window.MOSA_LESSONS=[
           "en": "It says “Danger, no entry.”"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لِمَاذَا يُمْنَعُ الدُّخُولُ؟",
           "en": "Why is entry prohibited?"
         },
@@ -4851,7 +4851,7 @@ window.MOSA_LESSONS=[
           "en": "There is maintenance work inside."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُنَاكَ مَدْخَلٌ آخَرُ مَسْمُوحٌ بِهِ؟",
           "en": "Is there another entrance that is permitted?"
         },
@@ -4868,7 +4868,7 @@ window.MOSA_LESSONS=[
       "role": "Emergency operator",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مِنْ فَضْلِكَ، أَحْتَاجُ إِلَى مُسَاعَدَةٍ عَاجِلَةٍ.",
           "en": "Please, I need urgent help."
         },
@@ -4878,7 +4878,7 @@ window.MOSA_LESSONS=[
           "en": "What happened?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هُنَاكَ حَادِثٌ فِي الشَّارِعِ.",
           "en": "There is an accident in the street."
         },
@@ -4888,7 +4888,7 @@ window.MOSA_LESSONS=[
           "en": "What is your exact location?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَنَا أَمَامَ الْمَتْحَفِ، بِجَانِبِ الْمَدْخَلِ.",
           "en": "I'm in front of the museum, beside the entrance."
         },
@@ -4898,7 +4898,7 @@ window.MOSA_LESSONS=[
           "en": "I understand. Is anyone injured?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَا أَعْرِفُ. هَلْ يُمْكِنُكُمْ إِرْسَالُ الْمُسَاعَدَةِ؟",
           "en": "I don't know. Could you send help?"
         },
@@ -4915,7 +4915,7 @@ window.MOSA_LESSONS=[
       "role": "Passerby",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ أَنْتَ بِخَيْرٍ؟ هَلْ تَحْتَاجُ إِلَى مُسَاعَدَةٍ؟",
           "en": "Are you all right? Do you need help?"
         },
@@ -4925,7 +4925,7 @@ window.MOSA_LESSONS=[
           "en": "I'm not well. I feel dizzy."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ تُرِيدُ أَنْ أَتَّصِلَ بِشَخْصٍ مِنْ عَائِلَتِكَ؟",
           "en": "Would you like me to call someone in your family?"
         },
@@ -4935,7 +4935,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, please."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ تُرِيدُ أَنْ أَطْلُبَ مُسَاعَدَةً طِبِّيَّةً؟",
           "en": "Would you like me to request medical help?"
         },
@@ -4952,7 +4952,7 @@ window.MOSA_LESSONS=[
       "role": "Hotel employee",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَا هَذَا الصَّوْتُ؟",
           "en": "What is that sound?"
         },
@@ -4962,7 +4962,7 @@ window.MOSA_LESSONS=[
           "en": "It's the alarm."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هُنَاكَ حَرِيقٌ؟",
           "en": "Is there a fire?"
         },
@@ -4972,7 +4972,7 @@ window.MOSA_LESSONS=[
           "en": "Please follow the evacuation instructions."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَيْنَ مَخْرَجُ الطَّوَارِئِ؟",
           "en": "Where is the emergency exit?"
         },
@@ -4989,7 +4989,7 @@ window.MOSA_LESSONS=[
       "role": "Tourist information employee",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَا أَسْتَطِيعُ أَنْ أَجِدَ صَدِيقِي.",
           "en": "I can't find my friend."
         },
@@ -4999,7 +4999,7 @@ window.MOSA_LESSONS=[
           "en": "When did you last see him?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مُنْذُ نِصْفِ سَاعَةٍ، عِنْدَ مَدْخَلِ السُّوقِ.",
           "en": "Half an hour ago, at the market entrance."
         },
@@ -5009,7 +5009,7 @@ window.MOSA_LESSONS=[
           "en": "Have you tried calling him?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، لَكِنْ لَا تُوجَدُ إِشَارَةٌ فِي هَاتِفِي.",
           "en": "Yes, but there is no signal on my phone."
         },
@@ -5496,7 +5496,7 @@ window.MOSA_LESSONS=[
       "role": "Pharmacist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَرْحَبًا، أُعَانِي مِنْ نَزْلَةِ بَرْدٍ.",
           "en": "Hello, I have a cold."
         },
@@ -5506,7 +5506,7 @@ window.MOSA_LESSONS=[
           "en": "What symptoms are you experiencing?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "عِنْدِي سُعَالٌ وَأَلَمٌ فِي الْحَلْقِ وَسَيَلَانٌ فِي الْأَنْفِ.",
           "en": "I have a cough, sore throat and runny nose."
         },
@@ -5516,7 +5516,7 @@ window.MOSA_LESSONS=[
           "en": "Do you have a headache or fever?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "عِنْدِي صُدَاعٌ، وَلَا أَعْرِفُ إِنْ كَانَتْ عِنْدِي حُمَّى.",
           "en": "I have a headache, and I don't know if I have a fever."
         },
@@ -5526,7 +5526,7 @@ window.MOSA_LESSONS=[
           "en": "How long have you had these symptoms?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مُنْذُ يَوْمَيْنِ. هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟",
           "en": "For two days. Could you help me?"
         },
@@ -5543,7 +5543,7 @@ window.MOSA_LESSONS=[
       "role": "Pharmacist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ هَذَا الدَّوَاءُ عَلَى شَكْلِ أَقْرَاصٍ أَمْ شَرَابٍ؟",
           "en": "Is this medicine in the form of tablets or syrup?"
         },
@@ -5553,7 +5553,7 @@ window.MOSA_LESSONS=[
           "en": "This package contains tablets."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "وَهَلْ عِنْدَكُمْ كَبْسُولَاتٌ أَوْ قَطَرَاتٌ لِلْأَنْفِ؟",
           "en": "Do you have capsules or nasal drops?"
         },
@@ -5563,7 +5563,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, what is the name of the medicine you are looking for?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لَا أَعْرِفُ اسْمَهُ. هَلْ يُمْكِنُكَ أَنْ تَشْرَحَ لِي الْفَرْقَ؟",
           "en": "I don't know its name. Could you explain the difference to me?"
         },
@@ -5580,7 +5580,7 @@ window.MOSA_LESSONS=[
       "role": "Pharmacist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَا الْجُرْعَةُ الْمَكْتُوبَةُ فِي هَذِهِ التَّعْلِيمَاتِ؟",
           "en": "What dose is written in these instructions?"
         },
@@ -5590,7 +5590,7 @@ window.MOSA_LESSONS=[
           "en": "Do you have the doctor's prescription?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ. كَمْ مَرَّةً فِي الْيَوْمِ يَجِبُ أَنْ أَتَنَاوَلَ الدَّوَاءَ؟",
           "en": "Yes. How many times a day should I take the medicine?"
         },
@@ -5600,7 +5600,7 @@ window.MOSA_LESSONS=[
           "en": "I'll review the prescription and explain the instructions to you."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ يُؤْخَذُ قَبْلَ الطَّعَامِ أَمْ بَعْدَهُ؟ وَهَلْ لَهُ آثَارٌ جَانِبِيَّةٌ؟",
           "en": "Is it taken before or after food? Does it have side effects?"
         },
@@ -5610,7 +5610,7 @@ window.MOSA_LESSONS=[
           "en": "Do you take other medicines or have an allergy to a medicine?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَذِهِ قَائِمَةُ الْأَدْوِيَةِ الَّتِي أَتَنَاوَلُهَا.",
           "en": "Here is a list of the medicines I take."
         },
@@ -5627,7 +5627,7 @@ window.MOSA_LESSONS=[
       "role": "Pharmacist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَذِهِ وَصْفَةٌ مِنَ الطَّبِيبِ. هَلْ هَذَا الدَّوَاءُ مُتَوَفِّرٌ؟",
           "en": "Here's a prescription from the doctor. Is this medicine available?"
         },
@@ -5637,7 +5637,7 @@ window.MOSA_LESSONS=[
           "en": "One moment, I'll check the stock."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ أَحْتَاجُ إِلَى وَصْفَةٍ لِلدَّوَاءِ الْآخَرِ أَيْضًا؟",
           "en": "Do I need a prescription for the other medicine too?"
         },
@@ -5647,7 +5647,7 @@ window.MOSA_LESSONS=[
           "en": "I'll check whether it requires one."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "إِذَا لَمْ يَكُنْ مُتَوَفِّرًا، هَلْ يُمْكِنُكُمْ طَلَبُهُ؟",
           "en": "If it's unavailable, can you order it?"
         },
@@ -5664,7 +5664,7 @@ window.MOSA_LESSONS=[
       "role": "Pharmacist",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ تُقَدِّمُونَ خِدْمَةَ التَّطْعِيمِ هُنَا؟",
           "en": "Do you offer vaccination services here?"
         },
@@ -5674,7 +5674,7 @@ window.MOSA_LESSONS=[
           "en": "Which vaccine would you like to ask about?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "لِقَاحُ الْإِنْفِلُوَنْزَا. هَلْ أَحْتَاجُ إِلَى مَوْعِدٍ؟",
           "en": "The influenza vaccine. Do I need an appointment?"
         },
@@ -5684,7 +5684,7 @@ window.MOSA_LESSONS=[
           "en": "I'll check the appointment times and service location."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "مَعِي سِجِلُّ التَّطْعِيمَاتِ السَّابِقَةِ.",
           "en": "I have my previous vaccination record."
         },
@@ -5694,7 +5694,7 @@ window.MOSA_LESSONS=[
           "en": "Could you show it to me?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "طَبْعًا. وَهَلْ يُمْكِنُنِي الْحُصُولُ عَلَى شَهَادَةٍ بَعْدَ التَّطْعِيمِ؟",
           "en": "Of course. And can I get a certificate after vaccination?"
         },
@@ -5711,7 +5711,7 @@ window.MOSA_LESSONS=[
       "role": "Shop assistant",
       "lines": [
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أُرِيدُ أَنْ أَشْتَرِيَ مِقْيَاسَ حَرَارَةٍ وَضِمَادَاتٍ.",
           "en": "I'd like to buy a thermometer and bandages."
         },
@@ -5721,7 +5721,7 @@ window.MOSA_LESSONS=[
           "en": "They're in this section, on the second shelf."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "هَلْ عِنْدَكُمْ كَرِيمٌ وَاقٍ مِنَ الشَّمْسِ؟",
           "en": "Do you have sunscreen?"
         },
@@ -5731,7 +5731,7 @@ window.MOSA_LESSONS=[
           "en": "Yes, next to the shampoo and soap."
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "أَحْتَاجُ أَيْضًا إِلَى مَعْجُونِ أَسْنَانٍ، وَمُزِيلِ عَرَقٍ، وَمَنَادِيلَ وَرَقِيَّةٍ.",
           "en": "I also need toothpaste, deodorant and tissues."
         },
@@ -5741,7 +5741,7 @@ window.MOSA_LESSONS=[
           "en": "Of course, would you like a toothbrush as well?"
         },
         {
-          "speaker": "james",
+          "speaker": "learner",
           "ar": "نَعَمْ، مِنْ فَضْلِكَ.",
           "en": "Yes, please."
         }
@@ -7778,7 +7778,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَرْحَبًا، أَحْتَاجُ إِلَى رُؤْيَةِ طَبِيبٍ.",
             "en": "Hello, I need to see a doctor."
           },
@@ -7788,7 +7788,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have an appointment?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، أَنَا مَرِيضٌ مُنْذُ الْبَارِحَةِ.",
             "en": "No, I have been sick since last night."
           },
@@ -7798,7 +7798,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What is your name, and do you have health insurance?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، هَذِهِ بِطَاقَةُ التَّأْمِينِ.",
             "en": "Yes, here is my insurance card."
           },
@@ -7815,7 +7815,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Doctor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُعَانِي مِنْ حُمَّى وَصُدَاعٍ وَأَلَمٍ فِي الْبَطْنِ.",
             "en": "I have a fever, a headache, and abdominal pain."
           },
@@ -7825,7 +7825,7 @@ window.MOSA_LESSONS.push(...[
             "en": "How long have you been feeling these symptoms?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مُنْذُ يَوْمَيْنِ، وَأَشْعُرُ بِضَعْفٍ شَدِيدٍ.",
             "en": "For two days, and I feel very weak."
           },
@@ -7835,7 +7835,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you also feel nauseated?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَمَعِدَتِي تُؤْلِمُنِي.",
             "en": "Yes, and my stomach hurts."
           },
@@ -7852,7 +7852,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Doctor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَقَطْتُ وَأُصِبْتُ فِي كَاحِلِي.",
             "en": "I fell and injured my ankle."
           },
@@ -7862,7 +7862,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Does your ankle hurt, or your knee?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَاحِلِي، وَلَا أَسْتَطِيعُ الْوُقُوفَ عَلَى قَدَمِي.",
             "en": "My ankle, and I can't stand on my foot."
           },
@@ -7872,7 +7872,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We will examine the leg bone and request an X-ray."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُوَ كَسْرٌ أَمِ الْتِوَاءٌ؟",
             "en": "Is it a fracture or a sprain?"
           },
@@ -7889,7 +7889,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Doctor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدِي أَلَمٌ فِي ذِرَاعِي وَكَتِفِي.",
             "en": "I have pain in my arm and shoulder."
           },
@@ -7899,7 +7899,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Does the pain reach the elbow or hand?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأَشْعُرُ بِأَلَمٍ فِي رَقَبَتِي أَيْضًا.",
             "en": "Yes, and I also feel pain in my neck."
           },
@@ -7909,7 +7909,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Can you move your fingers?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَكِنَّ ظَهْرِي يُؤْلِمُنِي عِنْدَمَا أَتَحَرَّكُ.",
             "en": "Yes, but my back hurts when I move."
           },
@@ -7926,7 +7926,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Nurse",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَنْتَ الْمُمَرِّضُ الْمَسْؤُولُ عَنْ هَذَا الْقِسْمِ؟",
             "en": "Are you the nurse responsible for this department?"
           },
@@ -7936,7 +7936,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, I will measure your temperature and blood pressure."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَحْتَاجُ الطَّبِيبُ إِلَى تَحْلِيلِ دَمٍ؟",
             "en": "Does the doctor need a blood test?"
           },
@@ -7946,7 +7946,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We will review the doctor's request in your medical record."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى سَأَحْصُلُ عَلَى نَتِيجَةِ التَّحْلِيلِ؟",
             "en": "When will I get the test result?"
           },
@@ -7963,7 +7963,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Doctor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدِي أَلَمٌ فِي فَمِي، وَإِحْدَى أَسْنَانِي تُؤْلِمُنِي.",
             "en": "I have pain in my mouth, and one of my teeth hurts."
           },
@@ -7973,7 +7973,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Have you booked an appointment with the dentist?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، وَقَبْلَ ذَلِكَ كُنْتُ أُعَانِي مِنْ أَلَمٍ فِي أُذُنِي.",
             "en": "No, and before that I had pain in my ear."
           },
@@ -7983,7 +7983,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Can you hear well now?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَا تُوجَدُ مُشْكِلَةٌ فِي عَيْنَيَّ.",
             "en": "Yes, and there is no problem with my eyes."
           },
@@ -8000,7 +8000,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Doctor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَحْتَاجُ إِلَى الْبَقَاءِ فِي الْمُسْتَشْفَى؟",
             "en": "Do I need to stay in the hospital?"
           },
@@ -8010,7 +8010,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We will review the examination results first."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى تَقْرِيرٍ طِبِّيٍّ؟",
             "en": "May I have a medical report?"
           },
@@ -8020,7 +8020,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and you will receive written instructions."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَيْفَ أَحْجِزُ مَوْعِدًا آخَرَ لِلْمُتَابَعَةِ؟",
             "en": "How do I book another appointment for follow-up?"
           },
@@ -9237,7 +9237,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مِنْ فَضْلِكَ، فَقَدْتُ مِحْفَظَتِي.",
             "en": "Excuse me, I lost my wallet."
           },
@@ -9247,7 +9247,7 @@ window.MOSA_LESSONS.push(...[
             "en": "When did you last see it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "رَأَيْتُهَا فِي الْمَطْعَمِ قَبْلَ سَاعَةٍ.",
             "en": "I saw it at the restaurant an hour ago."
           },
@@ -9257,7 +9257,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What was in it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "بِطَاقَةُ هُوِيَّتِي وَقَلِيلٌ مِنَ الْمَالِ.",
             "en": "My ID card and a little money."
           },
@@ -9274,7 +9274,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَظُنُّ أَنَّ شَخْصًا مَا سَرَقَ حَقِيبَتِي.",
             "en": "I think someone stole my bag."
           },
@@ -9284,7 +9284,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Did you see who took it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، كُنْتُ فِي سُوقٍ مُزْدَحِمٍ.",
             "en": "No, I was in a crowded market."
           },
@@ -9294,7 +9294,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have any evidence?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، وَلَكِنَّ الْهَاتِفَ كَانَ فِي الْحَقِيبَةِ.",
             "en": "No, but my phone was in the bag."
           },
@@ -9311,7 +9311,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَجِدُ جَوَازَ سَفَرِي، وَأَنَا مُتَوَتِّرٌ جِدًّا.",
             "en": "I can't find my passport, and I am very nervous."
           },
@@ -9321,7 +9321,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have a copy of the passport?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، عِنْدِي نُسْخَةٌ إِلِكْتْرُونِيَّةٌ فِي بَرِيدِي.",
             "en": "Yes, I have an electronic copy in my email."
           },
@@ -9331,7 +9331,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What is your nationality?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا أَمْرِيكِيٌّ. أَحْتَاجُ إِلَى الِاتِّصَالِ بِالسَّفَارَةِ.",
             "en": "I am American. I need to contact the embassy."
           },
@@ -9348,7 +9348,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "حَقِيبَتِي سَوْدَاءُ وَصَغِيرَةٌ.",
             "en": "My bag is black and small."
           },
@@ -9358,7 +9358,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is it made of leather?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَفِيهَا دَفْتَرٌ أَزْرَقُ وَمِفْتَاحٌ.",
             "en": "Yes, and it contains a blue notebook and a key."
           },
@@ -9368,7 +9368,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is there a name or identifying mark on it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عَلَيْهَا اسْمِي وَرَقْمُ هَاتِفِي.",
             "en": "It has my name and phone number on it."
           },
@@ -9385,7 +9385,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُقَدِّمَ بَلَاغًا عَنِ الْحَادِثِ.",
             "en": "I would like to file a report about the incident."
           },
@@ -9395,7 +9395,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What exactly happened?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَتَذَكَّرُ كُلَّ التَّفَاصِيلِ، لَكِنَّنِي سَأُحَاوِلُ.",
             "en": "I don't remember all the details, but I will try."
           },
@@ -9405,7 +9405,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Write what you remember on this form."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أُوَقِّعُ هُنَا؟",
             "en": "Do I sign here?"
           },
@@ -9422,7 +9422,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "اتَّصَلْتُمْ بِي وَقُلْتُمْ إِنَّكُمْ وَجَدْتُمْ حَقِيبَتِي.",
             "en": "You called me and said you found my bag."
           },
@@ -9432,7 +9432,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Can you identify it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، هَذِهِ حَقِيبَتِي. لِحُسْنِ الْحَظِّ، الْمُحْتَوَيَاتُ كُلُّهَا هُنَا.",
             "en": "Yes, this is my bag. Fortunately, all the contents are here."
           },
@@ -9442,7 +9442,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Please show me your ID card."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "تَفَضَّلْ. شُكْرًا عَلَى مُسَاعَدَتِكُمْ.",
             "en": "Here you are. Thank you for your help."
           },
@@ -10217,7 +10217,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Airline agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ حَجْزَ رِحْلَةٍ جَوِّيَّةٍ إِلَى عَمَّانَ.",
             "en": "I would like to book a flight to Amman."
           },
@@ -10227,7 +10227,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want a one-way or round-trip ticket?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "ذَهَابًا وَإِيَابًا. هَلْ تُوجَدُ رِحْلَةٌ مُبَاشِرَةٌ؟",
             "en": "Round trip. Is there a direct flight?"
           },
@@ -10237,7 +10237,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there is a flight in the morning."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ تَسْتَغْرِقُ الرِّحْلَةُ؟",
             "en": "How long does the flight take?"
           },
@@ -10254,7 +10254,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Check-in agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ مَكْتَبُ تَسْجِيلِ الرُّكَّابِ لِهَذِهِ الرِّحْلَةِ؟",
             "en": "Where is the check-in desk for this flight?"
           },
@@ -10264,7 +10264,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Here. Do you have your passport and ticket?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَمَعِي حَقِيبَةٌ كَبِيرَةٌ وَحَقِيبَةُ يَدٍ.",
             "en": "Yes, and I have a large suitcase and a carry-on bag."
           },
@@ -10274,7 +10274,7 @@ window.MOSA_LESSONS.push(...[
             "en": "How much does the large suitcase weigh?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِشْرُونَ كِيلُوغْرَامًا. هَلْ هُنَاكَ رُسُومٌ إِضَافِيَّةٌ؟",
             "en": "Twenty kilograms. Are there extra fees?"
           },
@@ -10291,7 +10291,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Airline agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي الْجُلُوسُ بِجَانِبِ النَّافِذَةِ؟",
             "en": "May I sit by the window?"
           },
@@ -10301,7 +10301,7 @@ window.MOSA_LESSONS.push(...[
             "en": "One moment, I will look for an available seat."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "إِنْ لَمْ يُوجَدْ مَقْعَدٌ عِنْدَ النَّافِذَةِ، أُفَضِّلُ الْمَمَرَّ.",
             "en": "If there is no window seat, I prefer the aisle."
           },
@@ -10311,7 +10311,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Here is your boarding pass."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا رَقْمُ الْبَوَّابَةِ وَالْمَقْعَدِ؟",
             "en": "What is the gate and seat number?"
           },
@@ -10328,7 +10328,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Security officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ مِنْطَقَةُ التَّفْتِيشِ الْأَمْنِيِّ؟",
             "en": "Where is the security screening area?"
           },
@@ -10338,7 +10338,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Follow the signs to the screening area."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي حَمْلُ هَذَا الْجِهَازِ فِي حَقِيبَةِ الْيَدِ؟",
             "en": "May I carry this device in my carry-on?"
           },
@@ -10348,7 +10348,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What type of device is it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "حَاسُوبٌ مَحْمُولٌ.",
             "en": "A laptop."
           },
@@ -10365,7 +10365,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Airline agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "ظَهَرَ عَلَى الشَّاشَةِ أَنَّ رِحْلَتِي مُتَأَخِّرَةٌ.",
             "en": "The screen shows that my flight is delayed."
           },
@@ -10375,7 +10375,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, the airplane has not arrived yet."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدِي رِحْلَةٌ مُتَّصِلَةٌ. هَلْ سَتَفُوتُنِي؟",
             "en": "I have a connecting flight. Will I miss it?"
           },
@@ -10385,7 +10385,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We will check the arrival time and the next flight's departure time."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي تَغْيِيرُ الْحَجْزِ إِذَا لَزِمَ الْأَمْرُ؟",
             "en": "Can I change the booking if necessary?"
           },
@@ -10402,7 +10402,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Airline employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى تَهْبِطُ الطَّائِرَةُ؟",
             "en": "When does the plane land?"
           },
@@ -10412,7 +10412,7 @@ window.MOSA_LESSONS.push(...[
             "en": "In about half an hour."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَأَيْنَ أَسْتَلِمُ أَمْتِعَتِي بَعْدَ الْوُصُولِ؟",
             "en": "And where do I collect my baggage after arrival?"
           },
@@ -10422,7 +10422,7 @@ window.MOSA_LESSONS.push(...[
             "en": "In the baggage claim hall."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَاذَا أَفْعَلُ إِذَا لَمْ أَجِدْ حَقِيبَتِي؟",
             "en": "What do I do if I can't find my suitcase?"
           },
@@ -11085,7 +11085,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Ticket agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ تَذْكِرَةَ قِطَارٍ إِلَى الْمَدِينَةِ التَّالِيَةِ.",
             "en": "I would like a train ticket to the next city."
           },
@@ -11095,7 +11095,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want a round-trip ticket?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، تَذْكِرَةَ ذَهَابٍ فَقَطْ.",
             "en": "No, a one-way ticket only."
           },
@@ -11105,7 +11105,7 @@ window.MOSA_LESSONS.push(...[
             "en": "First class or second class?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الدَّرَجَةُ الثَّانِيَةُ. كَمِ السِّعْرُ؟",
             "en": "Second class. What is the price?"
           },
@@ -11122,7 +11122,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Station employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى يُغَادِرُ الْقِطَارُ الْقَادِمُ؟",
             "en": "When does the next train depart?"
           },
@@ -11132,7 +11132,7 @@ window.MOSA_LESSONS.push(...[
             "en": "At ten thirty."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُوَ قِطَارٌ سَرِيعٌ أَمْ عَادِيٌّ؟",
             "en": "Is it a high-speed train or a regular one?"
           },
@@ -11142,7 +11142,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It is a fast train that does not stop at every station."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا وَقْتُ الْوُصُولِ الْمُتَوَقَّعُ؟",
             "en": "What is the expected arrival time?"
           },
@@ -11159,7 +11159,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Station employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مِنْ أَيِّ رَصِيفٍ يُغَادِرُ هَذَا الْقِطَارُ؟",
             "en": "Which platform does this train depart from?"
           },
@@ -11169,7 +11169,7 @@ window.MOSA_LESSONS.push(...[
             "en": "From platform three, next to the passageway."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ أَعْبُرَ السِّكَّةَ الْحَدِيدِيَّةَ؟",
             "en": "Do I have to cross the railway tracks?"
           },
@@ -11179,7 +11179,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, use the designated passenger passage."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ الْمِصْعَدُ قَرِيبٌ مِنْ هُنَا؟",
             "en": "Is the elevator nearby?"
           },
@@ -11196,7 +11196,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Station employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَذْهَبُ هَذَا الْقِطَارُ إِلَى الْمَطَارِ مُبَاشَرَةً؟",
             "en": "Does this train go directly to the airport?"
           },
@@ -11206,7 +11206,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, you change trains at the central station."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ مَحَطَّةً بَيْنَ هُنَا وَالْمَحَطَّةِ الْمَرْكَزِيَّةِ؟",
             "en": "How many stops are there between here and Central Station?"
           },
@@ -11216,7 +11216,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Three stops."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَكْفِي هَذِهِ التَّذْكِرَةُ لِلرِّحْلَتَيْنِ؟",
             "en": "Is this ticket sufficient for both trips?"
           },
@@ -11233,7 +11233,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Conductor",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا الْمَقْعَدُ رَقْمُ سَبْعَةٍ؟",
             "en": "Is this seat number seven?"
           },
@@ -11243,7 +11243,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, this is the second carriage."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَضَعُ حَقِيبَتِي؟",
             "en": "Where do I put my bag?"
           },
@@ -11253,7 +11253,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is space for luggage above the seats."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَسْتَطِيعُ أَنْ تُخْبِرَنِي قَبْلَ مَحَطَّتِي؟",
             "en": "Can you let me know before my stop?"
           },
@@ -11270,7 +11270,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Ticket agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَقَدْ فَاتَنِي الْقِطَارُ. هَلْ تُوجَدُ رِحْلَةٌ أُخْرَى؟",
             "en": "I missed the train. Is there another service?"
           },
@@ -11280,7 +11280,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, the next service is in an hour."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي تَبْدِيلُ التَّذْكِرَةِ؟",
             "en": "Can I exchange the ticket?"
           },
@@ -11290,7 +11290,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will review your booking conditions."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَإِذَا أُلْغِيَتِ الرِّحْلَةُ، هَلْ يُمْكِنُنِي طَلَبُ اسْتِرْدَادِ الْمَالِ؟",
             "en": "And if the service is cancelled, can I request a refund?"
           },
@@ -11953,7 +11953,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Station employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ حَافِلَةٌ إِلَى وَسَطِ الْمَدِينَةِ؟",
             "en": "Is there a bus to the city center?"
           },
@@ -11963,7 +11963,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, take bus number five."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ مَوْقِفُ الْحَافِلَةِ؟",
             "en": "Where is the bus stop?"
           },
@@ -11973,7 +11973,7 @@ window.MOSA_LESSONS.push(...[
             "en": "In front of the office, next to the entrance."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَسِيرُ هَذِهِ الْحَافِلَةُ كُلَّ يَوْمٍ؟",
             "en": "Does this bus run every day?"
           },
@@ -11990,7 +11990,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Ticket agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ أُجْرَةُ الْحَافِلَةِ إِلَى الْجَامِعَةِ؟",
             "en": "How much is the bus fare to the university?"
           },
@@ -12000,7 +12000,7 @@ window.MOSA_LESSONS.push(...[
             "en": "One dinar per trip."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَسْتَطِيعُ الدَّفْعَ نَقْدًا؟",
             "en": "Can I pay in cash?"
           },
@@ -12010,7 +12010,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have the exact amount?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. هَلْ تُوجَدُ بِطَاقَةٌ لِعِدَّةِ رِحْلَاتٍ؟",
             "en": "Yes. Is there a pass for multiple trips?"
           },
@@ -12027,7 +12027,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَمُرُّ هَذِهِ الْحَافِلَةُ بِالْمُسْتَشْفَى؟",
             "en": "Does this bus pass by the hospital?"
           },
@@ -12037,7 +12037,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, it is on this route."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ مَرَّةً تَأْتِي الْحَافِلَةُ؟",
             "en": "How often does the bus come?"
           },
@@ -12047,7 +12047,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Approximately every twenty minutes."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى تَغَادِرُ آخِرُ حَافِلَةٍ؟",
             "en": "When does the last bus depart?"
           },
@@ -12064,7 +12064,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ النُّزُولَ عِنْدَ السُّوقِ الْكَبِيرِ.",
             "en": "I want to get off at the large market."
           },
@@ -12074,7 +12074,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It is after three stops."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ أَضْغَطَ عَلَى زِرِّ التَّوَقُّفِ؟",
             "en": "Should I press the stop button?"
           },
@@ -12084,7 +12084,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, before reaching your stop."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذِهِ هِيَ الْمَحَطَّةُ؟",
             "en": "Is this the stop?"
           },
@@ -12101,7 +12101,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ أُبَدِّلَ الْحَافِلَةَ لِلذَّهَابِ إِلَى الْمَطَارِ؟",
             "en": "Do I need to change buses to go to the airport?"
           },
@@ -12111,7 +12111,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, at the central station."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ مَكَانٌ لِكُرْسِيٍّ مُتَحَرِّكٍ؟",
             "en": "Is there space for a wheelchair?"
           },
@@ -12121,7 +12121,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will point out the space designated for it."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي أَنْ أَضَعَ حَقِيبَتِي هُنَا؟",
             "en": "Can I put my bag here?"
           },
@@ -12138,7 +12138,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Ticket agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ حَافِلَةٌ إِلَى مَدِينَةٍ أُخْرَى هَذَا الْمَسَاءَ؟",
             "en": "Is there a bus to another city this evening?"
           },
@@ -12148,7 +12148,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, it departs at six o'clock."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَتَوَقَّفُ الْحَافِلَةُ لِلِاسْتِرَاحَةِ؟",
             "en": "Does the bus stop for a rest break?"
           },
@@ -12158,7 +12158,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there is a rest stop halfway through the trip."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَحْتَاجُ إِلَى حَجْزِ مَقْعَدٍ مُسْبَقًا؟",
             "en": "Do I need to book a seat in advance?"
           },
@@ -12728,7 +12728,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا مَعْنَى هَذِهِ اللَّافِتَةِ الْحَمْرَاءِ؟",
             "en": "What does this red sign mean?"
           },
@@ -12738,7 +12738,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It says “Stop.”"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَمَا مَعْنَى لَافِتَةِ «مَمْنُوعُ الدُّخُولِ»؟",
             "en": "And what does the “No entry” sign mean?"
           },
@@ -12748,7 +12748,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It means entry from this direction is forbidden."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ لَافِتَةٌ تُشِيرُ إِلَى الطَّرِيقِ السَّرِيعِ؟",
             "en": "Is there a sign pointing to the highway?"
           },
@@ -12765,7 +12765,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الطَّرِيقُ مُزْدَحِمٌ جِدًّا الْيَوْمَ.",
             "en": "The road is very congested today."
           },
@@ -12775,7 +12775,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there is congestion at the intersection."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا حَدُّ السُّرْعَةِ فِي هَذَا الشَّارِعِ؟",
             "en": "What is the speed limit on this street?"
           },
@@ -12785,7 +12785,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Check the sign in front of you."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُوجَدُ طَرِيقٌ آخَرُ أَقَلُّ ازْدِحَامًا؟",
             "en": "Is there another, less congested road?"
           },
@@ -12802,7 +12802,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Rental agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ اسْتِئْجَارَ سَيَّارَةٍ لِثَلَاثَةِ أَيَّامٍ.",
             "en": "I would like to rent a car for three days."
           },
@@ -12812,7 +12812,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have your driver's license?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. هَلْ تُوجَدُ سَيَّارَةٌ صَغِيرَةٌ؟",
             "en": "Yes. Is there a small car available?"
           },
@@ -12822,7 +12822,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, this car is available."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَشْمَلُ السِّعْرُ التَّأْمِينَ؟",
             "en": "Does the price include insurance?"
           },
@@ -12839,7 +12839,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local driver",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُسْمَحُ بِرُكْنِ السَّيَّارَةِ هُنَا؟",
             "en": "Is parking allowed here?"
           },
@@ -12849,7 +12849,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, there is a “No parking” sign."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَقْرَبُ مَوْقِفٍ لِلسَّيَّارَاتِ؟",
             "en": "Where is the nearest parking lot?"
           },
@@ -12859,7 +12859,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Behind the shopping center."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ الدَّفْعُ قَبْلَ الْخُرُوجِ؟",
             "en": "Do I have to pay before leaving?"
           },
@@ -12876,7 +12876,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Mechanic",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَجِدُ مَحَطَّةَ بَنْزِينٍ؟",
             "en": "Where can I find a gas station?"
           },
@@ -12886,7 +12886,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is a station after the bridge."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَظُنُّ أَنَّ عِنْدِي إِطَارًا مَثْقُوبًا أَيْضًا.",
             "en": "I think I also have a flat tire."
           },
@@ -12896,7 +12896,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you need help checking the wheel?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، أَيْنَ أَقْرَبُ وَرْشَةِ تَصْلِيحٍ؟",
             "en": "Yes, where is the nearest repair shop?"
           },
@@ -12913,7 +12913,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Officer",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَقَعَ حَادِثُ سَيَّارَةٍ فِي هَذَا الشَّارِعِ.",
             "en": "A car accident happened in this street."
           },
@@ -12923,7 +12923,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is anyone injured?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَعْرِفُ. هُنَاكَ سَيَّارَةٌ وَشَاحِنَةٌ فِي الطَّرِيقِ.",
             "en": "I don't know. There is a car and a truck in the road."
           },
@@ -12933,7 +12933,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We will contact the emergency services."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَحْتَاجُ إِلَى تَقْرِيرٍ عَنِ الْحَادِثِ؟",
             "en": "Do I need a report about the accident?"
           },
@@ -13777,7 +13777,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ اسْتِخْدَامَ الْإِنْتَرْنِتِ عَلَى هَاتِفِي الْمَحْمُولِ.",
             "en": "I want to use the internet on my mobile phone."
           },
@@ -13787,7 +13787,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have a local SIM card?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا. هَلْ يُمْكِنُنِي شِرَاءُ شَرِيحَةٍ جَدِيدَةٍ؟",
             "en": "No. Can I buy a new SIM card?"
           },
@@ -13797,7 +13797,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there are several data plans."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَعْمَلُ عَلَى هَذَا الْهَاتِفِ الذَّكِيِّ؟",
             "en": "Will it work on this smartphone?"
           },
@@ -13814,7 +13814,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Support agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَسْتَطِيعُ الِاتِّصَالَ بِشَبَكَةِ الْإِنْتَرْنِتِ.",
             "en": "I can't connect to the internet network."
           },
@@ -13824,7 +13824,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you see the network name on the screen?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَكِنَّنِي نَسِيتُ كَلِمَةَ الْمُرُورِ.",
             "en": "Yes, but I forgot the password."
           },
@@ -13834,7 +13834,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is this the hotel's network?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَتَنْقَطِعُ الْخِدْمَةُ أَحْيَانًا.",
             "en": "Yes, and the service sometimes disconnects."
           },
@@ -13851,7 +13851,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Support agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَيْفَ أُنَزِّلُ هَذَا التَّطْبِيقَ؟",
             "en": "How do I download this app?"
           },
@@ -13861,7 +13861,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Open the app store and search for its name."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَحْتَاجُ إِلَى إِنْشَاءِ حِسَابٍ جَدِيدٍ؟",
             "en": "Do I need to create a new account?"
           },
@@ -13871,7 +13871,7 @@ window.MOSA_LESSONS.push(...[
             "en": "The registration options will appear when you open the app."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ تَغْيِيرَ لُغَةِ التَّطْبِيقِ إِلَى الْعَرَبِيَّةِ.",
             "en": "I want to change the app language to Arabic."
           },
@@ -13888,7 +13888,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Support agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ إِرْسَالَ مِلَفٍّ مِنْ حَاسُوبِي إِلَى هَاتِفِي.",
             "en": "I want to send a file from my computer to my phone."
           },
@@ -13898,7 +13898,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is it a picture or a document?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَثِيقَةٌ. أُرِيدُ نُسْخَةً رَقْمِيَّةً وَنُسْخَةً مَطْبُوعَةً.",
             "en": "A document. I want a digital copy and a printed copy."
           },
@@ -13908,7 +13908,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is the printer connected to the laptop?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، وَلَا أَعْرِفُ كَيْفَ أَرْبِطُ الْجِهَازَيْنِ.",
             "en": "No, and I do not know how to connect the two devices."
           },
@@ -13925,7 +13925,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Repair technician",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَاتِفِي لَا يَعْمَلُ مُنْذُ صَبَاحِ الْيَوْمِ.",
             "en": "My phone has not worked since this morning."
           },
@@ -13935,7 +13935,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is the problem with the screen or the battery?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَعْرِفُ. الشَّاشَةُ سَوْدَاءُ.",
             "en": "I don't know. The screen is black."
           },
@@ -13945,7 +13945,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Does the charging cable work?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَكِنَّ الْجِهَازَ لَا يَسْتَجِيبُ.",
             "en": "Yes, but the device does not respond."
           },
@@ -13962,7 +13962,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Support agent",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَحْمِيَ مَعْلُومَاتِي الشَّخْصِيَّةَ.",
             "en": "I want to protect my personal information."
           },
@@ -13972,7 +13972,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want to review the privacy settings?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، خَاصَّةً إِذْنَ اسْتِخْدَامِ الْمَوْقِعِ وَالْكَامِيرَا.",
             "en": "Yes, especially permission to use location and the camera."
           },
@@ -13982,7 +13982,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We can look at the available permissions."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي تَغْيِيرُ كَلِمَةِ الْمُرُورِ؟",
             "en": "Can I change my password?"
           },
@@ -14866,7 +14866,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَرْحَبًا، هَلْ يُمْكِنُنِي التَّحَدُّثُ إِلَى الْمُدِيرِ؟",
             "en": "Hello, may I speak to the manager?"
           },
@@ -14876,7 +14876,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Who is speaking, please?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا آدَم. أَتَّصِلُ بِخُصُوصِ مَوْعِدِي.",
             "en": "This is Adam. I am calling regarding my appointment."
           },
@@ -14886,7 +14886,7 @@ window.MOSA_LESSONS.push(...[
             "en": "The manager is busy now."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى يُمْكِنُنِي الِاتِّصَالُ مَرَّةً أُخْرَى؟",
             "en": "When can I call again?"
           },
@@ -14903,7 +14903,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي تَرْكُ رِسَالَةٍ؟",
             "en": "Can I leave a message?"
           },
@@ -14913,7 +14913,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Of course. What would you like me to tell him?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "قُولِي لَهُ إِنَّنِي أُرِيدُ مُنَاقَشَةَ الْمَوْعِدِ الْقَادِمِ.",
             "en": "Tell him I would like to discuss the upcoming appointment."
           },
@@ -14923,7 +14923,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What is your phone number?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأُرْسِلُ الرَّقْمَ فِي رِسَالَةٍ نَصِّيَّةٍ.",
             "en": "I'll send the number in a text message."
           },
@@ -14940,7 +14940,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ تَحْدِيدَ مَوْعِدٍ مَعَ طَبِيبِ الْأَسْنَانِ.",
             "en": "I would like to arrange an appointment with the dentist."
           },
@@ -14950,7 +14950,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is an available appointment on Tuesday."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ مَوَاعِيدُ فِي الْمَسَاءِ؟",
             "en": "Are there evening appointments?"
           },
@@ -14960,7 +14960,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, at five thirty."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذَا الْوَقْتُ يُنَاسِبُنِي.",
             "en": "That time suits me."
           },
@@ -14977,7 +14977,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَعَ الْأَسَفِ، لَا أَسْتَطِيعُ الْحُضُورَ غَدًا.",
             "en": "Unfortunately, I cannot attend tomorrow."
           },
@@ -14987,7 +14987,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want to cancel the appointment or postpone it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُفَضِّلُ تَأْجِيلَهُ إِلَى الْأُسْبُوعِ الْقَادِمِ.",
             "en": "I prefer to postpone it until next week."
           },
@@ -14997,7 +14997,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Does Thursday suit you?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، هَلْ يُمْكِنُنِي الْحُضُورُ فِي السَّاعَةِ التَّاسِعَةِ؟",
             "en": "Yes, can I come at nine?"
           },
@@ -15014,7 +15014,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Caller",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عُذْرًا، لَا أَسْمَعُكِ جَيِّدًا.",
             "en": "Sorry, I cannot hear you well."
           },
@@ -15024,7 +15024,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Can you hear me now?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الصَّوْتُ يَنْقَطِعُ. هَلْ يُمْكِنُكِ التَّحَدُّثُ بِبُطْءٍ؟",
             "en": "The sound is cutting out. Can you speak slowly?"
           },
@@ -15034,7 +15034,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will repeat the information once again."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُكِ إِرْسَالُ التَّفَاصِيلِ بِالْبَرِيدِ الْإِلِكْتْرُونِيِّ؟",
             "en": "Can you email the details?"
           },
@@ -15051,7 +15051,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Receptionist",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَتَّصِلُ لِلتَّأَكُّدِ مِنْ مَوْعِدِ الِاجْتِمَاعِ.",
             "en": "I am calling to confirm the meeting time."
           },
@@ -15061,7 +15061,7 @@ window.MOSA_LESSONS.push(...[
             "en": "The meeting is the day after tomorrow in our office."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُكِ إِرْسَالُ الْعُنْوَانِ وَاسْمِ الْمَبْنَى؟",
             "en": "Can you send the address and building name?"
           },
@@ -15071,7 +15071,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, I will attach the location to the message."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شُكْرًا، سَأَكُونُ هُنَاكَ فِي الْوَقْتِ الْمُحَدَّدِ.",
             "en": "Thank you, I will be there at the appointed time."
           },
@@ -15803,7 +15803,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Bank employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ فَتْحَ حِسَابٍ مَصْرِفِيٍّ.",
             "en": "I would like to open a bank account."
           },
@@ -15813,7 +15813,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Would you like a checking account or a savings account?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَعْرِفَ الْفَرْقَ بَيْنَهُمَا.",
             "en": "I'd like to know the difference between them."
           },
@@ -15823,7 +15823,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will give you information about the terms of each account."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا الْوَثَائِقُ الَّتِي أَحْتَاجُ إِلَيْهَا؟",
             "en": "What documents do I need?"
           },
@@ -15840,7 +15840,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Teller",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ إِيدَاعَ مِئَتَيْ دِينَارٍ فِي حِسَابِي.",
             "en": "I would like to deposit two hundred dinars into my account."
           },
@@ -15850,7 +15850,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is this the account number?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. وَأُرِيدُ سَحْبَ خَمْسِينَ دِينَارًا مِنْ حِسَابِي الْآخَرِ.",
             "en": "Yes. And I want to withdraw fifty dinars from my other account."
           },
@@ -15860,7 +15860,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will check both accounts and the balance."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى إِيصَالَيْنِ؟",
             "en": "Can I get two receipts?"
           },
@@ -15877,7 +15877,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Bank employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَقْرَبُ صَرَّافٍ آلِيٍّ؟",
             "en": "Where is the nearest ATM?"
           },
@@ -15887,7 +15887,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Next to the bank entrance."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَقْبَلُ بِطَاقَةَ خَصْمٍ أَجْنَبِيَّةً؟",
             "en": "Does it accept a foreign debit card?"
           },
@@ -15897,7 +15897,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Check the card logos on the machine."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ رُسُومٌ لِلسَّحْبِ؟",
             "en": "Are there fees for withdrawing money?"
           },
@@ -15914,7 +15914,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Bank employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ تَحْوِيلَ مَبْلَغٍ مِنْ حِسَابِي إِلَى حِسَابٍ آخَرَ.",
             "en": "I want to transfer an amount from my account to another account."
           },
@@ -15924,7 +15924,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Is it a domestic or international transfer?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "دُوَلِيٌّ. مَا الْمَعْلُومَاتُ الْمَطْلُوبَةُ عَنِ الْمُسْتَفِيدِ؟",
             "en": "International. What information is required about the beneficiary?"
           },
@@ -15934,7 +15934,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I will review the transfer form with you."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ تَسْتَغْرِقُ الْعَمَلِيَّةُ وَمَا الرُّسُومُ؟",
             "en": "How long does the transaction take, and what are the fees?"
           },
@@ -15951,7 +15951,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Bank employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا تَعْمَلُ بِطَاقَتِي الِائْتِمَانِيَّةُ.",
             "en": "My credit card is not working."
           },
@@ -15961,7 +15961,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Did an error message appear when you paid?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأُرِيدُ التَّحَقُّقَ مِنْ عَمَلِيَّاتِ حِسَابِي.",
             "en": "Yes, and I would like to check my account transactions."
           },
@@ -15971,7 +15971,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Would you like an account statement for last month?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَهَلْ يُمْكِنُنِي طَلَبُ بِطَاقَةٍ بَدِيلَةٍ إِذَا لَزِمَ ذَلِكَ؟",
             "en": "Yes, and can I request a replacement card if necessary?"
           },
@@ -15988,7 +15988,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Bank employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَفْهَمَ تَفَاصِيلَ الرُّسُومِ وَالْفَائِدَةِ فِي حِسَابِي.",
             "en": "I want to understand the details of my account's fees and interest."
           },
@@ -15998,7 +15998,7 @@ window.MOSA_LESSONS.push(...[
             "en": "This statement shows the fees and the amounts deposited."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُعِدُّ مِيزَانِيَّتِي كُلَّ شَهْرٍ وَأُسَجِّلُ دَخْلِي وَنَفَقَاتِي.",
             "en": "I prepare my budget each month and record my income and expenses."
           },
@@ -16008,7 +16008,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Would you like a meeting to review the account terms?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، أُرِيدُ أَنْ أَسْأَلَ عَنْ قَرْضٍ وَمُعَدَّلِ الْفَائِدَةِ.",
             "en": "Yes, I want to ask about a loan and the interest rate."
           },
@@ -16788,7 +16788,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ قِسْمُ الْفَوَاكِهِ وَالْخُضْرَاوَاتِ؟",
             "en": "Where is the fruit and vegetable section?"
           },
@@ -16798,7 +16798,7 @@ window.MOSA_LESSONS.push(...[
             "en": "At the end of the first aisle."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَأَيْنَ أَجِدُ الْأَرُزَّ وَالدَّقِيقَ؟",
             "en": "And where do I find the rice and flour?"
           },
@@ -16808,7 +16808,7 @@ window.MOSA_LESSONS.push(...[
             "en": "In the second aisle, on the upper shelves."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ عَرَبَةُ تَسَوُّقٍ عِنْدَ الْمَدْخَلِ؟",
             "en": "Is there a shopping cart at the entrance?"
           },
@@ -16825,7 +16825,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Produce seller",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ كِيلُوغْرَامًا مِنَ التُّفَّاحِ وَنِصْفَ كِيلُوغْرَامٍ مِنَ الْعِنَبِ.",
             "en": "I want a kilogram of apples and half a kilogram of grapes."
           },
@@ -16835,7 +16835,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Would you also like bananas or oranges?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأَرْبَعَ حَبَّاتٍ مِنَ التِّينِ.",
             "en": "Yes, and four figs."
           },
@@ -16845,7 +16845,7 @@ window.MOSA_LESSONS.push(...[
             "en": "And do you need vegetables?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، طَمَاطِمَ وَخِيَارًا وَبَصَلًا وَجَزَرًا.",
             "en": "Yes, tomatoes, cucumbers, onions, and carrots."
           },
@@ -16862,7 +16862,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ خُبْزٌ عَرَبِيٌّ طَازَجٌ؟",
             "en": "Do you have fresh Arabic bread?"
           },
@@ -16872,7 +16872,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, in the bakery section."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ زُبْدَةً وَحَلِيبًا وَجُبْنًا وَسِتَّ بَيْضَاتٍ.",
             "en": "I want butter, milk, cheese, and six eggs."
           },
@@ -16882,7 +16882,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Dairy products and eggs are in the refrigerators."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ لَبَنٌ وَلَبْنَةٌ أَيْضًا؟",
             "en": "Do you also have yogurt and labneh?"
           },
@@ -16899,7 +16899,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ زَيْتِ الزَّيْتُونِ وَالْحُمُّصِ وَالْعَدَسِ.",
             "en": "I am looking for olive oil, chickpeas and lentils."
           },
@@ -16909,7 +16909,7 @@ window.MOSA_LESSONS.push(...[
             "en": "They are on the shelf opposite the spices."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ طَحِينَةٌ وَزَعْتَرٌ؟",
             "en": "Do you have tahini and za'atar?"
           },
@@ -16919,7 +16919,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes. Do you want a small or large container?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الصَّغِيرَةَ، وَأُرِيدُ قَلِيلًا مِنَ الْفُلْفُلِ وَالْمِلْحِ.",
             "en": "The small one, and I want a little pepper and salt."
           },
@@ -16936,7 +16936,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا لَا آكُلُ اللَّحْمَ. هَلْ عِنْدَكُمْ أَطْعِمَةٌ نَبَاتِيَّةٌ؟",
             "en": "I do not eat meat. Do you have vegetarian foods?"
           },
@@ -16946,7 +16946,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there are beans, chickpeas and nuts."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُوجَدُ قِسْمٌ لِلسَّمَكِ وَالدَّجَاجِ لِعَائِلَتِي؟",
             "en": "Is there a section for fish and chicken for my family?"
           },
@@ -16956,7 +16956,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and also a beef section."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَسْتَطِيعُ قِرَاءَةَ قَائِمَةِ الْمُكَوِّنَاتِ؟",
             "en": "Can I read the ingredients list?"
           },
@@ -16973,7 +16973,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Cashier",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا السِّعْرُ لِلْكِيلُوغْرَامِ أَمْ لِلْوَحْدَةِ؟",
             "en": "Is this price per kilogram or per unit?"
           },
@@ -16983,7 +16983,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Per unit, and there is a discount on this item."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ تَبْلُغُ تَكْلِفَةُ الْمُشْتَرَيَاتِ كُلِّهَا؟",
             "en": "How much do all the purchases cost?"
           },
@@ -16993,7 +16993,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Twenty-five dinars."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَدْفَعُ بِالْبِطَاقَةِ. هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى كِيسٍ وَإِيصَالٍ؟",
             "en": "I'll pay by card. May I have a bag and a receipt?"
           },
@@ -17985,7 +17985,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ قَمِيصٍ وَسِرْوَالٍ لِلْعَمَلِ.",
             "en": "I'm looking for a shirt and trousers for work."
           },
@@ -17995,7 +17995,7 @@ window.MOSA_LESSONS.push(...[
             "en": "This is the men's clothing section."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ بَدْلَاتٌ أَيْضًا؟",
             "en": "Do you have suits as well?"
           },
@@ -18005,7 +18005,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and we have jackets and coats."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَرَى قَمِيصًا قَصِيرَ الْأَكْمَامِ.",
             "en": "I'd like to see a short-sleeved shirt."
           },
@@ -18022,7 +18022,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ هَذَا الْقَمِيصُ بِاللَّوْنِ الْأَزْرَقِ؟",
             "en": "Do you have this shirt in blue?"
           },
@@ -18032,7 +18032,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, we have light blue and dark blue."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُفَضِّلُ اللَّوْنَ الْغَامِقَ.",
             "en": "I prefer the dark color."
           },
@@ -18042,7 +18042,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want a colored shirt or a white one?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ قَمِيصًا أَزْرَقَ وَسِرْوَالًا أَسْوَدَ.",
             "en": "I want a blue shirt and black trousers."
           },
@@ -18059,7 +18059,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا مَقَاسُ هَذِهِ السُّتْرَةِ؟",
             "en": "What size is this jacket?"
           },
@@ -18069,7 +18069,7 @@ window.MOSA_LESSONS.push(...[
             "en": "This is a medium size."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهَا؟",
             "en": "May I try it on?"
           },
@@ -18079,7 +18079,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Of course; the fitting room is over there."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هِيَ ضَيِّقَةٌ قَلِيلًا. هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
             "en": "It's a little tight. Do you have a larger size?"
           },
@@ -18096,7 +18096,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مِمَّ صُنِعَ هَذَا الثَّوْبُ؟",
             "en": "What is this garment made of?"
           },
@@ -18106,7 +18106,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It's made of cotton."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكُمْ قُمَاشٌ مِنَ الْحَرِيرِ؟",
             "en": "Do you have silk fabric?"
           },
@@ -18116,7 +18116,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, but silk is more expensive than cotton."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ قُمَاشًا خَفِيفًا لِلصَّيْفِ.",
             "en": "I want lightweight fabric for summer."
           },
@@ -18133,7 +18133,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَحْتَاجُ إِلَى حِذَاءٍ وَحِزَامٍ.",
             "en": "I need a pair of shoes and a belt."
           },
@@ -18143,7 +18143,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What is your shoe size?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَقَاسِي اثْنَانِ وَأَرْبَعُونَ.",
             "en": "My size is forty-two."
           },
@@ -18153,7 +18153,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you prefer the black shoe or the brown one?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الْأَسْوَدَ. وَأُرِيدُ زَوْجًا مِنَ الْجَوَارِبِ.",
             "en": "The black one. And I want a pair of socks."
           },
@@ -18170,7 +18170,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shop assistant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ ثَمَنُ هَذِهِ الْبَدْلَةِ؟",
             "en": "How much is this suit?"
           },
@@ -18180,7 +18180,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It costs one hundred dinars, and it is discounted."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَسْتَطِيعُ إِرْجَاعَهَا إِذَا لَمْ تُنَاسِبْنِي؟",
             "en": "Can I return it if it doesn't fit me?"
           },
@@ -18190,7 +18190,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, with the receipt, within a week."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي اسْتِبْدَالُهَا بِمَقَاسٍ آخَرَ؟",
             "en": "Can I exchange it for another size?"
           },
@@ -18868,7 +18868,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ هَدِيَّةٍ لِعَائِلَتِي.",
             "en": "I'm looking for a gift for my family."
           },
@@ -18878,7 +18878,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Welcome! We have many souvenirs."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذِهِ الْأَشْيَاءُ مِنْ هَذَا الْبَلَدِ؟",
             "en": "Are these things from this country?"
           },
@@ -18888,7 +18888,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, these are local products."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ شَيْئًا تَقْلِيدِيًّا.",
             "en": "I'd like something traditional."
           },
@@ -18905,7 +18905,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ صُنِعَ هَذَا الصَّحْنُ يَدَوِيًّا؟",
             "en": "Was this plate handmade?"
           },
@@ -18915,7 +18915,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, a local artisan made it."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مِنْ أَيِّ مَادَّةٍ صُنِعَ؟",
             "en": "What material is it made of?"
           },
@@ -18925,7 +18925,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It's pottery, and this is olive wood."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَقْشُهُ جَمِيلٌ جِدًّا.",
             "en": "Its pattern is very beautiful."
           },
@@ -18942,7 +18942,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ هَدِيَّةً لِخَطِيبَتِي.",
             "en": "I want a gift for my fiancée."
           },
@@ -18952,7 +18952,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Are you looking for a ring or a necklace?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا الْخَاتَمُ مِنَ الذَّهَبِ؟",
             "en": "Is this ring made of gold?"
           },
@@ -18962,7 +18962,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, it's made of silver."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَبِيعُ مُجَوْهَرَاتٍ مِنَ الذَّهَبِ أَيْضًا؟",
             "en": "Do you sell gold jewelry as well?"
           },
@@ -18979,7 +18979,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "بِكَمْ هَذِهِ اللَّوْحَةُ الْفَنِّيَّةُ؟",
             "en": "How much is this painting?"
           },
@@ -18989,7 +18989,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Thirty dinars."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذَا غَالٍ قَلِيلًا. هَلْ يُمْكِنُكَ تَخْفِيضُ السِّعْرِ؟",
             "en": "That's a little expensive. Can you lower the price?"
           },
@@ -18999,7 +18999,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I can sell it for twenty-five dinars."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَإِذَا اشْتَرَيْتُ لَوْحَتَيْنِ، هَلْ تُعْطِينِي خَصْمًا؟",
             "en": "And if I buy two paintings, will you give me a discount?"
           },
@@ -19016,7 +19016,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيُّهُمَا أَفْضَلُ، هَذَا أَمْ ذَلِكَ؟",
             "en": "Which is better, this one or that one?"
           },
@@ -19026,7 +19026,7 @@ window.MOSA_LESSONS.push(...[
             "en": "This one is smaller, but its quality is better."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُحِبُّ شَكْلَ هَذَا الْكُوبِ.",
             "en": "I like the shape of this cup."
           },
@@ -19036,7 +19036,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It's decorated with traditional patterns."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكَ مَجْمُوعَةٌ مِنْ سِتَّةِ أَكْوَابٍ؟",
             "en": "Do you have a set of six cups?"
           },
@@ -19053,7 +19053,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Shopkeeper",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَآخُذُ هَذَا. هَلْ يُمْكِنُكَ تَغْلِيفُهُ؟",
             "en": "I'll take this. Can you wrap it?"
           },
@@ -19063,7 +19063,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want it gift-wrapped?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، مِنْ فَضْلِكَ، وَهُوَ قَابِلٌ لِلْكَسْرِ.",
             "en": "Yes, please; and it's fragile."
           },
@@ -19073,7 +19073,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I'll put it in a box and use paper."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي حَمْلُهُ فِي حَقِيبَةِ السَّفَرِ؟",
             "en": "Can I carry it in my suitcase?"
           },
@@ -19677,7 +19677,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذِهِ أَوَّلُ زِيَارَةٍ لِي إِلَى الْمَدِينَةِ.",
             "en": "This is my first visit to the city."
           },
@@ -19687,7 +19687,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Welcome! What places do you want to visit?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَزُورَ الْأَمَاكِنَ التَّارِيخِيَّةَ.",
             "en": "I want to visit historical places."
           },
@@ -19697,7 +19697,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I recommend visiting the castle and museum."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكَ خَرِيطَةٌ لِلْمَدِينَةِ؟",
             "en": "Do you have a map of the city?"
           },
@@ -19714,7 +19714,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَقْضِي ثَلَاثَةَ أَيَّامٍ هُنَا.",
             "en": "I'll spend three days here."
           },
@@ -19724,7 +19724,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you prefer to stay in the city or travel to the countryside?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ يَوْمًا فِي الرِّيفِ وَيَوْمَيْنِ هُنَا.",
             "en": "I want one day in the countryside and two days here."
           },
@@ -19734,7 +19734,7 @@ window.MOSA_LESSONS.push(...[
             "en": "You can go to the village by bus."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ رِحْلَةٌ فِي الصَّبَاحِ؟",
             "en": "Is there a trip in the morning?"
           },
@@ -19751,7 +19751,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَحْجِزَ جَوْلَةً مَعَ دَلِيلٍ.",
             "en": "I want to book a tour with a guide."
           },
@@ -19761,7 +19761,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want a private tour or one with a group?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَعَ مَجْمُوعَةٍ. كَمْ تَسْتَغْرِقُ الْجَوْلَةُ؟",
             "en": "With a group. How long does the tour take?"
           },
@@ -19771,7 +19771,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It takes two hours."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَتَحَدَّثُ الدَّلِيلُ بِالْإِنْجِلِيزِيَّةِ وَالْعَرَبِيَّةِ؟",
             "en": "Does the guide speak English and Arabic?"
           },
@@ -19788,7 +19788,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى يَفْتَحُ الْمَتْحَفُ؟",
             "en": "When does the museum open?"
           },
@@ -19798,7 +19798,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It opens at nine in the morning."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُوَ مَفْتُوحٌ يَوْمَ الْجُمُعَةِ؟",
             "en": "Is it open on Friday?"
           },
@@ -19808,7 +19808,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, it's closed on Friday."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَشْمَلُ سِعْرُ التَّذْكِرَةِ دُخُولَ الْقَصْرِ؟",
             "en": "Does the ticket price include entry to the palace?"
           },
@@ -19825,7 +19825,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى بُنِيَتْ هَذِهِ الْقَلْعَةُ؟",
             "en": "When was this castle built?"
           },
@@ -19835,7 +19835,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It was built centuries ago."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي زِيَارَةُ الْكَنِيسَةِ الْقَدِيمَةِ؟",
             "en": "Can I visit the old church?"
           },
@@ -19845,7 +19845,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and there is a historical mosque near it."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي أَنْ أَلْتَقِطَ صُورَةً فِي الدَّاخِلِ؟",
             "en": "Can I take a photo inside?"
           },
@@ -19862,7 +19862,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Tour guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ يُمْكِنُنِي أَنْ أَلْتَقِطَ صُوَرًا جَمِيلَةً؟",
             "en": "Where can I take beautiful photos?"
           },
@@ -19872,7 +19872,7 @@ window.MOSA_LESSONS.push(...[
             "en": "From the top of the hill, you can see the whole city."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ طَرِيقٌ سَهْلٌ إِلَى هُنَاكَ؟",
             "en": "Is there an easy way to get there?"
           },
@@ -19882,7 +19882,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, walk from here to the end of the street."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شُكْرًا! أُرِيدُ أَيْضًا أَنْ أَتَعَرَّفَ عَلَى ثَقَافَةِ الْبَلَدِ.",
             "en": "Thank you! I also want to get to know the country's culture."
           },
@@ -20582,7 +20582,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَيْفَ الطَّقْسُ الْيَوْمَ؟",
             "en": "How is the weather today?"
           },
@@ -20592,7 +20592,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It is sunny and warm."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ رِيَاحٌ؟",
             "en": "Is it windy?"
           },
@@ -20602,7 +20602,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, but the winds are light."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَظُنُّ أَنَّ الْجَوَّ مُنَاسِبٌ لِنُزْهَةٍ.",
             "en": "I think the weather is suitable for an outing."
           },
@@ -20619,7 +20619,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ دَرَجَةُ الْحَرَارَةِ الْآنَ؟",
             "en": "What is the temperature now?"
           },
@@ -20629,7 +20629,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Twenty-five degrees Celsius."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَكُونُ الْجَوُّ حَارًّا بَعْدَ الظُّهْرِ؟",
             "en": "Will it be hot in the afternoon?"
           },
@@ -20639,7 +20639,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, the temperature will rise."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَهَلْ الْجَوُّ رَطْبٌ؟",
             "en": "And is it humid?"
           },
@@ -20656,7 +20656,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَظَرْتَ فِي تَوَقُّعَاتِ الطَّقْسِ لِغَدٍ؟",
             "en": "Did you check tomorrow's weather forecast?"
           },
@@ -20666,7 +20666,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, it will be cloudy."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ سَتُمْطِرُ؟",
             "en": "Will it rain?"
           },
@@ -20676,7 +20676,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It is likely to rain in the evening."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "إِذَنْ سَآخُذُ مِظَلَّتِي مَعِي.",
             "en": "Then I will take my umbrella with me."
           },
@@ -20693,7 +20693,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا أَفْضَلُ فَصْلٍ لِزِيَارَةِ هَذَا الْبَلَدِ؟",
             "en": "What is the best season to visit this country?"
           },
@@ -20703,7 +20703,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I prefer spring because the weather is mild."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلِ الشِّتَاءُ بَارِدٌ جِدًّا؟",
             "en": "Is winter very cold?"
           },
@@ -20713,7 +20713,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and snow falls on the mountains."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَكَيْفَ الصَّيْفُ وَالْخَرِيفُ؟",
             "en": "And how are summer and autumn?"
           },
@@ -20730,7 +20730,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "اُنْظُرْ إِلَى السَّحَابَاتِ فِي السَّمَاءِ!",
             "en": "Look at the clouds in the sky!"
           },
@@ -20740,7 +20740,7 @@ window.MOSA_LESSONS.push(...[
             "en": "The winds seem strong."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَسْمَعُ الرَّعْدَ؟",
             "en": "Do you hear the thunder?"
           },
@@ -20750,7 +20750,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and I saw lightning too."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نُؤَجِّلُ رِحْلَتَنَا؟",
             "en": "Shall we postpone our trip?"
           },
@@ -20767,7 +20767,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كُنْتُ أُرِيدُ الذَّهَابَ إِلَى الشَّاطِئِ الْيَوْمَ.",
             "en": "I wanted to go to the beach today."
           },
@@ -20777,7 +20777,7 @@ window.MOSA_LESSONS.push(...[
             "en": "But the rain is heavy."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَذْهَبُ إِلَى الْمَتْحَفِ بَدَلًا مِنْ ذَلِكَ؟",
             "en": "Shall we go to the museum instead?"
           },
@@ -20787,7 +20787,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, we'll be indoors."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَلَابِسِي مُبْتَلَّةٌ. سَأُغَيِّرُهَا أَوَّلًا.",
             "en": "My clothes are wet. I'll change them first."
           },
@@ -21439,7 +21439,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / attendant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَاذَا نَفْعَلُ فِي الْمَدِينَةِ هَذَا الْمَسَاءَ؟",
             "en": "What shall we do in the city this evening?"
           },
@@ -21449,7 +21449,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you like art or music?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُحِبُّ الِاثْنَيْنِ، وَلَكِنَّنِي أُفَضِّلُ الْمُوسِيقَى.",
             "en": "I like both, but I prefer music."
           },
@@ -21459,7 +21459,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is a concert tonight."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عِنْدَكَ وَقْتٌ لِزِيَارَةِ الْمَتْحَفِ قَبْلَهُ؟",
             "en": "Do you have time to visit the museum before it?"
           },
@@ -21476,7 +21476,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Cinema employee",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا الْأَفْلَامُ الَّتِي تُعْرَضُ الْيَوْمَ؟",
             "en": "What films are showing today?"
           },
@@ -21486,7 +21486,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is an Arabic film and a foreign film."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ لِلْفِيلْمِ الْعَرَبِيِّ تَرْجَمَةٌ إِنْجِلِيزِيَّةٌ عَلَى الشَّاشَةِ؟",
             "en": "Does the Arabic film have English subtitles?"
           },
@@ -21496,7 +21496,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes. It starts at seven."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ يَدُومُ الْفِيلْمُ؟",
             "en": "How long does the film last?"
           },
@@ -21513,7 +21513,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Ticket clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ مَا زَالَتْ هُنَاكَ تَذَاكِرُ لِلْمَسْرَحِيَّةِ؟",
             "en": "Are there still tickets for the play?"
           },
@@ -21523,7 +21523,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there are seats in the third row."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ تَذْكِرَتَيْنِ لِهَذَا الْعَرْضِ.",
             "en": "I would like two tickets to this performance."
           },
@@ -21533,7 +21533,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you prefer to sit in the middle?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. هَلْ هَذِهِ الْمَسْرَحِيَّةُ مُضْحِكَةٌ؟",
             "en": "Yes. Is this play funny?"
           },
@@ -21550,7 +21550,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / attendant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا نَوْعُ الْمُوسِيقَى فِي هَذَا الْحَفْلِ؟",
             "en": "What kind of music is at this concert?"
           },
@@ -21560,7 +21560,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Traditional Arabic music."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ سَيُغَنِّي الْمُغَنِّي الْمَشْهُورُ؟",
             "en": "Will the famous singer sing?"
           },
@@ -21570,7 +21570,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and the artists will play different instruments."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَسْتَمْتِعُ بِسَمَاعِ الْمُوسِيقَى الْحَيَّةِ.",
             "en": "I enjoy listening to live music."
           },
@@ -21587,7 +21587,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Museum attendant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُوجَدُ مَعْرِضٌ فَنِّيٌّ فِي هَذَا الْمَتْحَفِ؟",
             "en": "Is there an art exhibition in this museum?"
           },
@@ -21597,7 +21597,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, on the upper floor."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَنْ رَسَمَ هَذِهِ اللَّوْحَةَ الْفَنِّيَّةَ؟",
             "en": "Who painted this painting?"
           },
@@ -21607,7 +21607,7 @@ window.MOSA_LESSONS.push(...[
             "en": "An artist from this city painted it."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُسْمَحُ بِالتَّصْوِيرِ هُنَا؟",
             "en": "Is photography allowed here?"
           },
@@ -21624,7 +21624,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / attendant",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ مَكْتَبَةٌ عَامَّةٌ هُنَا؟",
             "en": "Is there a public library here?"
           },
@@ -21634,7 +21634,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, next to the large park."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَقْرَأَ كِتَابًا بِالْعَرَبِيَّةِ.",
             "en": "I want to read a book in Arabic."
           },
@@ -21644,7 +21644,7 @@ window.MOSA_LESSONS.push(...[
             "en": "They have many books and magazines."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "بَعْدَ ذَلِكَ، هَلْ نَتَمَشَّى فِي الْمُتَنَزَّهِ؟",
             "en": "After that, shall we take a walk in the park?"
           },
@@ -22296,7 +22296,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَتَنَزَّهَ سَيْرًا عَلَى الْأَقْدَامِ.",
             "en": "I want to go hiking."
           },
@@ -22306,7 +22306,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is a beautiful trail in the mountain."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ يَبْلُغُ طُولُ الطَّرِيقِ؟",
             "en": "How long is the trail?"
           },
@@ -22316,7 +22316,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Five kilometers there and back."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ نَتَسَلَّقَ صُخُورًا؟",
             "en": "Do we have to climb rocks?"
           },
@@ -22333,7 +22333,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَذْهَبُ إِلَى الشَّاطِئِ الْيَوْمَ؟",
             "en": "Shall we go to the beach today?"
           },
@@ -22343,7 +22343,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, I love swimming in the sea."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُسْمَحُ بِالسِّبَاحَةِ هُنَا؟",
             "en": "Is swimming allowed here?"
           },
@@ -22353,7 +22353,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Look at the sign and ask the lifeguard."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَجْلِسُ عَلَى الرِّمَالِ قَلِيلًا.",
             "en": "I'll sit on the sand for a bit."
           },
@@ -22370,7 +22370,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُخَيِّمَ بِجَانِبِ الْبُحَيْرَةِ.",
             "en": "I want to camp beside the lake."
           },
@@ -22380,7 +22380,7 @@ window.MOSA_LESSONS.push(...[
             "en": "There is a campsite near the forest."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ نُحْضِرَ خَيْمَةً مَعَنَا؟",
             "en": "Do we need to bring a tent with us?"
           },
@@ -22390,7 +22390,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and water and food."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَذْهَبُ فِي نُزْهَةٍ خَلَوِيَّةٍ قُرْبَ النَّهْرِ؟",
             "en": "Shall we have a picnic near the river?"
           },
@@ -22407,7 +22407,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا هَذِهِ النَّبَاتَاتُ فِي الْحَقْلِ؟",
             "en": "What are these plants in the field?"
           },
@@ -22417,7 +22417,7 @@ window.MOSA_LESSONS.push(...[
             "en": "This is wheat, and there are olive trees over there."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ مَزْرَعَةٌ قَرِيبَةٌ؟",
             "en": "Is there a farm nearby?"
           },
@@ -22427,7 +22427,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, we can talk with the farmer."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَتَى يَقْطِفُ الْفَلَّاحُونَ الزَّيْتُونَ؟",
             "en": "When do the farmers pick olives?"
           },
@@ -22444,7 +22444,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيُّ جَبَلٍ هَذَا؟",
             "en": "Which mountain is this?"
           },
@@ -22454,7 +22454,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It is one of the highest mountains in the region."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَرَى الْوَادِيَ بَيْنَ الْجَبَلَيْنِ؟",
             "en": "Do you see the valley between the two mountains?"
           },
@@ -22464,7 +22464,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, and I see a river running through it."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَلْتَقِطَ صُورَةً لِهَذَا الْمَنْظَرِ.",
             "en": "I want to take a photo of this view."
           },
@@ -22481,7 +22481,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Friend / guide",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا هَذَا الطَّائِرُ فَوْقَ الشَّجَرَةِ؟",
             "en": "What is that bird above the tree?"
           },
@@ -22491,7 +22491,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I don't know its name, but its sound is beautiful."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ حَيَوَانَاتٌ أُخْرَى فِي الْغَابَةِ؟",
             "en": "Are there other animals in the forest?"
           },
@@ -22501,7 +22501,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, but do not approach them."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَرَى الْأَزْهَارَ عِنْدَ النَّهْرِ.",
             "en": "I want to see the flowers by the river."
           },
@@ -23198,7 +23198,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَرْحَبًا، هَلْ عِنْدَكَ مَوْعِدٌ شَاغِرٌ الْيَوْمَ؟",
             "en": "Hello, do you have an available appointment today?"
           },
@@ -23208,7 +23208,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, at three o'clock."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ تَسْتَغْرِقُ الْحِلَاقَةُ؟",
             "en": "How long does the haircut take?"
           },
@@ -23218,7 +23218,7 @@ window.MOSA_LESSONS.push(...[
             "en": "About half an hour."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَشْمَلُ الْمَوْعِدُ حِلَاقَةَ اللِّحْيَةِ؟",
             "en": "Does the appointment include a beard shave?"
           },
@@ -23235,7 +23235,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَقُصَّ شَعْرِي.",
             "en": "I want to get my hair cut."
           },
@@ -23245,7 +23245,7 @@ window.MOSA_LESSONS.push(...[
             "en": "How would you like your haircut?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُهُ قَصِيرًا مِنَ الْجَانِبَيْنِ.",
             "en": "I want it short on the sides."
           },
@@ -23255,7 +23255,7 @@ window.MOSA_LESSONS.push(...[
             "en": "And on top?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُفَضِّلُ أَنْ يَبْقَى أَطْوَلَ قَلِيلًا.",
             "en": "I prefer it to remain a little longer."
           },
@@ -23272,7 +23272,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا تَقُصَّ الْكَثِيرَ مِنَ الشَّعْرِ، مِنْ فَضْلِكَ.",
             "en": "Please don't cut off too much hair."
           },
@@ -23282,7 +23282,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Shall I cut off one centimeter?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، هَذَا كَافٍ.",
             "en": "Yes, that's enough."
           },
@@ -23292,7 +23292,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have a photo of the hairstyle you want?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، هَذِهِ الصُّورَةُ عَلَى هَاتِفِي.",
             "en": "Yes, this picture is on my phone."
           },
@@ -23309,7 +23309,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُكَ تَهْذِيبُ لِحْيَتِي أَيْضًا؟",
             "en": "Could you trim my beard too?"
           },
@@ -23319,7 +23319,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want me to shave it all off?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، أُرِيدُ أَنْ أَحْتَفِظَ بِاللِّحْيَةِ.",
             "en": "No, I want to keep my beard."
           },
@@ -23329,7 +23329,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Shall I shorten the mustache too?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَنَظِّفِ الشَّعْرَ حَوْلَ الرَّقَبَةِ.",
             "en": "Yes, and clean up the hair around the neck."
           },
@@ -23346,7 +23346,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُكَ أَنْ تَغْسِلَ شَعْرِي؟",
             "en": "Can you wash my hair?"
           },
@@ -23356,7 +23356,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, please sit here."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُكَ تَجْفِيفُهُ بَعْدَ الْغَسْلِ؟",
             "en": "Can you dry it after washing?"
           },
@@ -23366,7 +23366,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Of course. Would you like me to use the brush or the comb?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الْمُشْطَ، مِنْ فَضْلِكَ، وَلَا أُرِيدُ أَيَّ زَيْتٍ.",
             "en": "The comb, please, and I don't want any oil."
           },
@@ -23383,7 +23383,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Barber",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي أَنْ أَرَى شَعْرِي مِنَ الْخَلْفِ؟",
             "en": "Can I see my hair from the back?"
           },
@@ -23393,7 +23393,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, here is this mirror."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مُمْتَازٌ! هَلْ يُمْكِنُكَ تَقْصِيرُ هَذَا الْجَانِبِ قَلِيلًا؟",
             "en": "Excellent! Could you shorten this side a little?"
           },
@@ -23403,7 +23403,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Of course. Is that better?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، شُكْرًا. كَمْ أَدْفَعُ؟",
             "en": "Yes, thanks. How much do I pay?"
           },
@@ -23975,7 +23975,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُرْسِلَ رِسَالَةً إِلَى عَائِلَتِي.",
             "en": "I want to send a letter to my family."
           },
@@ -23985,7 +23985,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you want to send it within the country or abroad?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "إِلَى الْوِلَايَاتِ الْمُتَّحِدَةِ.",
             "en": "To the United States."
           },
@@ -23995,7 +23995,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you have an envelope and a stamp?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدِي ظَرْفٌ، وَلَكِنْ لَا يُوجَدُ عِنْدِي طَابَعٌ.",
             "en": "I have an envelope, but I don't have a stamp."
           },
@@ -24012,7 +24012,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ إِرْسَالَ هَذَا الطَّرْدِ.",
             "en": "I want to send this parcel."
           },
@@ -24022,7 +24022,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Did you write the recipient's address?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، كَتَبْتُهُ عَلَى الصُّنْدُوقِ.",
             "en": "Yes, I wrote it on the box."
           },
@@ -24032,7 +24032,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Write the postal code and city name as well."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَجِبُ أَنْ أَكْتُبَ عُنْوَانِي أَيْضًا؟",
             "en": "Do I have to write my address too?"
           },
@@ -24049,7 +24049,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا الصُّنْدُوقُ مُنَاسِبٌ لِلْإِرْسَالِ؟",
             "en": "Is this box suitable for shipping?"
           },
@@ -24059,7 +24059,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes. What is inside it?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَدِيَّةٌ قَابِلَةٌ لِلْكَسْرِ.",
             "en": "A fragile gift."
           },
@@ -24069,7 +24069,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It must be wrapped well. Let's weigh the box."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَمْ يَبْلُغُ وَزْنُهُ؟",
             "en": "How much does it weigh?"
           },
@@ -24086,7 +24086,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا خِيَارَاتُ إِرْسَالِ هَذَا الطَّرْدِ؟",
             "en": "What options are there for sending this parcel?"
           },
@@ -24096,7 +24096,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We have ordinary mail and express mail."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا الْفَرْقُ فِي السِّعْرِ؟",
             "en": "What's the difference in price?"
           },
@@ -24106,7 +24106,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Express mail is more expensive than ordinary mail."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي مَعْرِفَةُ وَقْتِ التَّسْلِيمِ الْمُتَوَقَّعِ؟",
             "en": "Can I know the expected delivery time?"
           },
@@ -24123,7 +24123,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَحْتَاجُ إِلَى مَلْءِ اسْتِمَارَةٍ؟",
             "en": "Do I need to fill out a form?"
           },
@@ -24133,7 +24133,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, write the contents of the parcel and their value."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَذْكُرُ أَنَّهُ هَدِيَّةٌ؟",
             "en": "Should I mention that it is a gift?"
           },
@@ -24143,7 +24143,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, then sign at the bottom of the form."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ وُثَائِقُ أُخْرَى مَطْلُوبَةٌ؟",
             "en": "Are any other documents required?"
           },
@@ -24160,7 +24160,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Postal clerk",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي تَتَبُّعُ الطَّرْدِ بَعْدَ إِرْسَالِهِ؟",
             "en": "Can I track the parcel after sending it?"
           },
@@ -24170,7 +24170,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, here is the tracking number on the receipt."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَيْفَ أَعْرِفُ أَنَّهُ وَصَلَ؟",
             "en": "How do I know that it has arrived?"
           },
@@ -24180,7 +24180,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Check the parcel's status on the website."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَاذَا أَفْعَلُ إِذَا لَمْ يَصِلْ؟",
             "en": "What do I do if it doesn't arrive?"
           },
@@ -24816,7 +24816,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَصَلَنِي إِشْعَارٌ طَارِئٌ عَلَى هَاتِفِي.",
             "en": "I received an emergency notification on my phone."
           },
@@ -24826,7 +24826,7 @@ window.MOSA_LESSONS.push(...[
             "en": "It's a warning about a severe storm."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ خَطَرٌ عَلَى هَذِهِ الْمِنْطَقَةِ؟",
             "en": "Is there a danger to this area?"
           },
@@ -24836,7 +24836,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, follow the official instructions."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَجِدُ الْمَعْلُومَاتِ الْجَدِيدَةَ؟",
             "en": "Where do I find the new information?"
           },
@@ -24853,7 +24853,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شَعَرْتُ بِاهْتِزَازٍ قَوِيٍّ. مَاذَا حَدَثَ؟",
             "en": "I felt a strong shaking. What happened?"
           },
@@ -24863,7 +24863,7 @@ window.MOSA_LESSONS.push(...[
             "en": "An earthquake occurred in the area."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَضَرَّرَتْ هَذِهِ الْبِنَايَةُ؟",
             "en": "Was this building damaged?"
           },
@@ -24873,7 +24873,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I don't know. We are waiting for instructions from the authorities."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُوجَدُ أَحَدٌ مُصَابٌ هُنَا؟",
             "en": "Is anyone injured here?"
           },
@@ -24890,7 +24890,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا الطَّرِيقُ مَفْتُوحٌ؟",
             "en": "Is this road open?"
           },
@@ -24900,7 +24900,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No, water has flooded part of the road."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا بِسَبَبِ الْمَطَرِ الْغَزِيرِ؟",
             "en": "Is this because of the heavy rain?"
           },
@@ -24910,7 +24910,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, a flood happened in this area."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ طَرِيقٌ آمِنٌ آخَرُ؟",
             "en": "Is there another safe road?"
           },
@@ -24927,7 +24927,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "قَالُوا إِنَّهُ يَجِبُ إِخْلَاءُ هَذِهِ الْمِنْطَقَةِ.",
             "en": "They said this area must be evacuated."
           },
@@ -24937,7 +24937,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, that's what the official warning said."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ يُوجَدُ الْمَأْوَى الْمُخَصَّصُ لِلسُّكَّانِ؟",
             "en": "Where is the designated shelter for residents?"
           },
@@ -24947,7 +24947,7 @@ window.MOSA_LESSONS.push(...[
             "en": "At the center designated by the authorities."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ وَسِيلَةُ نَقْلٍ لِلْأُسَرِ؟",
             "en": "Is transportation available for families?"
           },
@@ -24964,7 +24964,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "اِنْقَطَعَتِ الْكَهْرَبَاءُ فِي الْفُنْدُقِ.",
             "en": "The power went out at the hotel."
           },
@@ -24974,7 +24974,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, there is damage in the area."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَعْمَلُ شَبَكَةُ الْمِيَاهِ؟",
             "en": "Is the water supply working?"
           },
@@ -24984,7 +24984,7 @@ window.MOSA_LESSONS.push(...[
             "en": "We don't know yet."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَنْ أَتَّصِلُ بِهِ لِلْإِبْلَاغِ عَنِ الْمُشْكِلَةِ؟",
             "en": "Who do I contact to report the problem?"
           },
@@ -25001,7 +25001,7 @@ window.MOSA_LESSONS.push(...[
         "role": "Local resident / official",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا قَلِقٌ عَلَى صَدِيقِي. لَمْ يُجِبْ عَلَى هَاتِفِهِ.",
             "en": "I'm worried about my friend. He hasn't answered his phone."
           },
@@ -25011,7 +25011,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you know his address?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأَعْرِفُ اسْمَهُ الْكَامِلَ.",
             "en": "Yes, and I know his full name."
           },
@@ -25021,7 +25021,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Give this information to the responsible authority."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هُنَاكَ أَشْخَاصٌ مَفْقُودُونَ؟",
             "en": "Are there people missing?"
           },
@@ -25697,7 +25697,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "صَبَاحُ الْخَيْرِ! كَيْفَ حَالُكَ؟",
             "en": "Good morning! How are you?"
           },
@@ -25707,7 +25707,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Fine, thank you. And you?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الْحَمْدُ لِلَّهِ، أَنَا بِخَيْرٍ. اِسْمِي آدَم.",
             "en": "Thank God, I am fine. My name is Adam."
           },
@@ -25717,7 +25717,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Hello, Adam! My name is Ahmad."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَعِدْتُ بِلِقَائِكَ.",
             "en": "Nice to meet you."
           },
@@ -25734,7 +25734,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مِنْ أَيْنَ أَنْتَ؟",
             "en": "Where are you from?"
           },
@@ -25744,7 +25744,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I'm from Amman. And you?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا أَمْرِيكِيٌّ. وُلِدْتُ فِي مَدِينَةٍ صَغِيرَةٍ.",
             "en": "I'm American. I was born in a small city."
           },
@@ -25754,7 +25754,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you live there now?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، نَشَأْتُ هُنَاكَ، وَلَكِنَّنِي أَسْكُنُ الْآنَ فِي مَدِينَةٍ أُخْرَى.",
             "en": "No, I grew up there, but I now live in another city."
           },
@@ -25771,7 +25771,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَعْمَلُ فِي هَذِهِ الْمَدِينَةِ؟",
             "en": "Do you work in this city?"
           },
@@ -25781,7 +25781,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, I work at a small company. What do you do?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَعْمَلُ فِي شَرِكَةٍ تِجَارِيَّةٍ.",
             "en": "I work at a commercial company."
           },
@@ -25791,7 +25791,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Do you like your work?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، عَمَلِي مُمْتِعٌ، وَلَكِنَّنِي مَشْغُولٌ عَادَةً.",
             "en": "Yes, my work is interesting, but I'm usually busy."
           },
@@ -25808,7 +25808,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَاذَا تَفْعَلُ فِي وَقْتِ فَرَاغِكَ؟",
             "en": "What do you do in your free time?"
           },
@@ -25818,7 +25818,7 @@ window.MOSA_LESSONS.push(...[
             "en": "I like reading and exercising. And you?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُحِبُّ تَعَلُّمَ اللُّغَاتِ وَالسَّفَرَ.",
             "en": "I like learning languages and traveling."
           },
@@ -25828,7 +25828,7 @@ window.MOSA_LESSONS.push(...[
             "en": "What will you do this weekend?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَزُورُ بَعْضَ الْأَصْدِقَاءِ وَأَدْرُسُ الْعَرَبِيَّةَ.",
             "en": "I'll visit some friends and study Arabic."
           },
@@ -25845,7 +25845,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَسْكُنُ مَعَ عَائِلَتِكَ؟",
             "en": "Do you live with your family?"
           },
@@ -25855,7 +25855,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Yes, I live with my wife. And you?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَسْكُنُ مَعَ خَطِيبَتِي.",
             "en": "I live with my fiancée."
           },
@@ -25865,7 +25865,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Wonderful! Do you have brothers or sisters?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لِي أَخٌ وَأُخْتٌ.",
             "en": "I have a brother and a sister."
           },
@@ -25882,7 +25882,7 @@ window.MOSA_LESSONS.push(...[
         "role": "New acquaintance",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "آسِفٌ، لَمْ أَفْهَمْ مَا قُلْتَهُ.",
             "en": "Sorry, I did not understand what you said."
           },
@@ -25892,7 +25892,7 @@ window.MOSA_LESSONS.push(...[
             "en": "No problem, I'll repeat what I said."
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شُكْرًا. هَلْ يُمْكِنُكَ التَّحَدُّثُ بِبُطْءٍ أَكْثَرَ؟",
             "en": "Thanks. Can you speak more slowly?"
           },
@@ -25902,7 +25902,7 @@ window.MOSA_LESSONS.push(...[
             "en": "Of course! Would you like us to meet again?"
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، يَسُرُّنِي ذَلِكَ. إِلَى اللِّقَاءِ!",
             "en": "Yes, I'd be happy to. See you!"
           },

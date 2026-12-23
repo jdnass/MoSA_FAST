@@ -534,7 +534,7 @@
         "arabic": "التَّعَارُفُ مَعَ أَشْخَاصٍ جُدُدٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "فُرْصَةٌ سَعِيدَةٌ! أَعِيشُ فِي بَيْرُوتَ، وَلَكِنَّنِي مِنْ أَصْلٍ أَمْرِيكِيٍّ.",
             "en": "Nice to meet you! I live in Beirut, but I am of American descent.",
             "sourceIds": [
@@ -553,7 +553,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، لَا أَعْرِفُهُ. هَذِهِ الْمَدِينَةُ جَدِيدَةٌ عَلَيَّ، وَأَنَا غَرِيبٌ فِيهَا.",
             "en": "No, I don't know him. This city is new to me, and I'm a stranger here.",
             "sourceIds": [
@@ -570,7 +570,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "بِالنِّسْبَةِ لِي، التَّعَارُفُ مَعَ نَاسٍ جُدُدٍ مِنْ أَهَمِّ أَشْيَاءِ السَّفَرِ.",
             "en": "As far as I'm concerned, meeting new people is one of the most important aspects of travel.",
             "sourceIds": [
@@ -751,7 +751,7 @@
         "arabic": "لَحَظَاتٌ وَذِكْرَيَاتٌ عَائِلِيَّةٌ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَتَذَكَّرُ طُفُولَتِي مَعَ وَالِدِي وَوَالِدَتِي. كَانَ وَالِدَايَ يَعْمَلَانِ كَثِيرًا.",
             "en": "I remember my childhood with my father and mother. My parents used to work a lot.",
             "sourceIds": [
@@ -773,7 +773,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَهَذَا شَقِيقِي، وَهَذِهِ ابْنَتُهُ. أَبُوهَا وَأُمُّهَا يَعِيشَانِ قُرْبَنَا.",
             "en": "Yes, and this is my full brother, and this is his daughter. Her father and mother live near us.",
             "sourceIds": [
@@ -794,7 +794,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَخْطُبُ حَبِيبَتِي الشَّهْرَ الْقَادِمَ إِنْ شَاءَ اللَّهُ.",
             "en": "I plan to get engaged to my girlfriend next month, God willing.",
             "sourceIds": [
@@ -1077,7 +1077,7 @@
         "arabic": "وَصْفُ الشَّخْصِيَّةِ وَالْمَظْهَرِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَخِي أَسْمَرُ، وَصَدِيقُهُ أَشْقَرُ، وَهُمَا مُتَشَابِهَانِ فِي الطِّبَاعِ.",
             "en": "My brother is dark-complexioned, his friend is blond, and they are similar in character.",
             "sourceIds": [
@@ -1095,7 +1095,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. أَصِفُهُ بِأَنَّهُ ذُو خُلُقٍ حَسَنٍ، وَلَكِنَّهُ يَشْعُرُ بِالْخَجَلِ أَحْيَانًا.",
             "en": "Yes. I describe him as having good manners, but he feels shy sometimes.",
             "sourceIds": [
@@ -1322,7 +1322,7 @@
         "arabic": "الْحَفَاظُ عَلَى النَّشَاطِ مَعَ الْأَصْدِقَاءِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُهَرْوِلُ فِي الصَّبَاحِ وَأَعْدُو أَحْيَانًا فِي الْمَلْعَبِ.",
             "en": "I jog in the morning and sometimes run in the stadium.",
             "sourceIds": [
@@ -1340,7 +1340,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَرْفَعُ الْأَثْقَالَ لِزِيَادَةِ قُوَّتِي، وَأُحَاوِلُ تَحْسِينَ مَهَارَتِي.",
             "en": "I lift weights to increase my strength and try to improve my skill.",
             "sourceIds": [
@@ -1350,7 +1350,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "دَعِينَا نَذْهَبْ إِلَى النَّادِي؛ هُنَاكَ مُدَرِّبٌ جَيِّدٌ.",
             "en": "Let's go to the club; there is a good trainer there.",
             "sourceIds": [
@@ -1524,7 +1524,7 @@
         "arabic": "تَقَاسُمُ أَعْمَالِ الْمَنْزِلِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "رُوتِينِي الْيَوْمِيُّ بَسِيطٌ: أَقُومُ بِتَنْظِيفِ الْمَفْرُوشَاتِ وَأَمْسَحُ التُّرَابَ.",
             "en": "My daily routine is simple: I clean the furnishings and wipe off the dust.",
             "sourceIds": [
@@ -1543,7 +1543,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا كُنْتُ أَفْعَلُ هَذَا الْعَمَلَ وَحْدِي، وَلَكِنَّنَا نَقُومُ بِهِ مَعًا الْآنَ.",
             "en": "I used to do this work alone, but now we do it together.",
             "sourceIds": [
@@ -1681,7 +1681,7 @@
         "arabic": "مُنْتَجَاتُ الْعِنَايَةِ الشَّخْصِيَّةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "قَمِيصِي وَسِخٌ وَمُمَزَّقٌ؛ أَحْتَاجُ إِلَى قَمِيصٍ إِضَافِيٍّ.",
             "en": "My shirt is dirty and torn; I need an extra shirt.",
             "sourceIds": [
@@ -1699,7 +1699,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأُرِيدُ أَنْ أَفْرُكَ أَسْنَانِي بِالْفُرْشَاةِ الْكَهْرَبَائِيَّةِ.",
             "en": "Yes, and I want to brush my teeth with the electric brush.",
             "sourceIds": [
@@ -1805,7 +1805,7 @@
         "arabic": "اسْتِقْبَالُ الزُّوَّارِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "فِي أَيِّ وَقْتٍ تُرِيدُ أَنْ تَأْتِيَ؟ أُحِبُّ أَنْ أَسْتَضِيفَ أَصْحَابِي.",
             "en": "At what time would you like to come? I like hosting my friends.",
             "sourceIds": [
@@ -1826,7 +1826,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا تَتْعِبْ نَفْسَكَ. أَتَمَتَّعُ بِصُحْبَةِ أَصْدِقَائِي.",
             "en": "Don't trouble yourself. I enjoy my friends' company.",
             "sourceIds": [
@@ -1988,7 +1988,7 @@
         "arabic": "مُنَاقَشَةُ الْقَلَقِ وَالِاخْتِيَارَاتِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَشْعُرُ بِالْوِحْدَةِ أَحْيَانًا، وَأَكُونُ حَزِينًا عِنْدَمَا أَبْقَى وَحِيدًا.",
             "en": "I sometimes feel lonely, and I am sad when I remain alone.",
             "sourceIds": [
@@ -2007,7 +2007,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُفٍّ! أَحْيَانًا أَكْرَهُ هَذَا الشُّعُورَ، وَأَشْعُرُ بِأَنَّنِي تَعِيسٌ.",
             "en": "Ugh! Sometimes I hate this feeling, and I feel unhappy.",
             "sourceIds": [
@@ -2026,7 +2026,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "حَقًّا، أَحْتَاجُ إِلَى ذَلِكَ. أُرِيدُ أَنْ أَنْظُرَ إِلَى الْأُمُورِ بِشَكْلٍ إِيجَابِيٍّ لَا سَلْبِيٍّ.",
             "en": "Truly, I need that. I want to look at things positively, not negatively.",
             "sourceIds": [
@@ -2301,7 +2301,7 @@
         "arabic": "الِاحْتِفَالُ بِالْإِنْجَازَاتِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْشِرْ! سَنَحْضُرُ عُرْسًا هَذَا الْأُسْبُوعَ، وَبَعْدَهُ حَفْلَةَ تَخَرُّجٍ.",
             "en": "Good news! We will attend a wedding this week and a graduation celebration afterward.",
             "sourceIds": [
@@ -2319,7 +2319,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "قَدْ حَضَرَ مِئَتَانِ مِنَ الضُّيُوفِ فِي الْحَفْلِ الْمَاضِي.",
             "en": "Two hundred guests attended the previous celebration.",
             "sourceIds": [
@@ -2494,7 +2494,7 @@
         "arabic": "التَّعَرُّفُ إِلَى الدِّينِ وَالْعِبَادَةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُؤْمِنُ بِاحْتِرَامِ الْأَدْيَانِ. مَاذَا يَفْعَلُ الْإِمَامُ وَالْمُؤَذِّنُ؟",
             "en": "I believe in respecting religions. What do the imam and the caller to prayer do?",
             "sourceIds": [
@@ -2512,7 +2512,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدَمَا أُرِيدُ أَنْ أَتَعَلَّمَ عَنِ الصَّلَاةِ، أَسْأَلُ عَنْ رَكْعَةٍ وَعَدَدِ الرَّكَعَاتِ.",
             "en": "When I want to learn about prayer, I ask about a unit of prayer and the number of units.",
             "sourceIds": [
@@ -2531,7 +2531,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَتْلِينَ سُورَةً مِنَ الْمُصْحَفِ وَتَقْرَئِينَ تَفْسِيرَهَا؟",
             "en": "Do you recite a surah from the Quran and read its commentary?",
             "sourceIds": [
@@ -2552,7 +2552,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَاذَا يَفْعَلُ الْحَاجُّ عِنْدَ الْكَعْبَةِ مَعَ الْحُجَّاجِ؟",
             "en": "What does a pilgrim do at the Kaaba with the other pilgrims?",
             "sourceIds": [
@@ -2970,7 +2970,7 @@
         "arabic": "التَّقَدُّمُ نَحْوَ الْأَهْدَافِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَهْدُفُ إِلَى أَنْ أَلْتَحِقَ بِمَعْهَدٍ لِتَعَلُّمِ اللُّغَاتِ.",
             "en": "I aim to join an institute to study languages.",
             "sourceIds": [
@@ -2989,7 +2989,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَعْتَمِدُ عَلَى مَنَاهِجَ مُخْتَلِفَةٍ، وَأُحَاوِلُ أَنْ أَغْلِبَ شُعُورَ الْمَلَلِ.",
             "en": "I rely on various methods and try to overcome the feeling of boredom.",
             "sourceIds": [
@@ -3004,7 +3004,7 @@
             "sourceIds": []
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، لَقَدْ بَقِيتُ سَنَتَيْنِ أَتَعَلَّمُ، وَسَأُوَاصِلُ الْعَمَلَ.",
             "en": "Yes, I have spent two years studying, and I will continue the work.",
             "sourceIds": [
@@ -3119,7 +3119,7 @@
         "arabic": "إِعْدَادُ وَجْبَةٍ لِلضُّيُوفِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ لَدَيْكِ وَصْفَةُ طَعَامٍ لِطَبَقٍ مِنَ الْبَطَاطَا الْمَقْلِيَّةِ؟",
             "en": "Do you have a recipe for a dish of fried potatoes?",
             "sourceIds": [
@@ -3136,7 +3136,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَكِيلُ الدَّقِيقَ بِهَذَا الْكُوبِ؟ لَا أُرِيدُ أَنْ أُحْرِقَ الطَّعَامَ.",
             "en": "Should I measure the flour with this cup? I don't want to burn the food.",
             "sourceIds": [
@@ -3183,7 +3183,7 @@
         "arabic": "الْبَحْثُ عَنْ مَسْكَنٍ مُنَاسِبٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ دَارٍ صَغِيرَةٍ أَوْ شَقَّةٍ فِي عِمَارَةٍ حَدِيثَةٍ.",
             "en": "I'm looking for a small house or an apartment in a modern building.",
             "sourceIds": [
@@ -3202,7 +3202,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَأُرِيدُ أَنْ أَحْتَفِظَ بِمَفَاتِيحِي الْخَاصَّةِ بِي.",
             "en": "Yes, and I'd like to keep my own keys.",
             "sourceIds": [
@@ -3291,7 +3291,7 @@
         "arabic": "اخْتِيَارُ الْمَوَادِّ وَالْأَثَاثِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ طَاوِلَةً مُسْتَدِيرَةً مِنَ الْخَشَبِ وَكُرْسِيًّا مِنَ الْحَدِيدِ.",
             "en": "I want a round wooden table and an iron chair.",
             "sourceIds": [
@@ -3310,7 +3310,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُ أَنْ أَضَعَ الطَّاوِلَةَ قُرْبَ النَّوَافِذِ وَالْخِزَانَةَ بِجَانِبِ الْحَائِطِ؟",
             "en": "Can I place the table near the windows and the cupboard beside the wall?",
             "sourceIds": [
@@ -3377,7 +3377,7 @@
         "arabic": "فَحْصُ الْمَنْزِلِ وَإِصْلَاحُهُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنْتَ الْمُفَتِّشُ؟ جِهَازُ التَّكْيِيفِ مُعَطَّلٌ وَالْقُفْلُ مَكْسُورٌ.",
             "en": "Are you the inspector? The air conditioner is not working and the lock is broken.",
             "sourceIds": [
@@ -3396,7 +3396,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. هَلْ تَسْتَطِيعُ أَنْ تَسْتَبْدِلَ الْقُفْلَ قَبْلَ أَنْ أَدْهَنَ الْبَابَ؟",
             "en": "Yes. Can you replace the lock before I paint the door?",
             "sourceIds": [
@@ -3463,7 +3463,7 @@
         "arabic": "مُرَاقَبَةُ الْحَيَوَانَاتِ وَمَوَاطِنِهَا",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُوجَدُ قِطٌّ بَرِّيٌّ أَوْ قِرْدٌ فِي حَدِيقَةِ الْحَيَوَانَاتِ هَذِهِ؟",
             "en": "Is there a wild cat or a monkey in this zoo?",
             "sourceIds": [
@@ -3483,7 +3483,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذِهِ حَشَرَةٌ؟ وَكَيْفَ تَعْرِفِينَ إِنْ كَانَتْ حَيَّةً أَمْ مَيِّتَةً؟",
             "en": "Is this an insect? And how do you tell whether it's alive or dead?",
             "sourceIds": [
@@ -3563,7 +3563,7 @@
         "arabic": "الْمَرَاحِلُ الدِّرَاسِيَّةُ وَالِاخْتِبَارَاتُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "دَرَسْتُ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ، ثُمَّ فِي الْمَدْرَسَةِ الْإِعْدَادِيَّةِ وَالثَّانَوِيَّةِ.",
             "en": "I studied in elementary school, then middle and high school.",
             "sourceIds": [
@@ -3584,7 +3584,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا مَنْهَجُ التَّعْلِيمِ فِي هَذِهِ الْمَدْرَسَةِ؟ هَلْ تَخْتَلِفُ مَنَاهِجُ التَّعْلِيمِ مِنْ بَلَدٍ إِلَى آخَرَ؟",
             "en": "What is the curriculum in this school? Do curricula differ between countries?",
             "sourceIds": [
@@ -3603,7 +3603,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عِنْدِي عِدَّةُ أَسْئِلَةٍ عَنْ مَعْنَى الْكَلِمَاتِ وَالْوَاجِبَاتِ.",
             "en": "I have a number of questions about the meaning of the words and the homework.",
             "sourceIds": [
@@ -3789,7 +3789,7 @@
         "arabic": "الِاخْتِيَارَاتُ الْأَكَادِيمِيَّةُ وَالْقَبُولُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَدْرُسُ فِي نَفْسِ الْجَامِعَةِ؟ أُرِيدُ الْقَبُولَ فِي كُلِّيَّةِ الْهَنْدَسَةِ.",
             "en": "Do we study at the same university? I want admission to the faculty of engineering.",
             "sourceIds": [
@@ -3810,7 +3810,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَتَقَدَّمُ بِطَلَبٍ لِلدِّرَاسَاتِ الْعُلْيَا فِي كُلِّيَّةِ الطِّبِّ. أَتَمَنَّى أَنْ أُقْبَلَ.",
             "en": "I am applying for graduate studies in the faculty of medicine. I hope to be accepted.",
             "sourceIds": [
@@ -3832,7 +3832,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَنْ عَمِيدُ الْكُلِّيَّةِ؟ وَهَلْ هُنَاكَ مُعِيدٌ يُسَاعِدُنَا؟",
             "en": "Who is the dean of the faculty? Is there a teaching assistant who helps us?",
             "sourceIds": [
@@ -4030,7 +4030,7 @@
         "arabic": "بِنَاءُ مَسِيرَةٍ مِهْنِيَّةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عُيِّنْتُ فِي شَرِكَةٍ جَدِيدَةٍ، وَأُرِيدُ أَنْ أَبْنِيَ مَسِيرَةً مِهْنِيَّةً نَاجِحَةً.",
             "en": "I was appointed at a new company, and I want to build a successful career.",
             "sourceIds": [
@@ -4048,7 +4048,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَسَأُجْرِي مُقَابَلَةً مَعَ خَبِيرٍ مُحْتَرِفٍ فِي مَجَالِ التَّسْوِيقِ.",
             "en": "Yes, and I'll interview a professional expert in marketing.",
             "sourceIds": [
@@ -4068,7 +4068,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أُرِيدُ أَنْ أَحْصُلَ عَلَى وَظِيفَةٍ بِوَاسِطَةٍ؛ أُرِيدُ أَنْ أَحْصُلَ عَلَيْهَا بِجُهْدِي.",
             "en": "I don't want to get a job through connections; I want to get it through my efforts.",
             "sourceIds": [
@@ -4216,7 +4216,7 @@
         "arabic": "مُنَاقَشَاتُ الْمَكْتَبِ وَالْإِعْلَانَاتُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأُعْلِنُ عَنْ مُؤْتَمَرٍ جَدِيدٍ فِي الْمَكْتَبِ.",
             "en": "I will advertise a new conference at the office.",
             "sourceIds": [
@@ -4234,7 +4234,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَنَضَعُ شِعَارَ الشَّرِكَةِ عَلَى خَلْفِيَّةٍ بَيْضَاءَ وَنُدَوِّنُ تَفَاصِيلَ الْمُؤْتَمَرِ.",
             "en": "We'll put the company logo on a white background and record the conference details.",
             "sourceIds": [
@@ -4251,7 +4251,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذِهِ بِطَاقَةُ الزِّيَارَةِ الْخَاصَّةُ بِي؛ عَلَيْهَا اسْمِي وَرَقْمُ هَاتِفِي.",
             "en": "This is my visiting card; it has my name and phone number on it.",
             "sourceIds": [
@@ -4337,7 +4337,7 @@
         "arabic": "مُنَاقَشَةُ الْأَعْمَالِ وَالْأَنْظِمَةِ الِاقْتِصَادِيَّةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "رَجُلُ الْأَعْمَالِ هَذَا دَرَسَ إِدَارَةَ الْأَعْمَالِ، وَهُوَ يُدِيرُ مَشْرُوعًا رِبْحِيًّا.",
             "en": "This businessman studied business administration and manages a for-profit project.",
             "sourceIds": [
@@ -4355,7 +4355,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَتَنَبَّأُ بِالنَّتَائِجِ دُونَ بَيَانَاتٍ؛ فَنَحْنُ نَسْتَخْدِمُ نِظَامًا لِتَحْلِيلِهَا.",
             "en": "I do not predict results without data; we use a system to analyze them.",
             "sourceIds": [
@@ -4462,7 +4462,7 @@
         "arabic": "الْمَنَاطِقُ وَالْجُغْرَافِيَا الطَّبِيعِيَّةُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ تَقَعُ بَيْرُوتُ وَالرِّيَاضُ فِي الشَّرْقِ الْأَوْسَطِ؟",
             "en": "Where are Beirut and Riyadh located in the Middle East?",
             "sourceIds": [
@@ -4480,7 +4480,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذِهِ قَنَاةٌ أَمْ نَهْرٌ يَصِلُ إِلَى الْمُحِيطِ؟",
             "en": "Is this a canal or a river that reaches the ocean?",
             "sourceIds": [
@@ -4498,7 +4498,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنَا أَنْ نَعْبُرَ الْقَنَاةَ فِي قَارِبٍ؟",
             "en": "Can we cross the canal in a boat?",
             "sourceIds": [
@@ -4571,7 +4571,7 @@
         "arabic": "فَهْمُ الْمَصَادِرِ التَّارِيخِيَّةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَكْتَشِفَ تَارِيخَ هَذِهِ الْمَلِكَةِ وَشَعْبِهَا.",
             "en": "I want to discover the history of this queen and her people.",
             "sourceIds": [
@@ -4589,7 +4589,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا سِيَاقُ هَذِهِ الْوَثِيقَةِ؟ هَلْ تَتَحَدَّثُ عَنْ ثَوْرَةٍ أَمْ عَنْ إِصْلَاحَاتٍ؟",
             "en": "What is the context of this document? Does it discuss a revolution or reforms?",
             "sourceIds": [
@@ -4691,7 +4691,7 @@
         "arabic": "الْمُشَارَكَةُ الْمُجْتَمَعِيَّةُ وَالْمُسَاوَاةُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنْتَمِي إِلَى جَمْعِيَّةٍ خَيْرِيَّةٍ تَعْمَلُ فِي الْمُجْتَمَعِ الْمَحَلِّيِّ.",
             "en": "I belong to a charity working in the local community.",
             "sourceIds": [
@@ -4711,7 +4711,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، نَحْتَرِمُ حُقُوقَ كُلِّ فَرْدٍ، بِغَضِّ النَّظَرِ عَنِ الْجِنْسِ أَوِ الدِّينِ.",
             "en": "Yes, we respect each individual's rights regardless of gender or religion.",
             "sourceIds": [
@@ -4904,7 +4904,7 @@
         "arabic": "الِاسْتِقْرَارُ فِي بَلَدٍ آخَرَ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا أَجْنَبِيٌّ وَأُرِيدُ أَنْ أَسْتَقِرَّ فِي هَذَا الْبَلَدِ.",
             "en": "I'm a foreigner and I want to settle in this country.",
             "sourceIds": [
@@ -4922,7 +4922,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَكِنْ هَلْ يُمْكِنُنِي أَنْ أَلِجَ الْمَكْتَبَ الْحُكُومِيَّ الْآنَ؟",
             "en": "Yes, but can I enter the government office now?",
             "sourceIds": [
@@ -4994,7 +4994,7 @@
         "arabic": "الْمَسَائِلُ الْقَانُونِيَّةُ وَالتَّحْقِيقَاتُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أَفْهَمَ الدُّسْتُورَ وَالْفَرْقَ بَيْنَ دَسَاتِيرِ الدُّوَلِ.",
             "en": "I want to understand the constitution and the differences between countries' constitutions.",
             "sourceIds": [
@@ -5012,7 +5012,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنْفِي صِحَّةَ هَذَا الِادِّعَاءِ، وَأُرِيدُ التَّحَقُّقَ مِنَ الْوَثَائِقِ.",
             "en": "I deny the truth of this claim, and I want to verify the documents.",
             "sourceIds": [
@@ -5132,7 +5132,7 @@
         "arabic": "الْبِيئَةُ وَالْمُحَافَظَةُ عَلَيْهَا",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُعِيدُ تَدْوِيرَ الْمَوَادِّ فِي الْمَنْزِلِ، وَأَتَأَثَّرُ بِمَا أَرَاهُ مِنْ تَلَوُّثٍ.",
             "en": "I recycle materials at home and am affected by the pollution I see.",
             "sourceIds": [
@@ -5149,7 +5149,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، أَصْنَعُ بَعْضَ الْأَشْيَاءِ مِنَ الْمَوَادِّ الْقَدِيمَةِ، وَأَسُدُّ الْفَجَوَاتِ الَّتِي يَتَسَرَّبُ مِنْهَا الْهَوَاءُ.",
             "en": "Yes, I make some things from old materials and block gaps that let air escape.",
             "sourceIds": [
@@ -5220,7 +5220,7 @@
         "arabic": "التَّفْسِيرَاتُ الْعِلْمِيَّةُ وَالْفَضَاءُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُوجَدُ نَظَرِيَّةٌ تُفَسِّرُ حَرَكَةَ الْكَوَاكِبِ فِي الْفَضَاءِ؟",
             "en": "Is there a theory explaining the motion of planets in space?",
             "sourceIds": [
@@ -5238,7 +5238,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ حَصَلْتِ عَلَى نَتَائِجَ مِنْ دِرَاسَةِ شِبْهِ الْمُوَصِّلَاتِ؟",
             "en": "Have you obtained results from studying semiconductors?",
             "sourceIds": [
@@ -5356,7 +5356,7 @@
         "arabic": "التَّقَارِيرُ وَحُرِّيَّةُ الصَّحَافَةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَقْرَأُ جَرِيدَةً كُلَّ صَبَاحٍ، وَأَتَابِعُ وَسَائِلَ الْإِعْلَامِ.",
             "en": "I read a newspaper every morning and follow the mass media.",
             "sourceIds": [
@@ -5375,7 +5375,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا رَأْيُكَ فِي الرَّقَابَةِ؟ هَلْ يُمْكِنُ لِرَقِيبٍ أَنْ يَمْنَعَ نَشْرَ خَبَرٍ؟",
             "en": "What is your opinion of censorship? Can a censor prevent news from being published?",
             "sourceIds": [
@@ -5392,7 +5392,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَتَنَاقَشُ مَعَ أَصْدِقَائِي، وَأُعَارِضُ نَشْرَ الْأَخْبَارِ الْكَاذِبَةِ الْمُنْتَشِرَةِ.",
             "en": "I discuss things with my friends and oppose spreading widespread false news.",
             "sourceIds": [
@@ -5517,7 +5517,7 @@
         "arabic": "الْمُؤَسَّسَاتُ وَالْعَلَاقَاتُ الدَّوْلِيَّةُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَنْ رَئِيسُ الْوُزَرَاءِ؟ وَمَنْ رَئِيسُ الْحِزْبِ؟",
             "en": "Who is the prime minister? And who is the party leader?",
             "sourceIds": [
@@ -5536,7 +5536,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَعْمَلُ السَّفِيرُ مَعَ وَزِيرِ الْخَارِجِيَّةِ فِي وِزَارَةِ الْخَارِجِيَّةِ؟",
             "en": "Does the ambassador work with the foreign minister in the ministry of foreign affairs?",
             "sourceIds": [
@@ -5557,7 +5557,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا دَوْرُ الْقَائِدِ وَالْجُنْدِيِّ فِي الْجَيْشِ؟",
             "en": "What is the role of a leader and a soldier in the army?",
             "sourceIds": [

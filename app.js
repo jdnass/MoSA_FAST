@@ -6,7 +6,20 @@ const KEY="mosa-fast-study-v1";
 const defaults={view:"lessons",lesson:0,sections:{},dialogueEnglish:true,harakat:true,lessonTextSize:100,vocabTextSize:100,harakatWidget:false,englishWidget:false,lessonPlaybackScope:"sublesson",lessonPlaybackLanguage:"ar",collections:["standard"],lessonFilters:[],strengthFilters:[],vocabMode:"list",vocabArabic:true,vocabEnglish:true,vocabTranslit:true,front:"ar",completed:{},ratings:{},reviewStars:[],vocabStars:[],favoritesOnly:false};
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 let state={...defaults,...saved,sections:{...defaults.sections,...saved.sections},completed:{...saved.completed},ratings:{...saved.ratings}};
-state.reviewStars=Array.isArray(state.reviewStars)?[...new Set(state.reviewStars.filter(key=>typeof key==="string"))]:[];
+// Migrate legacy first-person speaker IDs in saved review keys without discarding favorites.
+function migrateReviewKey(key){
+ try{
+  const outer=JSON.parse(key);
+  if(!Array.isArray(outer)||outer.length!==5||typeof outer[3]!=="string")return key;
+  const signature=JSON.parse(outer[3]);
+  if(!Array.isArray(signature)||signature.length!==3||typeof signature[0]!=="string")return key;
+  if(!["learner","other","narrator"].includes(signature[0])){
+   signature[0]="learner";outer[3]=JSON.stringify(signature);return JSON.stringify(outer);
+  }
+ }catch{}
+ return key;
+}
+state.reviewStars=Array.isArray(state.reviewStars)?[...new Set(state.reviewStars.filter(key=>typeof key==="string").map(migrateReviewKey))]:[];
 state.vocabStars=Array.isArray(state.vocabStars)?[...new Set(state.vocabStars.filter(key=>typeof key==="string"))]:[];
 state.favoritesOnly=state.favoritesOnly===true;
 const textSize=value=>Math.max(100,Math.min(180,Math.round((Number(value)||100)/10)*10));
@@ -41,7 +54,7 @@ const completionKey=(l,i)=>l.id+":"+i;
 const lessonDone=l=>l.sections.filter((s,i)=>state.completed[completionKey(l,i)]).length;
 const label=l=>l.id==="customs"?"Customs":l.id==="exchange"?"Currency exchange":l.title;
 const partner=(l,s)=>s?.role||(l.id==="exchange"?"Exchange clerk":l.role);
-const voiceFor=(l,m)=>m.speaker==="narrator"?(l.narratorVoice||"vocab"):m.speaker==="james"?"me":l.partnerVoice;
+const voiceFor=(l,m)=>m.speaker==="narrator"?(l.narratorVoice||"vocab"):m.speaker==="learner"?"me":l.partnerVoice;
 function notify(message){const box=document.getElementById("toast");box.textContent=message;box.className="toast";clearTimeout(toastTimer);toastTimer=setTimeout(()=>{box.textContent=""},3400)}
 function scrollTop(){window.scrollTo({top:0,behavior:"instant"})}
 function selectView(v){if(!["lessons","vocabulary","grammar"].includes(v))return;stopAudio();closeSheet();state.view=v;if(v==="grammar")grammarReset();openThread=false;lessonTab="conversation";reviewStep=0;flashIndex=0;flipped=false;persist();render();scrollTop()}
@@ -431,7 +444,7 @@ function renderLesson(){
  main.innerHTML=heading+'<div class="section-select-wrap"><label for="section-select">Sublesson</label><select id="section-select" data-select="section">'+l.sections.map((x,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+esc(x.title)+(state.completed[completionKey(l,j)]?' ✓':'')+'</option>').join("")+'</select></div>'+lessonPlaybackControls()+'<div class="chat'+(s.kind==="sentences"?' sentence-list':'')+'"'+(s.kind==="sentences"?' aria-label="Supplemental sentences"':'')+'>'+s.lines.map((m,lineIndex)=>{
    const key=entries[lineIndex].key,bubble=sentenceBubble(m,key),tools=sentenceTools(l,m,key);
    if(s.kind==="sentences")return '<article class="message sentence" data-line-index="'+lineIndex+'">'+bubble+tools+'</article>';
-   const mine=m.speaker==="james";
+   const mine=m.speaker==="learner";
    return '<article class="message '+(mine?'mine':'')+'" data-line-index="'+lineIndex+'"><span class="message-label">'+(mine?'Me':esc(partner(l,s)))+'</span>'+bubble+tools+'</article>';
  }).join("")+'</div>'+(l.note?'<p class="chat-note">'+esc(l.note)+'</p>':'')+'<div id="lesson-footer" class="section-footer"></div>';
  renderLessonFooter();

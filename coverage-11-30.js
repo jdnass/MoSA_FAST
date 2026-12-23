@@ -10,7 +10,7 @@
         "arabic": "مُنَاقَشَةُ الْعِلَاجِ مَعَ الصَّيْدَلَانِيِّ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "كَانَتْ أُخْتِي مَرِيضَةً، وَلِهَذَا جِئْتُ إِلَى الصَّيْدَلِيَّةِ.",
             "en": "My sister was ill, and for this reason I came to the pharmacy.",
             "sourceIds": [
@@ -25,7 +25,7 @@
             "sourceIds": []
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، هِيَ لَهُ، لِأَخِي. أُرِيدُ أَنْ أَعْتَنِيَ بِهِ أَيْضًا.",
             "en": "No, it is his, my brother's. I want to care for him too.",
             "sourceIds": [
@@ -42,7 +42,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "يَبْدُو لِي أَنَّ هَذَا الدَّوَاءَ فَعَّالٌ، وَلَكِنِّي أُرِيدُ أَنْ أَتَأَكَّدَ مِنْ ذَلِكَ.",
             "en": "It seems to me that this medicine is effective, but I want to make sure of that.",
             "sourceIds": [
@@ -262,7 +262,7 @@
         "arabic": "فَحْصٌ طِبِّيٌّ مُفَصَّلٌ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "آهِ! أَشْعُرُ بِأَلَمٍ فِي كَفِّ يَدِي وَفِي إِصْبَعِي.",
             "en": "Ouch! I feel pain in the palm of my hand and in my finger.",
             "sourceIds": [
@@ -283,7 +283,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا، وَلَكِنَّ حَاسَّةَ اللَّمْسِ فِي إِحْدَى يَدَيَّ تَبْدُو أَضْعَفَ مِنَ الْعَادَةِ.",
             "en": "No, but my sense of touch in one of my hands seems weaker than usual.",
             "sourceIds": [
@@ -302,7 +302,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، وَلَكِنِّي حَاسٌّ بِتَوَتُّرٍ قَبْلَ الْفَحْصِ الْجَسَدِيِّ.",
             "en": "Yes, but I am feeling stressed before the physical examination.",
             "sourceIds": [
@@ -320,7 +320,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شُكْرًا. هَلْ هَذِهِ حَالَةٌ طَارِئَةٌ أَمْ أَنَّنِي أَحْتَاجُ فَقَطْ إِلَى عِنَايَةٍ طِبِّيَّةٍ عَادِيَّةٍ؟",
             "en": "Thank you. Is this an emergency, or do I just need routine medical care?",
             "sourceIds": [
@@ -568,7 +568,7 @@
         "arabic": "التَّحَدُّثُ مَعَ ضَابِطِ التَّحْقِيقِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُبَلِّغَ عَنْ حَقِيبَةٍ مَفْقُودَةٍ. لِمَنْ أُقَدِّمُ الْبَلَاغَ؟",
             "en": "I want to report a missing bag. To whom do I submit the report?",
             "sourceIds": [
@@ -586,7 +586,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هِيَ لِي. أَخْشَى أَنْ يَكُونَ لِصٌّ قَدْ سَرَقَهَا وَأَخْفَاهَا.",
             "en": "It is mine. I'm afraid a thief may have stolen and hidden it.",
             "sourceIds": [
@@ -605,7 +605,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أَعْرِفُ مَنْ فَعَلَ ذَلِكَ. أَنَا غَاضِبٌ بِسَبَبِ هَذِهِ الْمَتَاعِبِ.",
             "en": "I don't know who did that. I am angry because of this trouble.",
             "sourceIds": [
@@ -625,7 +625,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "بِصَرَاحَةٍ، لَا أُرِيدُ أَنْ أَتَّهِمَ أَحَدًا دُونَ دَلِيلٍ.",
             "en": "Frankly, I don't want to accuse anyone without evidence.",
             "sourceIds": [
@@ -871,7 +871,7 @@
         "arabic": "تَغْيِيرُ رِحْلَةٍ جَوِّيَّةٍ دَوْلِيَّةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا مُسْتَعِدٌّ لِلسَّفَرِ، وَلَكِنْ أُرِيدُ أَنْ أَرْحَلَ غَدًا بَدَلًا مِنَ الْيَوْمِ.",
             "en": "I am ready to travel, but I want to depart tomorrow rather than today.",
             "sourceIds": [
@@ -888,7 +888,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عَنِ الْإِنْتَرْنِتِ. هَلْ هُنَاكَ رِحْلَةٌ مُبَاشِرَةٌ إِلَى إِسْطَنْبُولَ؟",
             "en": "Online. Is there a direct flight to Istanbul?",
             "sourceIds": [
@@ -906,7 +906,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا مُتَحَمِّسٌ لِهَذِهِ الْمُغَامَرَةِ، عَلَى الرَّغْمِ مِنْ أَنَّ الرِّحْلَةَ طَوِيلَةٌ.",
             "en": "I am excited about this adventure, although the flight is long.",
             "sourceIds": [
@@ -1136,7 +1136,7 @@
         "arabic": "مَحَطَّةُ قِطَارَاتٍ مُزْدَحِمَةٌ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَقِفُ هَذَا الْحَشْدُ عَلَى رَصِيفِ الْقِطَارِ الْمُتَّجِهِ إِلَى الْعَاصِمَةِ؟",
             "en": "Is this crowd standing on the platform for the train heading to the capital?",
             "sourceIds": [
@@ -1153,7 +1153,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ أَرْجِعُ إِلَى شُبَّاكِ التَّذَاكِرِ أَمْ أَظَلُّ هُنَا؟",
             "en": "Should I return to the ticket window or stay here?",
             "sourceIds": [
@@ -1170,7 +1170,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنِي أَنْ أَجْلِسَ بِجَانِبِ النَّافِذَةِ؟ أُرِيدُ أَنْ أُلْقِيَ نَظْرَةً عَلَى الرِّيفِ.",
             "en": "Can I sit by the window? I'd like to take a glance at the countryside.",
             "sourceIds": [
@@ -1339,7 +1339,7 @@
         "arabic": "الِاخْتِيَارُ بَيْنَ الْحَافِلَةِ وَالْمِتْرُو",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ مِنَ الْأَفْضَلِ أَنْ أَذْهَبَ بِالْحَافِلَةِ أَمْ بِمِتْرُو الْأَنْفَاقِ؟",
             "en": "Is it better to go by bus or by subway?",
             "sourceIds": [
@@ -1356,7 +1356,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يَصِلُ أَيٌّ مِنَ الِاثْنَيْنِ إِلَى الْمُتْحَفِ؟",
             "en": "Does either one go to the museum?",
             "sourceIds": [
@@ -1373,7 +1373,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "عَلَى أَيِّ حَالٍ، لَمْ يَعُدْ لَدَيَّ وَقْتٌ كَثِيرٌ.",
             "en": "Anyway, I don't have much time anymore.",
             "sourceIds": [
@@ -1549,7 +1549,7 @@
         "arabic": "رَكْنُ السَّيَّارَةِ وَمَشَاكِلُ الْمَرْكَبَاتِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَيْنَ أَرْكُنُ سَيَّارَتِي؟ مَكَانُ رَكْنِ السَّيَّارَاتِ هُنَا مُمْتَلِئٌ.",
             "en": "Where can I park my car? The parking area here is full.",
             "sourceIds": [
@@ -1568,7 +1568,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُنَا أَنْ نَذْهَبَ فِي جَوْلَةٍ بِالسَّيَّارَةِ بَعْدَ التَّصْلِيحَاتِ؟",
             "en": "Can we go for a drive after the repairs?",
             "sourceIds": [
@@ -1587,7 +1587,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَفْتَرِضُ أَنَّنَا سَنَحْتَاجُ إِلَى سُلُوكِ طَرِيقٍ آخَرَ.",
             "en": "I suppose we'll need to take another road.",
             "sourceIds": [
@@ -1762,7 +1762,7 @@
         "arabic": "إِعْدَادُ خِدْمَةٍ رَقْمِيَّةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَسْتَعْمِلُ تِكْنُولُوجِيَا جَدِيدَةً فِي الْعَمَلِ، وَأُرِيدُ أَنْ أُنْشِئَ حِسَابًا رَقْمِيًّا.",
             "en": "I use new technology at work, and I want to create a digital account.",
             "sourceIds": [
@@ -1782,7 +1782,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ. هَلْ يَتَطَلَّبُ التَّسْجِيلُ تَنْزِيلَ تَطْبِيقٍ؟",
             "en": "Yes. Does registration require an app download?",
             "sourceIds": [
@@ -1799,7 +1799,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأُرْسِلُ بَرِيدًا إِلِكْتُرُونِيًّا إِلَى زَمِيلِي، خَاصَّةً لِأَنَّنَا نَعْمَلُ مَعًا عَلَى الْمَشْرُوعِ.",
             "en": "I will email my colleague, especially because we are working together on the project.",
             "sourceIds": [
@@ -1817,7 +1817,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "رَائِعٌ! أَسْتَطِيعُ أَنْ أُدَرْدِشَ مَعَهُ وَأَكْتُبَ تَعْلِيقًا عَلَى الْمَلَفِّ.",
             "en": "Great! I can chat with him and write a comment on the file.",
             "sourceIds": [
@@ -2116,7 +2116,7 @@
         "arabic": "تَرْتِيبُ مَوْعِدٍ عَبْرَ الْهَاتِفِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا أَخْبَارُكِ؟ هَلْ أَنْتِ مَشْغُولَةٌ بِالْعَمَلِ الْآنَ؟",
             "en": "How are you? Are you busy with work now?",
             "sourceIds": [
@@ -2135,7 +2135,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَأَتَّصِلُ بِكِ لَاحِقًا الْيَوْمَ. هَلْ سَتَتَغَيَّبِينَ عَنِ الِاجْتِمَاعِ غَدًا؟",
             "en": "I'll call you later today. Will you miss tomorrow's meeting?",
             "sourceIds": [
@@ -2154,7 +2154,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنْشَغِلُ أَحْيَانًا بِمَشْرُوعَاتٍ أُخْرَى، فَمِنَ الْأَفْضَلِ أَنْ نُحَدِّدَ الْمَوْعِدَ مُبَكِّرًا.",
             "en": "I sometimes become preoccupied with other projects, so it's better to set the appointment early.",
             "sourceIds": [
@@ -2172,7 +2172,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شُكْرًا يَا آنِسَةُ، وَأَتَمَنَّى لَكِ لَيْلَةً سَعِيدَةً.",
             "en": "Thank you, miss, and I wish you a good night.",
             "sourceIds": [
@@ -2405,7 +2405,7 @@
         "arabic": "فُرُوعُ الْمَصْرِفِ وَالتَّمْوِيلُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ لِمَصْرِفِكُمْ فُرُوعٌ فِي مُدُنٍ أُخْرَى؟ أَنَا أَبْحَثُ عَنْ تَمْوِيلٍ لِمَشْرُوعٍ صَغِيرٍ.",
             "en": "Does your bank have branches in other cities? I'm looking for financing for a small project.",
             "sourceIds": [
@@ -2422,7 +2422,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُمْكِنُ تَحْوِيلُ الْمَبْلَغِ مِنَ اللِّيرَةِ إِلَى الْيُورُو؟",
             "en": "Can the amount be converted from lira to euros?",
             "sourceIds": [
@@ -2439,7 +2439,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا الْفَرْقُ بَيْنَ الْقِرْشِ وَالْبِنْسِ؟",
             "en": "What is the difference between a qirsh and a penny?",
             "sourceIds": [
@@ -2638,7 +2638,7 @@
         "arabic": "التَّسَوُّقُ فِي بَقَّالَةِ الْحَيِّ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ هَذَا مَتْجَرُ بِقَالَةٍ أَمْ سُوبَرْمَارْكِتٌ؟",
             "en": "Is this a grocery store or a supermarket?",
             "sourceIds": [
@@ -2656,7 +2656,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ بَقْلٍ طَازَجٍ وَقِشْدَةٍ وَبَعْضِ الْمُكَسَّرَاتِ.",
             "en": "I'm looking for fresh greens, cream, and some nuts.",
             "sourceIds": [
@@ -2674,7 +2674,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "نَعَمْ، لَهَا مَذَاقٌ رَائِعٌ. هَلْ هَذِهِ حَبَّةُ فَاصُولِيَا؟",
             "en": "Yes, it has a wonderful flavor. Is this a bean?",
             "sourceIds": [
@@ -2691,7 +2691,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُفَضِّلُ التَّسَوُّقَ هُنَا. الْبِضَاعَةُ طَازَجَةٌ وَالْأَسْعَارُ مَعْقُولَةٌ.",
             "en": "I prefer shopping here. The goods are fresh and the prices are reasonable.",
             "sourceIds": [
@@ -2843,7 +2843,7 @@
         "arabic": "اخْتِيَارُ مَلَابِسَ مُنَاسِبَةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ بَنْطَلُونًا رَخِيصًا وَكَنْزَةً زَهْرِيَّةَ اللَّوْنِ.",
             "en": "I'd like inexpensive pants and a pink sweater.",
             "sourceIds": [
@@ -2863,7 +2863,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَذِهِ تُعْجِبُنِي، وَلَكِنَّ كُمَّهَا طَوِيلٌ. هَلْ تُنَاسِبُنِي كَنْزَةٌ أَصْغَرُ؟",
             "en": "I like this one, but its sleeve is long. Will a smaller sweater fit me?",
             "sourceIds": [
@@ -2880,7 +2880,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَيْضًا رَبْطَةَ عُنُقٍ وَجَزْمَةً لِلشِّتَاءِ.",
             "en": "I'd also like a tie and boots for winter.",
             "sourceIds": [
@@ -3091,7 +3091,7 @@
         "arabic": "شِرَاءُ هَدَايَا مَصْنُوعَةٍ مَحَلِّيًّا",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَاوْ! هَذِهِ الْهَدَايَا مُدْهِشَةٌ. هَلْ هِيَ مَصْنُوعَةٌ يَدَوِيًّا؟",
             "en": "Wow! These gifts are amazing. Are they handmade?",
             "sourceIds": [
@@ -3110,7 +3110,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ لُعْبَةٍ لِطِفْلٍ وَهَدِيَّةٍ لِصَدِيقٍ. لَا أُرِيدُ شَيْئًا أَكْسِرُهُ فِي السَّفَرِ.",
             "en": "I'm looking for a toy for a child and a gift for a friend. I don't want something that I might break while traveling.",
             "sourceIds": [
@@ -3127,7 +3127,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا مُعْجَبٌ بِهَذِهِ اللَّوْحَةِ؛ فَهِيَ هَدِيَّةٌ غَيْرُ عَادِيَّةٍ.",
             "en": "I am impressed by this painting; it's an unusual gift.",
             "sourceIds": [
@@ -3363,7 +3363,7 @@
         "arabic": "التَّخْطِيطُ لِجَوْلَةٍ ثَقَافِيَّةٍ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُخَطِّطُ لِرِحْلَةِ شَهْرِ عَسَلٍ، وَأُرِيدُ زِيَارَةَ مُدُنٍ مَشْهُورَةٍ بِالْهَنْدَسَةِ الْمِعْمَارِيَّةِ.",
             "en": "I am planning a honeymoon trip and want to visit cities famous for architecture.",
             "sourceIds": [
@@ -3382,7 +3382,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُحِبُّ أَنْ أَتَعَلَّمَ عَنِ الْحَقَائِقِ التَّارِيخِيَّةِ وَالرَّحَّالَةِ الَّذِي زَارَ هَذِهِ الْمَدِينَةَ.",
             "en": "I like learning about historical facts and the traveler who visited this city.",
             "sourceIds": [
@@ -3400,7 +3400,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا انْطِبَاعُكَ عَنِ الْجَوْلَةِ؟ هَلْ هِيَ مُثِيرَةٌ لِلِاهْتِمَامِ؟",
             "en": "What is your impression of the tour? Is it exciting and interesting?",
             "sourceIds": [
@@ -3694,7 +3694,7 @@
         "arabic": "تَقَلُّبَاتُ الطَّقْسِ الْمُفَاجِئَةُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَلَابِسِي مُبْتَلَّةٌ؛ لَقَدْ هَطَلَ الْمَطَرُ بِقُوَّةٍ.",
             "en": "My clothes are wet; the rain fell heavily.",
             "sourceIds": [
@@ -3711,7 +3711,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَنَا مُتَفَاجِئٌ؛ كَانَتِ السَّمَاءُ صَافِيَةً هَذَا الصَّبَاحَ.",
             "en": "I am surprised; the sky was clear this morning.",
             "sourceIds": []
@@ -3726,7 +3726,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ سَيَتَحَسَّنُ الطَّقْسُ عَلَى الْأَرْجَحِ غَدًا؟",
             "en": "Will the weather probably improve tomorrow?",
             "sourceIds": [
@@ -3893,7 +3893,7 @@
         "arabic": "أُمْسِيَةٌ مِنَ السِّينَمَا وَالْمُوسِيقَى",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ نَذْهَبُ إِلَى دَارِ السِّينَمَا اللَّيْلَةَ؟ أُفَضِّلُ فِيلْمًا مُضْحِكًا.",
             "en": "Shall we go to the cinema tonight? I'd prefer a funny movie.",
             "sourceIds": [
@@ -3913,7 +3913,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ يُؤَدِّيَانِ أَدْوَارًا مُخْتَلِفَةً عَنْ أَدْوَارِهِمَا فِي الدِّرَامَا؟",
             "en": "Do they perform different roles from their roles in drama?",
             "sourceIds": [
@@ -3934,7 +3934,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "وَمَاذَا عَنِ الْمُوسِيقَى بَعْدَ الْفِيلْمِ؟ أُحِبُّ مُوسِيقَى الْجَازِ وَالرُّوكِ.",
             "en": "What about music after the movie? I like jazz and rock music.",
             "sourceIds": [
@@ -3953,7 +3953,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مُوَافِقٌ! سَنَمْرَحُ كَثِيرًا هَذِهِ اللَّيْلَةَ.",
             "en": "Agreed! We will have a lot of fun tonight.",
             "sourceIds": [
@@ -4368,7 +4368,7 @@
         "arabic": "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ فِي الطَّبِيعَةِ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تُفَضِّلُ التَّخْيِيمَ أَمِ التَّمْشِيَةَ الطَّوِيلَةَ فِي الْجِبَالِ؟",
             "en": "Do you prefer camping or a long hike in the mountains?",
             "sourceIds": [
@@ -4385,7 +4385,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ تَصْطَادُ السَّمَكَ هُنَاكَ؟ الْمَاءُ عَمِيقٌ جِدًّا.",
             "en": "Do you fish there? The water is very deep.",
             "sourceIds": [
@@ -4404,7 +4404,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَرَى زَهْرَةً جَمِيلَةً بَيْنَ حَجَرَيْنِ، وَعُصْفُورًا قُرْبَهَا.",
             "en": "I see a beautiful flower between two stones, and a sparrow near it.",
             "sourceIds": [
@@ -4424,7 +4424,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "الْمَنْظَرُ مُذْهِلٌ. أَتَخَيَّلُ أَنَّنِي سَأَعُودُ إِلَى هُنَا كُلَّ سَنَةٍ.",
             "en": "The view is incredible. I imagine that I will return here every year.",
             "sourceIds": [
@@ -4702,7 +4702,7 @@
         "arabic": "تَصْفِيفُ الشَّعْرِ وَالتَّفْضِيلَاتُ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "شَعْرِي مُجَعَّدٌ، وَأُرِيدُ قَصَّهُ قَلِيلًا فَقَطْ.",
             "en": "My hair is curly, and I want it cut just a little.",
             "sourceIds": [
@@ -4719,7 +4719,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَهْلًا، مِنْ فَضْلِكَ. هَلْ يُمْكِنُكَ أَنْ تُزِيلَ بَعْضَ الشَّعْرِ مِنَ الْجَانِبَيْنِ؟",
             "en": "Slowly, please. Can you remove some hair from the sides?",
             "sourceIds": [
@@ -4736,7 +4736,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "لَا أُرِيدُ أَنْ أُغَيِّرَ مَظْهَرِي بِشَكْلٍ سَيِّئٍ.",
             "en": "I don't want to change my appearance for the worse.",
             "sourceIds": [
@@ -4876,7 +4876,7 @@
         "arabic": "إِرْسَالُ هَدِيَّةٍ وَوَثَائِقَ",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أُرِيدُ أَنْ أُرْسِلَ بِالْبَرِيدِ هَدِيَّةً إِلَى صَدِيقِي وَوَثَائِقَ إِلَى مَكْتَبِي.",
             "en": "I want to post a gift to my friend and mail documents to my office.",
             "sourceIds": [
@@ -4893,7 +4893,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "هَلْ عَلَيَّ أَنْ أَضَعَ الْوَثَائِقَ فِي مِغْلَفٍ مُنْفَصِلٍ؟",
             "en": "Should I put the documents in a separate envelope?",
             "sourceIds": []
@@ -4909,7 +4909,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَبْحَثُ عَنْ خِدْمَةٍ أُرْسِلُ بِهَا كُتُبًا إِلَى مَطْبَعَةٍ فِي مَدِينَةٍ أُخْرَى.",
             "en": "I'm looking for a service to send books to a printing press in another city.",
             "sourceIds": [
@@ -5058,7 +5058,7 @@
         "arabic": "مُنَاقَشَةُ الْأَضْرَارِ وَالتَّعَافِي",
         "lines": [
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "سَمِعْتُ إِعْلَانًا عَنِ الْكَارِثَةِ فِي الْمِذْيَاعِ. هَلْ أَنْتَ بِخَيْرٍ؟",
             "en": "I heard an announcement about the disaster on the radio. Are you all right?",
             "sourceIds": [
@@ -5077,7 +5077,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "أَقْلَقُ عَلَى الْأُسَرِ الْمُتَضَرِّرَةِ. هَلْ تَقَدَّمَتْ أَعْمَالُ الْإِغَاثَةِ؟",
             "en": "I'm worried about the affected families. Have relief efforts made progress?",
             "sourceIds": [
@@ -5093,7 +5093,7 @@
             ]
           },
           {
-            "speaker": "james",
+            "speaker": "learner",
             "ar": "مَا أَشَدَّ هَذَا الْخَبَرَ الْمُحْزِنَ! أُرِيدُ أَنْ أُسَاعِدَ مِنْ أَجْلِ الْمُجْتَمَعِ.",
             "en": "What distressing news! I want to help for the sake of the community.",
             "sourceIds": [
